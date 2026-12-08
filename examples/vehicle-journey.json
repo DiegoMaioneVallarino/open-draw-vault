@@ -1,0 +1,178 @@
+{
+  "version": 2,
+  "title": "De la estación al mercado",
+  "scenes": [
+    {
+      "sceneId": "car-journey",
+      "narration": "",
+      "name": "Viaje en automóvil",
+      "duration": 12,
+      "background": "savanna",
+      "animals": [
+        {
+          "id": "lib-car-1bc5qkl",
+          "actorId": "auto",
+          "assetId": "lib-car-1bc5qkl",
+          "x": 310,
+          "y": 415,
+          "scale": 1.5,
+          "animation": "idle",
+          "flip": false,
+          "actions": [
+            {
+              "type": "move",
+              "start": 3,
+              "length": 5,
+              "x": 700,
+              "y": 415
+            }
+          ]
+        },
+        {
+          "id": "person-custom-traveler",
+          "actorId": "viajera",
+          "assetId": "person-custom-traveler",
+          "x": 200,
+          "y": 435,
+          "scale": 0.9,
+          "animation": "idle",
+          "flip": false,
+          "vehicleEvents": [
+            {
+              "type": "board",
+              "at": 2,
+              "parentId": "auto",
+              "seatId": "driver"
+            },
+            {
+              "type": "exit",
+              "at": 9
+            }
+          ],
+          "actions": [
+            {
+              "type": "move",
+              "start": 0,
+              "length": 1,
+              "x": 275,
+              "y": 435
+            },
+            {
+              "type": "move",
+              "start": 10,
+              "length": 2,
+              "x": 900,
+              "y": 440
+            }
+          ]
+        },
+        {
+          "id": "person-custom-merchant",
+          "actorId": "mercader",
+          "assetId": "person-custom-merchant",
+          "x": 380,
+          "y": 435,
+          "scale": 0.9,
+          "animation": "idle",
+          "flip": false,
+          "vehicleEvents": [
+            {
+              "type": "board",
+              "at": 2.5,
+              "parentId": "auto",
+              "seatId": "passenger-1"
+            },
+            {
+              "type": "exit",
+              "at": 9.5
+            }
+          ]
+        },
+        {
+          "id": "prop-lantern",
+          "actorId": "farol",
+          "assetId": "prop-lantern",
+          "x": 220,
+          "y": 435,
+          "scale": 0.35,
+          "animation": "idle",
+          "flip": false,
+          "attachment": {
+            "parentId": "viajera",
+            "anchor": "hand",
+            "dx": 0,
+            "dy": 0,
+            "dz": 0,
+            "inheritScale": false
+          }
+        }
+      ]
+    },
+    {
+      "sceneId": "horse-journey",
+      "narration": "",
+      "name": "Viaje a caballo",
+      "duration": 10,
+      "background": "forest",
+      "animals": [
+        {
+          "id": "horse",
+          "actorId": "caballo",
+          "assetId": "horse",
+          "x": 250,
+          "y": 290,
+          "scale": 1.4,
+          "animation": "idle",
+          "flip": false,
+          "actions": [
+            {
+              "type": "move",
+              "start": 2,
+              "length": 5,
+              "x": 690,
+              "y": 340
+            }
+          ]
+        },
+        {
+          "id": "person-custom-traveler",
+          "actorId": "viajera",
+          "assetId": "person-custom-traveler",
+          "x": 195,
+          "y": 310,
+          "scale": 0.9,
+          "animation": "idle",
+          "flip": false,
+          "vehicleEvents": [
+            {
+              "type": "board",
+              "at": 1,
+              "parentId": "caballo",
+              "seatId": "rider"
+            },
+            {
+              "type": "exit",
+              "at": 8
+            }
+          ]
+        }
+      ],
+      "spatial": {
+        "view": "oblique",
+        "yaw": 0,
+        "cuts": [
+          {
+            "at": 4,
+            "view": "top",
+            "yaw": 90
+          },
+          {
+            "at": 7,
+            "view": "low",
+            "yaw": 180
+          }
+        ]
+      }
+    }
+  ]
+}
