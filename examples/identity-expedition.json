@@ -1,0 +1,579 @@
+{
+  "version": 2,
+  "title": "Expediciones Aurora y Terra",
+  "scenes": [
+    {
+      "sceneId": "identity-front",
+      "narration": "",
+      "name": "Uniformes y flotas",
+      "duration": 5,
+      "background": "academic-studio",
+      "animals": [
+        {
+          "id": "person-custom-worker",
+          "actorId": "worker",
+          "assetId": "person-custom-worker",
+          "x": 130,
+          "y": 285,
+          "scale": 1.85,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "clothingColor": "#527b9a"
+          }
+        },
+        {
+          "id": "person-custom-astronaut",
+          "actorId": "astronaut",
+          "assetId": "person-custom-astronaut",
+          "x": 265,
+          "y": 285,
+          "scale": 1.85,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "clothingColor": "#dae2e7",
+            "headwear": "helmet"
+          }
+        },
+        {
+          "id": "lib-car-1bc5qkl",
+          "actorId": "car",
+          "assetId": "lib-car-1bc5qkl",
+          "x": 490,
+          "y": 285,
+          "scale": 1.7,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "primary": "#527b9a"
+          }
+        },
+        {
+          "id": "building-workshop",
+          "actorId": "lab",
+          "assetId": "building-workshop",
+          "x": 790,
+          "y": 285,
+          "scale": 1.8,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "wall": "#bfc6c0",
+            "roofColor": "#658e94"
+          }
+        },
+        {
+          "id": "person-custom-traveler",
+          "actorId": "guide",
+          "assetId": "person-custom-traveler",
+          "x": 180,
+          "y": 505,
+          "scale": 1.4,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "clothingColor": "#729c80"
+          }
+        },
+        {
+          "id": "lib-truck-q01pjz",
+          "actorId": "truck",
+          "assetId": "lib-truck-q01pjz",
+          "x": 475,
+          "y": 505,
+          "scale": 1.55,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "primary": "#729c80"
+          }
+        },
+        {
+          "id": "building-house",
+          "actorId": "station",
+          "assetId": "building-house",
+          "x": 780,
+          "y": 505,
+          "scale": 1.5,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "wall": "#c5c7ab",
+            "roofColor": "#729c80"
+          }
+        }
+      ],
+      "identities": [
+        {
+          "id": "aurora",
+          "name": "Expedición Aurora",
+          "design": {
+            "surface": "emblem",
+            "pattern": "solid",
+            "background": "#294f70",
+            "accent": "#f3d68c",
+            "border": "#f3d68c",
+            "borderWidth": 3,
+            "layers": [
+              {
+                "shape": "star",
+                "color": "#f3d68c",
+                "x": 0,
+                "y": 0,
+                "size": 85,
+                "rotation": 0,
+                "opacity": 100
+              }
+            ]
+          },
+          "members": [
+            {
+              "actorId": "worker",
+              "slot": "uniform",
+              "size": 100,
+              "dx": 0,
+              "dy": 0
+            },
+            {
+              "actorId": "worker",
+              "slot": "headwear",
+              "size": 100,
+              "dx": 0,
+              "dy": 0
+            },
+            {
+              "actorId": "astronaut",
+              "slot": "uniform",
+              "size": 100,
+              "dx": 0,
+              "dy": 0
+            },
+            {
+              "actorId": "astronaut",
+              "slot": "headwear",
+              "size": 100,
+              "dx": 0,
+              "dy": 0
+            },
+            {
+              "actorId": "car",
+              "slot": "body",
+              "size": 100,
+              "dx": 0,
+              "dy": 0
+            },
+            {
+              "actorId": "car",
+              "slot": "roof",
+              "size": 100,
+              "dx": 0,
+              "dy": 0
+            },
+            {
+              "actorId": "lab",
+              "slot": "facade",
+              "size": 100,
+              "dx": 0,
+              "dy": 0
+            },
+            {
+              "actorId": "lab",
+              "slot": "roof",
+              "size": 100,
+              "dx": 0,
+              "dy": 0
+            }
+          ]
+        },
+        {
+          "id": "terra",
+          "name": "Instituto Terra",
+          "design": {
+            "surface": "emblem",
+            "pattern": "solid",
+            "background": "#427361",
+            "accent": "#e8d7b0",
+            "border": "#e8d7b0",
+            "borderWidth": 3,
+            "layers": [
+              {
+                "shape": "sun",
+                "color": "#e8d7b0",
+                "x": 0,
+                "y": 0,
+                "size": 85,
+                "rotation": 0,
+                "opacity": 100
+              }
+            ]
+          },
+          "members": [
+            {
+              "actorId": "guide",
+              "slot": "uniform",
+              "size": 100,
+              "dx": 0,
+              "dy": 0
+            },
+            {
+              "actorId": "guide",
+              "slot": "headwear",
+              "size": 100,
+              "dx": 0,
+              "dy": 0
+            },
+            {
+              "actorId": "truck",
+              "slot": "body",
+              "size": 100,
+              "dx": 0,
+              "dy": 0
+            },
+            {
+              "actorId": "truck",
+              "slot": "roof",
+              "size": 100,
+              "dx": 0,
+              "dy": 0
+            },
+            {
+              "actorId": "station",
+              "slot": "facade",
+              "size": 100,
+              "dx": 0,
+              "dy": 0
+            },
+            {
+              "actorId": "station",
+              "slot": "roof",
+              "size": 100,
+              "dx": 0,
+              "dy": 0
+            }
+          ]
+        }
+      ],
+      "lighting": 0
+    },
+    {
+      "sceneId": "identity-map",
+      "narration": "",
+      "name": "Bases y cubiertas",
+      "duration": 5,
+      "background": "savanna",
+      "animals": [
+        {
+          "id": "person-custom-worker",
+          "actorId": "worker",
+          "assetId": "person-custom-worker",
+          "x": 140,
+          "y": 135,
+          "scale": 2.1,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "clothingColor": "#527b9a"
+          }
+        },
+        {
+          "id": "person-custom-astronaut",
+          "actorId": "astronaut",
+          "assetId": "person-custom-astronaut",
+          "x": 365,
+          "y": 135,
+          "scale": 2.1,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "clothingColor": "#dae2e7",
+            "headwear": "helmet"
+          }
+        },
+        {
+          "id": "lib-car-1bc5qkl",
+          "actorId": "car",
+          "assetId": "lib-car-1bc5qkl",
+          "x": 590,
+          "y": 135,
+          "scale": 2.1,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "primary": "#527b9a"
+          }
+        },
+        {
+          "id": "building-workshop",
+          "actorId": "lab",
+          "assetId": "building-workshop",
+          "x": 815,
+          "y": 135,
+          "scale": 2.1,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "wall": "#bfc6c0",
+            "roofColor": "#658e94"
+          }
+        },
+        {
+          "id": "person-custom-traveler",
+          "actorId": "guide",
+          "assetId": "person-custom-traveler",
+          "x": 140,
+          "y": 405,
+          "scale": 2.1,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "clothingColor": "#729c80"
+          }
+        },
+        {
+          "id": "lib-truck-q01pjz",
+          "actorId": "truck",
+          "assetId": "lib-truck-q01pjz",
+          "x": 365,
+          "y": 405,
+          "scale": 2.1,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "primary": "#729c80"
+          }
+        },
+        {
+          "id": "building-house",
+          "actorId": "station",
+          "assetId": "building-house",
+          "x": 590,
+          "y": 405,
+          "scale": 2.1,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "wall": "#c5c7ab",
+            "roofColor": "#729c80"
+          }
+        }
+      ],
+      "identities": [
+        {
+          "id": "aurora",
+          "name": "Expedición Aurora",
+          "design": {
+            "surface": "emblem",
+            "pattern": "solid",
+            "background": "#294f70",
+            "accent": "#f3d68c",
+            "border": "#f3d68c",
+            "borderWidth": 3,
+            "layers": [
+              {
+                "shape": "star",
+                "color": "#f3d68c",
+                "x": 0,
+                "y": 0,
+                "size": 85,
+                "rotation": 0,
+                "opacity": 100
+              }
+            ]
+          },
+          "members": [
+            {
+              "actorId": "worker",
+              "slot": "uniform",
+              "size": 100,
+              "dx": 0,
+              "dy": 0
+            },
+            {
+              "actorId": "worker",
+              "slot": "headwear",
+              "size": 100,
+              "dx": 0,
+              "dy": 0
+            },
+            {
+              "actorId": "astronaut",
+              "slot": "uniform",
+              "size": 100,
+              "dx": 0,
+              "dy": 0
+            },
+            {
+              "actorId": "astronaut",
+              "slot": "headwear",
+              "size": 100,
+              "dx": 0,
+              "dy": 0
+            },
+            {
+              "actorId": "car",
+              "slot": "body",
+              "size": 100,
+              "dx": 0,
+              "dy": 0
+            },
+            {
+              "actorId": "car",
+              "slot": "roof",
+              "size": 100,
+              "dx": 0,
+              "dy": 0
+            },
+            {
+              "actorId": "lab",
+              "slot": "facade",
+              "size": 100,
+              "dx": 0,
+              "dy": 0
+            },
+            {
+              "actorId": "lab",
+              "slot": "roof",
+              "size": 100,
+              "dx": 0,
+              "dy": 0
+            }
+          ]
+        },
+        {
+          "id": "terra",
+          "name": "Instituto Terra",
+          "design": {
+            "surface": "emblem",
+            "pattern": "solid",
+            "background": "#427361",
+            "accent": "#e8d7b0",
+            "border": "#e8d7b0",
+            "borderWidth": 3,
+            "layers": [
+              {
+                "shape": "sun",
+                "color": "#e8d7b0",
+                "x": 0,
+                "y": 0,
+                "size": 85,
+                "rotation": 0,
+                "opacity": 100
+              }
+            ]
+          },
+          "members": [
+            {
+              "actorId": "guide",
+              "slot": "uniform",
+              "size": 100,
+              "dx": 0,
+              "dy": 0
+            },
+            {
+              "actorId": "guide",
+              "slot": "headwear",
+              "size": 100,
+              "dx": 0,
+              "dy": 0
+            },
+            {
+              "actorId": "truck",
+              "slot": "body",
+              "size": 100,
+              "dx": 0,
+              "dy": 0
+            },
+            {
+              "actorId": "truck",
+              "slot": "roof",
+              "size": 100,
+              "dx": 0,
+              "dy": 0
+            },
+            {
+              "actorId": "station",
+              "slot": "facade",
+              "size": 100,
+              "dx": 0,
+              "dy": 0
+            },
+            {
+              "actorId": "station",
+              "slot": "roof",
+              "size": 100,
+              "dx": 0,
+              "dy": 0
+            }
+          ]
+        }
+      ],
+      "spatial": {
+        "view": "top",
+        "yaw": 0,
+        "cuts": [
+          {
+            "at": 2.5,
+            "view": "oblique",
+            "yaw": 45
+          }
+        ]
+      },
+      "lighting": 0
+    }
+  ],
+  "variants": [
+    {
+      "id": "variant-aurora",
+      "name": "Aurora",
+      "assetId": "symbol-emblem",
+      "parameters": {
+        "symbolDesign": {
+          "surface": "emblem",
+          "pattern": "solid",
+          "background": "#294f70",
+          "accent": "#f3d68c",
+          "border": "#f3d68c",
+          "borderWidth": 3,
+          "layers": [
+            {
+              "shape": "star",
+              "color": "#f3d68c",
+              "x": 0,
+              "y": 0,
+              "size": 85,
+              "rotation": 0,
+              "opacity": 100
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "variant-terra",
+      "name": "Terra",
+      "assetId": "symbol-emblem",
+      "parameters": {
+        "symbolDesign": {
+          "surface": "emblem",
+          "pattern": "solid",
+          "background": "#427361",
+          "accent": "#e8d7b0",
+          "border": "#e8d7b0",
+          "borderWidth": 3,
+          "layers": [
+            {
+              "shape": "sun",
+              "color": "#e8d7b0",
+              "x": 0,
+              "y": 0,
+              "size": 85,
+              "rotation": 0,
+              "opacity": 100
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
