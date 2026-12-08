@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#14211c">
+  <meta name="description" content="Anima personajes vectoriales con herramientas, vehículos, clima cambiante y guiones JSON.">
+  <title>Fauna Studio · Editor de animación</title>
+  <link rel="icon" href="/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <img src="/icon.svg" alt="" width="36" height="36">
+      <span>Fauna<span class="brand-studio"> Studio</span></span>
+    </div>
+    <div class="project-heading">
+      <span class="muted" data-icon="folder"></span>
+      <button id="rename-project" class="text-button" type="button" title="Cambiar nombre del proyecto"><span id="project-title"></span><span data-icon="chevron"></span></button>
+    </div>
+    <div class="top-actions">
+      <button id="open-json" class="button button-neutral" type="button"><span data-icon="code"></span><span>Guion JSON</span></button>
+      <button id="open-export" class="button button-primary" type="button"><span data-icon="download"></span><span>Exportar</span></button>
+    </div>
+  </header>
+
+  <main class="workspace">
+    <aside class="library panel" aria-labelledby="library-title">
+      <div class="panel-heading">
+        <div class="heading-icon" data-icon="library"></div>
+        <div><h1 id="library-title">Biblioteca</h1><p>Ilustraciones vectoriales</p></div>
+      </div>
+      <div class="library-tabs" role="group" aria-label="Tipo de ilustración">
+        <button id="show-animals" type="button" aria-pressed="true"><span data-icon="paw"></span>Animales</button>
+        <button id="show-flowers" type="button" aria-pressed="false"><span data-icon="flower"></span>Flores</button>
+        <button id="show-characters" type="button" aria-pressed="false"><span data-icon="person"></span>Personajes</button>
+        <button id="show-world" type="button" aria-pressed="false"><span data-icon="tree"></span>Mundo</button>
+      </div>
+      <label class="search-field"><span data-icon="search"></span><input id="animal-search" type="search" placeholder="Buscar animales…" aria-label="Buscar animales"></label>
+      <div id="animal-filters" class="filters" aria-label="Filtrar animales"></div>
+      <div class="library-label"><span>COLECCIÓN</span><span id="animal-count"></span></div>
+      <div id="animal-list" class="animal-grid"></div>
+      <div class="library-footer">
+        <div class="library-actions">
+          <button id="open-quick-add" type="button" class="button button-neutral quick-add-button" aria-haspopup="dialog" aria-keyshortcuts="N" title="Añadir por nombre (N)"><span data-icon="type"></span>Añadir por nombre</button>
+          <button id="open-animal" type="button" class="button button-neutral import-animal" aria-label="Importar SVG" title="Importar SVG"><span data-icon="upload"></span></button>
+        </div>
+        <button id="open-generate" type="button" class="generate-button">
+          <span class="generate-icon" data-icon="sparkles"></span>
+          <span><strong>Generar con IA</strong><small>De guion a animación</small></span>
+          <span data-icon="chevron-right" class="generate-chevron"></span>
+        </button>
+      </div>
+    </aside>
+
+    <section class="viewer" aria-labelledby="viewer-title">
+      <div class="viewer-bar">
+        <div class="viewer-title"><span data-icon="canvas"></span><h2 id="viewer-title">Vista de escena</h2></div>
+        <div class="viewer-tools">
+          <button id="open-environments" class="button environment-button" type="button" aria-haspopup="dialog"><span data-icon="environments"></span><span>Entornos</span></button>
+          <button id="undo" class="icon-button" type="button" aria-label="Deshacer" title="Deshacer (Ctrl+Z)" data-icon="undo"></button>
+          <button id="redo" class="icon-button" type="button" aria-label="Rehacer" title="Rehacer (Ctrl+Mayús+Z)" data-icon="redo"></button>
+          <span class="divider"></span>
+          <button id="toggle-grid" class="icon-button" type="button" aria-label="Mostrar cuadrícula" title="Cuadrícula" aria-pressed="false" data-icon="grid"></button>
+          <select id="zoom" aria-label="Zoom del lienzo"><option value="1">Ajustar</option><option value=".75">75%</option><option value=".5">50%</option><option value="1.25">125%</option><option value="1.5">150%</option></select>
+          <button id="fullscreen" class="icon-button" type="button" aria-label="Pantalla completa" title="Pantalla completa" data-icon="expand"></button>
+        </div>
+      </div>
+      <div id="stage" class="stage">
+        <div class="frame" id="frame">
+          <svg id="stage-svg" viewBox="0 0 960 540" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Vista previa de la animación">
+            <g id="stage-filter-definition"></g>
+            <g id="stage-composition">
+              <g id="stage-background"></g>
+              <g id="stage-figures"></g>
+              <g id="stage-effects" pointer-events="none"></g>
+            </g>
+            <g id="stage-grid" pointer-events="none"></g>
+            <g id="stage-transition" pointer-events="none"></g>
+          </svg>
+        </div>
+      </div>
+      <div class="viewer-footer">
+        <span class="scene-label"><span data-icon="layers"></span><span id="current-scene"></span></span>
+        <span class="dimensions"><span id="current-environment" class="environment-name"></span><span>960 × 540</span></span>
+      </div>
+    </section>
+
+    <aside class="properties panel" aria-labelledby="properties-title">
+      <div class="panel-heading">
+        <div class="heading-icon" data-icon="sliders"></div>
+        <div><h2 id="properties-title">Propiedades</h2><p>Escena y elementos</p></div>
+      </div>
+      <div class="inspector-content">
+        <div class="inspector-section">
+          <div class="section-heading"><span data-icon="canvas"></span><h3>Escena</h3></div>
+          <label class="field"><span>Nombre</span><input id="scene-name" maxlength="120" autocomplete="off"></label>
+          <label class="field"><span>Fondo</span><span class="background-field"><span id="background-swatch"></span><select id="scene-background" aria-label="Fondo de escena"></select></span></label>
+          <label id="atmosphere-control" class="atmosphere-control" hidden><input id="scene-atmosphere" type="checkbox"><span>Atmósfera animada</span></label>
+          <label class="field"><span>Duración</span><span class="unit-field"><input id="scene-duration" aria-label="Duración en segundos" type="number" min=".5" max="60" step=".5"><span>s</span></span></label>
+          <div class="biome-light">
+            <label class="biome-light-label" for="scene-lighting"><span data-icon="sun"></span><span>Luz del bioma</span><output id="lighting-value" for="scene-lighting"></output></label>
+            <input id="scene-lighting" type="range" min="0" max="100" step="1" aria-describedby="lighting-name">
+            <span id="lighting-name" class="lighting-name"></span>
+          </div>
+          <details id="weather-panel" class="particle-panel weather-panel">
+            <summary><span class="section-heading"><span data-icon="weather"></span><span class="particle-title">Clima</span><span id="weather-summary" class="count-pill weather-summary"></span><span data-icon="chevron" class="particle-chevron"></span></span></summary>
+            <div class="two-fields weather-fields">
+              <label class="field"><span>Inicio</span><select id="weather-start"></select></label>
+              <label class="field"><span>Final</span><select id="weather-end"></select></label>
+            </div>
+            <label class="weather-range" for="weather-intensity"><span>Intensidad</span><output id="weather-intensity-value" for="weather-intensity"></output><input id="weather-intensity" type="range" min="1" max="100" step="1"></label>
+            <label class="weather-range" for="weather-transition"><span>Momento del cambio</span><output id="weather-transition-value" for="weather-transition"></output><input id="weather-transition" type="range" min="0" max="100" step="1"></label>
+          </details>
+        </div>
+        <div class="inspector-section layer-section">
+          <details id="filter-panel" class="particle-panel scene-style-panel">
+            <summary><span class="section-heading"><span data-icon="sliders"></span><span class="particle-title">Filtro visual</span><span id="filter-summary" class="count-pill"></span><span data-icon="chevron" class="particle-chevron"></span></span></summary>
+            <label class="field"><span>Estilo</span><select id="scene-filter"></select></label>
+            <label class="weather-range" for="filter-strength"><span>Intensidad</span><output id="filter-strength-value" for="filter-strength"></output><input id="filter-strength" type="range" min="0" max="100" step="1"></label>
+            <button id="open-filters" class="button button-neutral add-particle" type="button">Comparar filtros</button>
+          </details>
+          <details id="transition-panel" class="particle-panel scene-style-panel">
+            <summary><span class="section-heading"><span data-icon="film"></span><span class="particle-title">Transición</span><span id="transition-summary" class="count-pill"></span><span data-icon="chevron" class="particle-chevron"></span></span></summary>
+            <label class="field"><span>Salida a la siguiente escena</span><select id="scene-transition"></select></label>
+            <label class="field"><span>Duración en segundos</span><input id="transition-duration" type="number" min=".25" max="3" step=".05"></label>
+            <button id="preview-transition" class="button button-neutral add-particle" type="button">Ver la transición</button>
+          </details>
+        </div>
+        <div class="inspector-section layer-section">
+          <details id="particle-panel" class="particle-panel">
+            <summary><span class="section-heading"><span data-icon="particles"></span><span class="particle-title">Partículas</span><span id="particle-count" class="count-pill">0</span><span data-icon="chevron" class="particle-chevron"></span></span></summary>
+            <div id="particle-list" class="particle-list"></div>
+            <button id="add-particle" type="button" class="button button-neutral add-particle"><span data-icon="plus"></span>Añadir efecto</button>
+          </details>
+        </div>
+        <div class="inspector-section layer-section">
+          <div class="section-heading"><span data-icon="layers"></span><h3>Capas</h3><span id="layer-count" class="count-pill"></span></div>
+          <div id="layers" class="layer-list"></div>
+        </div>
+        <div id="animal-properties" class="inspector-section element-section" hidden>
+          <div class="section-heading"><span data-icon="move"></span><h3>Transformación</h3></div>
+          <label class="field"><span>Animación</span><select id="animal-animation"></select></label>
+          <div class="two-fields">
+            <label class="field"><span>Posición X</span><input id="animal-x" type="number" min="0" max="960" step="1"></label>
+            <label class="field"><span>Posición Y</span><input id="animal-y" type="number" min="0" max="540" step="1"></label>
+          </div>
+          <div class="two-fields">
+            <label class="field"><span>Escala</span><input id="animal-scale" type="number" min=".15" max="3" step=".05"></label>
+            <div class="field"><span>Orientación</span><button type="button" id="animal-flip" class="button button-neutral flip-button" aria-pressed="false"><span data-icon="flip"></span>Voltear</button></div>
+          </div>
+          <div class="action-settings">
+            <label class="field"><span class="action-label"><span data-icon="tool"></span>Acción</span><select id="animal-action"></select></label>
+            <label id="action-asset-field" class="field" hidden><span id="action-asset-label">Herramienta</span><select id="action-asset"></select></label>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <section class="timeline" aria-labelledby="timeline-title">
+      <div class="timeline-bar">
+        <div class="viewer-title"><span data-icon="timeline"></span><h2 id="timeline-title">Línea de tiempo</h2></div>
+        <div class="transport">
+          <button id="previous" class="icon-button" type="button" aria-label="Escena anterior" title="Escena anterior" data-icon="previous"></button>
+          <button id="play" class="play-button" type="button" aria-label="Reproducir" title="Reproducir (espacio)" data-icon="play"></button>
+          <button id="next" class="icon-button" type="button" aria-label="Escena siguiente" title="Escena siguiente" data-icon="next"></button>
+          <span class="divider"></span>
+          <button id="loop" class="icon-button" type="button" aria-label="Repetir animación" aria-pressed="false" title="Repetir animación" data-icon="repeat"></button>
+        </div>
+        <output class="timecode" id="timecode">00:00.0 <span>/ 00:12.0</span></output>
+      </div>
+      <div class="timeline-body">
+        <div class="track-label"><span data-icon="film"></span><span>Escenas</span></div>
+        <div id="track" class="track">
+          <div id="ruler" class="ruler" aria-hidden="true"></div>
+          <input id="seek" type="range" min="0" max="12" step=".01" value="0" aria-label="Posición en la línea de tiempo">
+          <div id="clips" class="clips"></div>
+          <div id="playhead" class="playhead" aria-hidden="true"></div>
+        </div>
+      </div>
+      <div class="timeline-footer">
+        <button id="add-scene" class="button add-scene" type="button"><span data-icon="plus"></span>Añadir escena</button>
+        <div class="scene-actions">
+          <button id="copy-scene" class="icon-button" type="button" aria-label="Duplicar escena" title="Duplicar escena" data-icon="copy"></button>
+          <button id="delete-scene" class="icon-button" type="button" aria-label="Eliminar escena" title="Eliminar escena" data-icon="trash"></button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <dialog id="environments-dialog" class="modal environment-modal" aria-labelledby="environments-title">
+    <form method="dialog" class="modal-heading">
+      <div><h2 id="environments-title">Entornos</h2><p>Cambia el fondo de la escena o abre un proyecto de ejemplo.</p></div>
+      <button class="icon-button" aria-label="Cerrar" data-icon="close"></button>
+    </form>
+    <div class="environment-switch" role="group" aria-label="Vista de entornos">
+      <button id="show-backgrounds" class="button" type="button" aria-pressed="true"><span data-icon="canvas"></span>Fondos</button>
+      <button id="show-presets" class="button" type="button" aria-pressed="false"><span data-icon="film"></span>Demostraciones</button>
+    </div>
+    <div id="background-gallery" class="environment-gallery" aria-label="Fondos"></div>
+    <div id="preset-gallery" class="environment-gallery" aria-label="Demostraciones" hidden></div>
+  </dialog>
+  <dialog id="json-dialog" class="modal">
+    <form method="dialog" class="modal-heading"><div><h2>Guion JSON</h2><p>Edita o importa el guion de tu animación.</p></div><button class="icon-button" aria-label="Cerrar" data-icon="close"></button></form>
+    <label class="field"><span class="sr-only">Guion en formato JSON</span><textarea id="json-input" spellcheck="false" autocomplete="off"></textarea></label>
+    <p id="json-error" class="message" role="alert"></p>
+    <div class="modal-actions"><label class="button button-neutral import-button"><span data-icon="upload"></span>Importar archivo<input id="json-file" type="file" accept=".json,application/json" class="sr-only"></label><button id="apply-json" type="button" class="button button-primary"><span data-icon="check"></span>Aplicar guion</button></div>
+  </dialog>
+  <dialog id="filters-dialog" class="modal environment-modal" aria-labelledby="filters-title">
+    <form method="dialog" class="modal-heading"><div><h2 id="filters-title">Filtros visuales</h2><p>Compara los estilos sobre la escena actual.</p></div><button class="icon-button" aria-label="Cerrar" data-icon="close"></button></form>
+    <div id="filters-gallery" class="environment-gallery" aria-label="Filtros disponibles"></div>
+  </dialog>
+  <dialog id="generate-dialog" class="modal">
+    <form method="dialog" class="modal-heading"><div><h2>Generar con IA</h2><p>Convierte una idea o un guion JSON en escenas editables.</p></div><button class="icon-button" aria-label="Cerrar" data-icon="close"></button></form>
+    <p id="generate-offline-help" class="input-hint" hidden>Para generar con OpenAI, descomprime el proyecto, ejecuta <code>npm run dev</code> y abre <code>http://localhost:3000</code>.</p>
+    <form id="generate-form">
+      <label class="field"><span>Idea o guion</span><textarea id="generate-input" required maxlength="12000" placeholder="Un panda riega el jardín. Empieza a llover y una golondrina pasa volando…"></textarea></label>
+      <div id="api-key-settings">
+        <label class="field"><span>Clave de la API de OpenAI</span><input id="api-key" type="password" placeholder="sk-…" autocomplete="off"></label>
+        <p class="input-hint">La clave se envía al servidor para esta solicitud y se borra del formulario.</p>
+      </div>
+      <p id="generate-error" class="message" role="status"></p>
+      <div class="modal-actions"><button class="button button-primary" id="generate-submit" type="submit"><span data-icon="sparkles"></span><span>Generar escenas</span></button></div>
+    </form>
+  </dialog>
+  <dialog id="quick-add-dialog" class="modal compact" aria-labelledby="quick-add-title">
+    <form method="dialog" class="modal-heading"><div><h2 id="quick-add-title">Añadir por nombre</h2><p>Escribe un nombre o un sinónimo para buscar en toda la biblioteca.</p></div><button class="icon-button" aria-label="Cerrar" data-icon="close"></button></form>
+    <form id="quick-add-form">
+      <label class="search-field quick-search"><span data-icon="search"></span><input id="quick-add-input" type="search" autocomplete="off" aria-label="Nombre del elemento" placeholder="Martillo, tractor, golondrina…"></label>
+      <div id="quick-add-results" class="quick-add-results" aria-label="Resultados de búsqueda"></div>
+      <div class="modal-actions"><button id="quick-add-submit" type="submit" class="button button-primary"><span data-icon="plus"></span>Añadir a la escena</button></div>
+    </form>
+  </dialog>
+  <dialog id="animal-dialog" class="modal compact">
+    <form method="dialog" class="modal-heading"><div><h2>Importar SVG</h2><p>Guarda una ilustración vectorial en tu biblioteca.</p></div><button class="icon-button" aria-label="Cerrar" data-icon="close"></button></form>
+    <form id="animal-form">
+      <label class="field"><span>Nombre</span><input id="custom-name" required maxlength="60" autocomplete="off" placeholder="Árbol de copa redonda"></label>
+      <label class="field"><span>Grupo</span><select id="custom-group"><option>Mamíferos</option><option>Aves</option><option>Insectos</option><option>Reptiles</option><option>Anfibios</option><option>Peces</option><option>Invertebrados</option><option>Flores</option><option>Extraterrestres</option><option>Personas</option><option>Árboles</option><option>Rocas</option><option>Objetos</option><option>Herramientas</option><option>Vehículos</option><option>Instrumentos</option></select></label>
+      <label class="field"><span>Archivo SVG</span><input id="custom-file" type="file" required accept=".svg,image/svg+xml"></label>
+      <p id="custom-error" class="message" role="alert"></p>
+      <div class="modal-actions"><button class="button button-primary" type="submit"><span data-icon="plus"></span>Añadir a la biblioteca</button></div>
+    </form>
+  </dialog>
+  <dialog id="export-dialog" class="modal compact">
+    <form method="dialog" class="modal-heading"><div><h2>Exportar proyecto</h2><p>Elige el formato de descarga.</p></div><button class="icon-button" aria-label="Cerrar" data-icon="close"></button></form>
+    <div class="download-list">
+      <button type="button" class="download-option" data-export="video"><span data-icon="film"></span><span><strong>Vídeo WebM</strong><small>Animación completa</small></span><span data-icon="download"></span></button>
+      <button type="button" class="download-option" data-export="svg"><span data-icon="canvas"></span><span><strong>Imagen SVG</strong><small>Fotograma actual en formato vectorial</small></span><span data-icon="download"></span></button>
+      <button type="button" class="download-option" data-export="json"><span data-icon="code"></span><span><strong>Guion JSON</strong><small>Proyecto editable</small></span><span data-icon="download"></span></button>
+    </div>
+    <p id="export-status" class="message" role="status"></p>
+  </dialog>
+  <dialog id="rename-dialog" class="modal compact">
+    <form method="dialog" class="modal-heading"><div><h2>Nombre del proyecto</h2></div><button class="icon-button" aria-label="Cerrar" data-icon="close"></button></form>
+    <form id="rename-form"><label class="field"><span class="sr-only">Nombre del proyecto</span><input id="name-input" required maxlength="120"></label><div class="modal-actions"><button class="button button-primary" type="submit">Guardar nombre</button></div></form>
+  </dialog>
+  <div id="toast" class="toast" role="status" hidden><span data-icon="check"></span><span id="toast-text"></span></div>
+  <script type="module" src="/app.mjs"></script>
+</body>
+</html>
