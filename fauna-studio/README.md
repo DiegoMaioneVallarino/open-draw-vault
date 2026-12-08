@@ -397,3 +397,16 @@ Atajos: Ctrl+D (duplicar), Ctrl+G (agrupar), Ctrl+Mayús+G (separar), Ctrl+A (se
 Los campos opcionales `groupId`, `locked`, `hidden` y `sets` son compatibles con el formato de proyecto `version: 2`. Favoritos y los últimos 50 recursos añadidos se guardan localmente en el navegador, con filtros por biblioteca. Prueba **Entornos → Demostraciones → Laboratorio de composición**, o importa `examples/composition-market.json`.
 
 Verificación: `FAUNA_TEST_RENDER=1 npm test` (en CMD: `set FAUNA_TEST_RENDER=1 && npm test`), `npm run build` y `npm run build:offline`. Las pruebas del motor no sustituyen las pruebas de interacción con ratón/táctil en un navegador real; el navegador del entorno de desarrollo bloqueó la navegación por políticas administrativas.
+
+## v0.19.0 — Intelligent Narrative Director
+
+`POST /api/generate` utiliza por defecto el director inteligente. Conserva `{project}` y añade `report` con reparto, solicitudes, sustituciones, avisos y acontecimientos compilados. Los clientes antiguos pueden seleccionar `mode: "legacy"`.
+
+- Plan narrativo: reparto lógico, escenas, narración, duración, cultura y decisiones opcionales, con identificadores estables.
+- Recuperación local: hasta ocho candidatos por rol según familia, nombre/alias y cultura. Es búsqueda léxica, no embeddings.
+- Casting: selección restringida a candidatos, en lotes de hasta 12 roles. Apariencia persistente y parámetros comprobados.
+- Composición: lotes de hasta cuatro escenas. Capas, cámara, ambiente y acciones. Las apariciones ausentes se recuperan con aviso; los cambios locales se limitan a transformación, expresión, pose y movimiento.
+- Coreografía: los doce acontecimientos se compilan con `compileEvent`; las pistas incompatibles o solapadas se descartan con avisos.
+- Validación: el mismo `validateProject` del editor comprueba la salida y se informa de ramas inaccesibles. El informe aparece antes de abrir el storyboard; el proyecto no se sustituye hasta aplicarlo.
+
+`npm run dev` y **Generar con IA** requieren clave OpenAI o `OPENAI_API_KEY` en el servidor. La build autónoma permite editar pero no generar desde `file:`. La generación por etapas requiere varias llamadas (tres para un reparto de hasta 12 roles y hasta cuatro escenas); historias largas pueden consumir más tokens y tiempo. Cada llamada tiene un límite de 90 s. No hay reintentos automáticos ni verificación con una clave real. La reparación es determinista y limitada, no garantiza exactitud narrativa/histórica. Las pruebas utilizan un proveedor simulado. `FAUNA_TEST_RENDER=1 npm test` activa además las pruebas de vídeo. El build Worker enlaza módulos del motor en un solo archivo sin dependencias nuevas.

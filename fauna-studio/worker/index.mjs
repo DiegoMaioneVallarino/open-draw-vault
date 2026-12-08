@@ -1,3 +1,4 @@
+import { directStory, directorCatalog } from '../dist/intelligent-director.mjs'
 const kindLabels = {
   animal: 'animal',
   flower: 'flor',
@@ -273,6 +274,28 @@ async function generate(request, env, catalog, sceneOptions) {
     availableFigures = extendedCatalog(catalog, data.customAnimals)
   } catch (error) {
     return jsonResponse({ error: error.message }, 400)
+  }
+
+  if (data.mode !== 'legacy') {
+    try {
+      const additions=availableFigures.filter(a=>!catalog.some(b=>b.id===a.id));
+      const result=await directStory({script,assets:directorCatalog(additions),signal:request.signal,complete:async ({stage,instructions,input,schema,signal})=>{
+        const response=await fetch('https://api.openai.com/v1/responses',{
+          method:'POST',headers:{Authorization:`Bearer ${key}`,'Content-Type':'application/json'},
+          signal:AbortSignal.any([signal,AbortSignal.timeout(90_000)]),
+          body:JSON.stringify({model,store:false,instructions,input,max_output_tokens:12000,text:{format:{type:'json_schema',name:'fauna_'+stage,strict:true,schema}}}),
+        });
+        if(!response.ok){const [message,status]=providerErrors.get(response.status)??['OpenAI no pudo completar la etapa.',502];throw Object.assign(Error(message),{status});}
+        const result=await response.json();
+        const serialized=(result.output??[]).flatMap(i=>i.content??[]).filter(i=>i.type==='output_text').map(i=>i.text).join('');
+        if(result.status==='incomplete'||!serialized)throw Object.assign(Error('Respuesta incompleta en '+stage+'. Reduce la extensión del guion.'),{status:422});
+        try{return JSON.parse(serialized);}catch{throw Object.assign(Error('JSON inválido en '+stage+'.'),{status:502});}
+      }});
+      return jsonResponse(result);
+    } catch(error) {
+      const status=error.status??(error.name==='TimeoutError'?504:error.name==='AbortError'?499:422);
+      return jsonResponse({error:error.name==='TimeoutError'?'Una etapa de generación superó el tiempo límite.':error.name==='AbortError'?'Generación cancelada.':error.message},status);
+    }
   }
 
   try {

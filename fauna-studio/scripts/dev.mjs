@@ -36,7 +36,10 @@ createServer(async (incoming, outgoing) => {
     const url = new URL(incoming.url, `http://${incoming.headers.host}`)
     const method = incoming.method
     const body = method === 'GET' || method === 'HEAD' ? undefined : Readable.toWeb(incoming)
-    const request = new Request(url, { method, headers: incoming.headers, body, duplex: 'half' })
+    const controller=new AbortController();
+    incoming.once('aborted',()=>controller.abort());
+    outgoing.once('close',()=>{if(!outgoing.writableEnded)controller.abort();});
+    const request = new Request(url, { method, headers: incoming.headers, body, duplex: 'half', signal:controller.signal })
     const assets = {}
     const path = url.pathname === '/' ? '/index.html' : url.pathname
     const filename = resolve(directory, `.${decodeURIComponent(path)}`)
