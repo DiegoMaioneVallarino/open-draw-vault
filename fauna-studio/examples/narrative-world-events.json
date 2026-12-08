@@ -1,0 +1,187 @@
+{
+  "version": 2,
+  "title": "Historias de mundos en movimiento",
+  "scenes": [
+    {
+      "sceneId": "scene-1",
+      "narration": "",
+      "name": "Llegada al poblado",
+      "duration": 6,
+      "background": "desert",
+      "animals": [
+        {
+          "id": "group-caravan",
+          "actorId": "caravana",
+          "assetId": "group-caravan",
+          "x": 160,
+          "y": 450,
+          "scale": 1.2,
+          "animation": "idle",
+          "flip": false,
+          "actions": [
+            {
+              "type": "move",
+              "start": 0,
+              "length": 4.8,
+              "x": 590,
+              "y": 450
+            },
+            {
+              "type": "wait",
+              "start": 4.8,
+              "length": 1.2
+            }
+          ]
+        },
+        {
+          "id": "world-egypt",
+          "actorId": "poblado",
+          "assetId": "world-egypt",
+          "x": 700,
+          "y": 450,
+          "scale": 2.3,
+          "animation": "idle",
+          "flip": false
+        }
+      ]
+    },
+    {
+      "sceneId": "scene-2",
+      "narration": "",
+      "name": "Un edificio se levanta",
+      "duration": 6,
+      "background": "savanna",
+      "animals": [
+        {
+          "id": "person-custom-worker",
+          "actorId": "constructor",
+          "assetId": "person-custom-worker",
+          "x": 270,
+          "y": 455,
+          "scale": 1.35,
+          "animation": "idle",
+          "flip": false,
+          "actions": [
+            {
+              "type": "motion",
+              "start": 0,
+              "length": 6,
+              "clip": "wave"
+            }
+          ]
+        },
+        {
+          "id": "building-house",
+          "actorId": "edificio",
+          "assetId": "building-house",
+          "x": 650,
+          "y": 445,
+          "scale": 2.3,
+          "animation": "idle",
+          "flip": false,
+          "actions": [
+            {
+              "type": "scale",
+              "start": 0,
+              "length": 6,
+              "from": 0.15,
+              "to": 2.3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "scene-3",
+      "narration": "",
+      "name": "La migración",
+      "duration": 6,
+      "background": "savanna",
+      "animals": [
+        {
+          "id": "group-herd",
+          "actorId": "manada",
+          "assetId": "group-herd",
+          "x": 150,
+          "y": 440,
+          "scale": 1.5,
+          "animation": "idle",
+          "flip": false,
+          "actions": [
+            {
+              "type": "move",
+              "start": 0,
+              "length": 6,
+              "x": 670,
+              "y": 440
+            }
+          ]
+        },
+        {
+          "id": "group-flock",
+          "actorId": "aves",
+          "assetId": "group-flock",
+          "x": 280,
+          "y": 180,
+          "scale": 1.3,
+          "animation": "idle",
+          "flip": false,
+          "actions": [
+            {
+              "type": "move",
+              "start": 0,
+              "length": 6,
+              "x": 800,
+              "y": 180
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "scene-4",
+      "narration": "",
+      "name": "La revelación",
+      "duration": 6,
+      "background": "forest",
+      "animals": [
+        {
+          "id": "person-custom",
+          "actorId": "criatura",
+          "assetId": "person-custom",
+          "x": 480,
+          "y": 455,
+          "scale": 1.35,
+          "animation": "idle",
+          "flip": false,
+          "actions": [
+            {
+              "type": "hide",
+              "start": 0,
+              "length": 1.5
+            },
+            {
+              "type": "show",
+              "start": 1.5,
+              "length": 1.5
+            },
+            {
+              "type": "scale",
+              "start": 3,
+              "length": 1.5,
+              "from": 1.35,
+              "to": 1.9575
+            },
+            {
+              "type": "scale",
+              "start": 4.5,
+              "length": 1.5,
+              "from": 1.9575,
+              "to": 1.35
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

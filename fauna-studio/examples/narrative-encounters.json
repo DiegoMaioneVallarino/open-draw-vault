@@ -1,0 +1,239 @@
+{
+  "version": 2,
+  "title": "Encuentros y despedidas",
+  "scenes": [
+    {
+      "sceneId": "scene-1",
+      "narration": "",
+      "name": "El encuentro",
+      "duration": 6,
+      "background": "savanna",
+      "animals": [
+        {
+          "id": "person-custom-traveler",
+          "actorId": "viajera",
+          "assetId": "person-custom-traveler",
+          "x": 200,
+          "y": 455,
+          "scale": 1.35,
+          "animation": "idle",
+          "flip": false,
+          "actions": [
+            {
+              "type": "move",
+              "start": 0,
+              "length": 3.9,
+              "x": 360,
+              "y": 455
+            },
+            {
+              "type": "motion",
+              "start": 3.9,
+              "length": 2.1,
+              "clip": "wave"
+            }
+          ]
+        },
+        {
+          "id": "person-custom-merchant",
+          "actorId": "mercader",
+          "assetId": "person-custom-merchant",
+          "x": 740,
+          "y": 455,
+          "scale": 1.35,
+          "animation": "idle",
+          "flip": false,
+          "actions": [
+            {
+              "type": "move",
+              "start": 0,
+              "length": 3.9,
+              "x": 580,
+              "y": 455
+            },
+            {
+              "type": "motion",
+              "start": 3.9,
+              "length": 2.1,
+              "clip": "wave"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "scene-2",
+      "narration": "",
+      "name": "La conversación",
+      "duration": 6,
+      "background": "forest",
+      "animals": [
+        {
+          "id": "person-custom-traveler",
+          "actorId": "viajera",
+          "assetId": "person-custom-traveler",
+          "x": 365,
+          "y": 455,
+          "scale": 1.35,
+          "animation": "idle",
+          "flip": false,
+          "actions": [
+            {
+              "type": "motion",
+              "start": 0,
+              "length": 1.8,
+              "clip": "talk"
+            },
+            {
+              "type": "wait",
+              "start": 1.8,
+              "length": 2.1
+            },
+            {
+              "type": "motion",
+              "start": 3.9,
+              "length": 2.1,
+              "clip": "talk"
+            }
+          ]
+        },
+        {
+          "id": "person-custom-merchant",
+          "actorId": "mercader",
+          "assetId": "person-custom-merchant",
+          "x": 595,
+          "y": 455,
+          "scale": 1.35,
+          "animation": "idle",
+          "flip": false,
+          "actions": [
+            {
+              "type": "wait",
+              "start": 0,
+              "length": 1.8
+            },
+            {
+              "type": "motion",
+              "start": 1.8,
+              "length": 2.1,
+              "clip": "talk"
+            },
+            {
+              "type": "wait",
+              "start": 3.9,
+              "length": 2.1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "scene-3",
+      "narration": "",
+      "name": "La celebración",
+      "duration": 6,
+      "background": "savanna",
+      "animals": [
+        {
+          "id": "person-custom-traveler",
+          "actorId": "viajera",
+          "assetId": "person-custom-traveler",
+          "x": 200,
+          "y": 455,
+          "scale": 1.35,
+          "animation": "idle",
+          "flip": false,
+          "actions": [
+            {
+              "type": "motion",
+              "start": 0,
+              "length": 6,
+              "clip": "dance"
+            }
+          ]
+        },
+        {
+          "id": "person-custom-merchant",
+          "actorId": "mercader",
+          "assetId": "person-custom-merchant",
+          "x": 740,
+          "y": 455,
+          "scale": 1.35,
+          "animation": "idle",
+          "flip": false,
+          "actions": [
+            {
+              "type": "motion",
+              "start": 0,
+              "length": 6,
+              "clip": "dance"
+            }
+          ]
+        }
+      ],
+      "sounds": [
+        {
+          "type": "bell",
+          "at": 0
+        }
+      ]
+    },
+    {
+      "sceneId": "scene-4",
+      "narration": "",
+      "name": "La despedida",
+      "duration": 6,
+      "background": "desert",
+      "animals": [
+        {
+          "id": "person-custom-traveler",
+          "actorId": "viajera",
+          "assetId": "person-custom-traveler",
+          "x": 200,
+          "y": 455,
+          "scale": 1.35,
+          "animation": "idle",
+          "flip": false,
+          "actions": [
+            {
+              "type": "motion",
+              "start": 0,
+              "length": 1.8,
+              "clip": "wave"
+            },
+            {
+              "type": "move",
+              "start": 1.8,
+              "length": 4.2,
+              "x": 900,
+              "y": 450
+            }
+          ]
+        },
+        {
+          "id": "person-custom-merchant",
+          "actorId": "mercader",
+          "assetId": "person-custom-merchant",
+          "x": 740,
+          "y": 455,
+          "scale": 1.35,
+          "animation": "idle",
+          "flip": false,
+          "actions": [
+            {
+              "type": "motion",
+              "start": 0,
+              "length": 1.8,
+              "clip": "wave"
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "mode": "follow",
+        "zoom": 1.35,
+        "target": "viajera"
+      }
+    }
+  ]
+}

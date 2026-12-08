@@ -375,3 +375,13 @@ Pruebas: `npm test`; para incluir exportaciones MP4 reales, `FAUNA_TEST_RENDER=1
 - Dos demostraciones, seis escenas: `examples/motion-character-lab.json` y `examples/motion-world-lab.json`. Compatibilidad con JSON, inspector, variantes, renderizador común y esquema AI. Los metadatos del servidor indican los clips compatibles.
 - Alcance: rigs procedurales básicos, no editor de huesos ni cinemática inversa, retargeting, colisiones, contacto exacto con el suelo, lip sync fonético ni pistas de clips arbitrarios. Las ilustraciones antiguas sin rig conservan su movimiento previo; grupos de v0.14 conservan su movimiento colectivo. La flexión de piernas no simula una silla ni desplaza todo el torso. Los atuendos largos pueden ocultar las extremidades.
 - Pruebas: `npm test`; para habilitar MP4 real, `FAUNA_TEST_RENDER=1 npm test` en Linux/macOS, o `set FAUNA_TEST_RENDER=1&& npm test` en CMD.
+
+### v0.17.0 — Narrative Event Engine
+
+En el Storyboard, abre **Acontecimientos narrativos**, elige una de las doce recetas, asigna uno o dos actores existentes, indica el intervalo y, cuando corresponda, el destino. La propuesta puede reproducirse y explorarse con el cabezal antes de añadirla a las pistas. El botón «Aplicar al editor» conserva los cambios en el proyecto. Los conflictos de tiempo se rechazan sin sobrescribir pistas existentes.
+
+- Encuentro, conversación, despedida, llegada, viaje, migración, desfile, celebración, construcción, revelación, evacuación y transformación de escala.
+- Dos nuevos cues editables: `motion` con `clip` (según rig), y `scale` con `from`/`to` (.15–3). Los gestos tienen entrada y salida suavizadas y la escala se interpola linealmente. La construcción representa crecimiento visual, no ensamblaje de piezas; la conversación no sintetiza audio de diálogo.
+- Las recetas compilan a las pistas existentes, sin añadir otro formato de persistencia. No existe edición de la receta original después de aceptar; se editan sus cues. La cámara opcional afecta toda la toma, y los sonidos opcionales se añaden al comienzo del evento.
+- La IA puede generar `motion` y `scale` en el esquema Worker; no se le exponen todavía las recetas como operaciones independientes. Los actores deben existir previamente y la primera versión admite uno o dos roles lógicos por acontecimiento (pueden ser agrupaciones enteras).
+- Demostraciones: Encuentros y despedidas e Historias de mundos en movimiento. Pruebas: `node --test tests/narrative-events.test.mjs` o `FAUNA_TEST_RENDER=1 npm test` (Linux/macOS; en CMD, `set FAUNA_TEST_RENDER=1` antes de `npm test`).

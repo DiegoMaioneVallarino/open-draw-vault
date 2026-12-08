@@ -60,6 +60,8 @@ function projectSchema(catalog, { actionOptions, animationOptions, backgroundOpt
     actorId:{type:'string'},
     actions:{type:'array',maxItems:64,items:{anyOf:[
       cue(['wait','turn','hide','show']),cue(['approach','behind'],{target:{type:'string'}}),
+      cue(['motion'],{clip:{type:'string',enum:['walk','run','jump','dance','wave','talk','breathe','sit','fly','swim','roll','spin']}}),
+      cue(['scale'],{from:{type:'number',minimum:.15,maximum:3},to:{type:'number',minimum:.15,maximum:3}}),
       cue(['move'],{x:{type:'number',minimum:0,maximum:960},y:{type:'number',minimum:0,maximum:540}}),
     ]}},
     id: { type: 'string', enum: catalog.map(({ id }) => id) },
@@ -127,6 +129,8 @@ function instructionsFor(catalog, { actionOptions, animationOptions, backgroundO
   return `Eres guionista de Fauna Studio, un editor de animaciones vectoriales 2D de animales, personajes, plantas, paisajes, herramientas, vehículos e instrumentos. Convierte el guion del usuario en un proyecto completo y coherente para el reproductor. Escribe sus títulos en el mismo idioma del usuario. Respeta la cantidad de escenas que pide y, si no indica cantidad, usa entre 2 y 4 escenas. La duración está en segundos.
 
 Dirige la cámara con fixed (zoom 1 para plano general), push o follow. Si eliges follow, target es el actorId seguido, en los demás modos usa null. Coloca solo los efectos sonoros pertinentes (thunder, bell, water) en segundos locales dentro de la duración. También puedes usar sounds vacío. Devuelve un sceneId único y el fragmento de narración de cada toma en narration. Usa castingNote para indicar toda sustitución de un recurso solicitado o una cadena vacía. Cada aparición tiene actorId: conserva el mismo actorId para el mismo individuo y el mismo recurso en todas las tomas. Usa identificadores ASCII que comiencen con letra. actions es una pista ordenada de eventos sin solapamientos en segundos locales (start y length positivos, start admite cero). Su final debe caber en la duración. Usa move hasta x,y; approach hasta la posición inicial de target; behind para pasar detrás de target; wait, turn, hide o show. target es otro actorId de la misma toma. Con pista, el desplazamiento sigue exclusivamente los eventos. Con actions vacío se usa animation. Interpreta las acciones en la secuencia de la narración.
+
+Para acontecimientos coordinados, distribuye acciones temporales en varios actorId. motion activa un clip compatible con el rig del recurso durante start/length (wave, talk, dance, etc. según clips); scale interpola from y to entre 0.15 y 3. No solapes acciones del mismo actor. Coordina conversaciones alternando talk y wait; para construcción estilizada usa scale.
 
 El lienzo mide 960 por 540 píxeles. x e y representan el centro inferior de cada figura y el origen queda arriba a la izquierda. El tamaño base es 200 por 160 píxeles. scale=1 es tamaño base. Distribuye las figuras para que sus siluetas se distingan. flip=true refleja horizontalmente una figura. El campo animals contiene todos los elementos vectoriales de la escena, incluidos personajes, plantas, rocas y objetos. Coloca primero los elementos del fondo y después los protagonistas y el primer plano.
 
