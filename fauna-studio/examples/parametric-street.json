@@ -1,0 +1,132 @@
+{
+  "version": 2,
+  "title": "Calle de los constructores",
+  "scenes": [
+    {
+      "sceneId": "scene-1",
+      "narration": "",
+      "name": "La calle",
+      "duration": 6,
+      "background": "savanna",
+      "animals": [
+        {
+          "id": "building-house",
+          "actorId": "actor-1-1",
+          "assetId": "building-house",
+          "x": 180,
+          "y": 410,
+          "scale": 1.4,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "floors": 3,
+            "wall": "#bb7860",
+            "roofColor": "#76564f",
+            "windows": 4
+          }
+        },
+        {
+          "id": "building-tower",
+          "actorId": "actor-1-2",
+          "assetId": "building-tower",
+          "x": 473,
+          "y": 418,
+          "scale": 1.75,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "floors": 6,
+            "damage": 35,
+            "seed": 13
+          }
+        },
+        {
+          "id": "building-workshop",
+          "actorId": "actor-1-3",
+          "assetId": "building-workshop",
+          "x": 763,
+          "y": 443,
+          "scale": 1.5,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "width": 1.4,
+            "material": "metal"
+          }
+        },
+        {
+          "id": "lion",
+          "actorId": "actor-1-4",
+          "assetId": "lion",
+          "x": 490,
+          "y": 493,
+          "scale": 0.65,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "primary": "#c7996d",
+            "variation": 18,
+            "seed": 43
+          }
+        }
+      ],
+      "lighting": 25
+    },
+    {
+      "sceneId": "scene-2",
+      "narration": "",
+      "name": "Otra configuración",
+      "duration": 5,
+      "background": "desert",
+      "animals": [
+        {
+          "id": "building-house",
+          "actorId": "actor-2-1",
+          "assetId": "building-house",
+          "x": 240,
+          "y": 453,
+          "scale": 1.65,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "floors": 4,
+            "windows": 5,
+            "roof": "dome",
+            "wall": "#d5c4a3",
+            "trim": "#fff2da"
+          }
+        },
+        {
+          "id": "building-house",
+          "actorId": "actor-2-2",
+          "assetId": "building-house",
+          "x": 698,
+          "y": 453,
+          "scale": 1.65,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "windows": 2,
+            "wall": "#a5a699",
+            "damage": 70,
+            "seed": 76
+          }
+        }
+      ],
+      "lighting": 20
+    }
+  ],
+  "variants": [
+    {
+      "id": "variant-red-house",
+      "name": "Casa de terracota",
+      "assetId": "building-house",
+      "parameters": {
+        "floors": 3,
+        "wall": "#bb7860",
+        "roofColor": "#76564f",
+        "windows": 4
+      }
+    }
+  ]
+}
