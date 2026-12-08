@@ -1,0 +1,146 @@
+{
+  "version": 2,
+  "title": "Encuentros humanos",
+  "scenes": [
+    {
+      "sceneId": "social-frontal",
+      "narration": "",
+      "name": "Gestos y encuentros",
+      "duration": 16,
+      "background": "savanna",
+      "animals": [
+        {
+          "id": "person-custom-traveler",
+          "actorId": "viajera",
+          "assetId": "person-custom-traveler",
+          "x": 330,
+          "y": 450,
+          "scale": 1.5,
+          "animation": "idle",
+          "flip": false,
+          "humanEvents": [
+            {
+              "type": "handshake",
+              "target": "mercader",
+              "start": 0,
+              "length": 4
+            },
+            {
+              "type": "hug",
+              "target": "mercader",
+              "start": 4,
+              "length": 4
+            },
+            {
+              "type": "kiss",
+              "target": "mercader",
+              "start": 8,
+              "length": 4
+            },
+            {
+              "type": "argue",
+              "target": "mercader",
+              "start": 12,
+              "length": 4
+            }
+          ],
+          "parameters": {
+            "clothingColor": "#9479a1",
+            "hairstyle": "braid"
+          }
+        },
+        {
+          "id": "person-custom-merchant",
+          "actorId": "mercader",
+          "assetId": "person-custom-merchant",
+          "x": 630,
+          "y": 450,
+          "scale": 1.5,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "clothingColor": "#719b91"
+          }
+        }
+      ]
+    },
+    {
+      "sceneId": "social-spatial",
+      "narration": "",
+      "name": "Encuentro en la plaza",
+      "duration": 16,
+      "background": "savanna",
+      "animals": [
+        {
+          "id": "person-custom-traveler",
+          "actorId": "viajera",
+          "assetId": "person-custom-traveler",
+          "x": 330,
+          "y": 270,
+          "scale": 1.5,
+          "animation": "idle",
+          "flip": false,
+          "humanEvents": [
+            {
+              "type": "dance",
+              "target": "mercader",
+              "start": 0,
+              "length": 4
+            },
+            {
+              "type": "help",
+              "target": "mercader",
+              "start": 4,
+              "length": 4
+            },
+            {
+              "type": "greet",
+              "target": "mercader",
+              "start": 8,
+              "length": 4
+            },
+            {
+              "type": "comfort",
+              "target": "mercader",
+              "start": 12,
+              "length": 4
+            }
+          ],
+          "parameters": {
+            "clothingColor": "#9479a1",
+            "hairstyle": "braid"
+          }
+        },
+        {
+          "id": "person-custom-merchant",
+          "actorId": "mercader",
+          "assetId": "person-custom-merchant",
+          "x": 630,
+          "y": 270,
+          "scale": 1.5,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "clothingColor": "#719b91"
+          }
+        }
+      ],
+      "spatial": {
+        "view": "oblique",
+        "yaw": 0,
+        "cuts": [
+          {
+            "at": 4,
+            "view": "top",
+            "yaw": 90
+          },
+          {
+            "at": 8,
+            "view": "low",
+            "yaw": 180
+          }
+        ]
+      }
+    }
+  ]
+}
