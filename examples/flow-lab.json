@@ -1,0 +1,256 @@
+{
+  "version": 2,
+  "title": "Rutas y flujos del conocimiento",
+  "scenes": [
+    {
+      "sceneId": "trade-routes",
+      "narration": "",
+      "name": "Red de intercambio ficticia",
+      "duration": 6,
+      "background": "academic-studio",
+      "animals": [
+        {
+          "id": "academic-geopolitics-region",
+          "actorId": "region",
+          "assetId": "academic-geopolitics-region",
+          "x": 480,
+          "y": 420,
+          "scale": 2.7,
+          "animation": "idle",
+          "flip": false
+        }
+      ],
+      "annotations": [
+        {
+          "id": "trade",
+          "type": "route",
+          "space": "screen",
+          "points": [
+            {
+              "x": 150,
+              "y": 190
+            },
+            {
+              "x": 315,
+              "y": 105
+            },
+            {
+              "x": 555,
+              "y": 125
+            },
+            {
+              "x": 805,
+              "y": 190
+            }
+          ],
+          "color": "#e6bc72",
+          "width": 4,
+          "opacity": 100,
+          "label": "Ruta comercial",
+          "start": 0,
+          "length": 6,
+          "reveal": 0.5,
+          "fade": 0,
+          "direction": "forward",
+          "marker": "arrow",
+          "cycles": 2,
+          "count": 5
+        },
+        {
+          "id": "goods",
+          "type": "flow",
+          "space": "screen",
+          "points": [
+            {
+              "x": 155,
+              "y": 420
+            },
+            {
+              "x": 280,
+              "y": 465
+            },
+            {
+              "x": 660,
+              "y": 465
+            },
+            {
+              "x": 805,
+              "y": 420
+            }
+          ],
+          "color": "#83cdb2",
+          "width": 4,
+          "opacity": 100,
+          "label": "Intercambio de recursos",
+          "start": 0,
+          "length": 6,
+          "reveal": 0,
+          "fade": 0,
+          "direction": "both",
+          "marker": "square",
+          "cycles": 2,
+          "count": 6
+        }
+      ],
+      "typography": [
+        {
+          "id": "title",
+          "type": "title",
+          "text": "RED DE INTERCAMBIO · ESQUEMA FICTICIO",
+          "space": "screen",
+          "x": 480,
+          "y": 45,
+          "dx": 0,
+          "dy": -80,
+          "size": 26,
+          "rotation": 0,
+          "color": "#f2eee0",
+          "background": "#24444a",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 6,
+          "fade": 0
+        }
+      ],
+      "lighting": 0
+    },
+    {
+      "sceneId": "systems-flow",
+      "narration": "",
+      "name": "Transporte entre sistemas",
+      "duration": 6,
+      "background": "academic-studio",
+      "animals": [
+        {
+          "id": "academic-biology-cell",
+          "actorId": "cell-a",
+          "assetId": "academic-biology-cell",
+          "x": 220,
+          "y": 370,
+          "scale": 1.65,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "academic-biology-cell",
+          "actorId": "cell-b",
+          "assetId": "academic-biology-cell",
+          "x": 740,
+          "y": 370,
+          "scale": 1.65,
+          "animation": "idle",
+          "flip": false
+        }
+      ],
+      "annotations": [
+        {
+          "id": "signal",
+          "type": "flow",
+          "space": "world",
+          "points": [
+            {
+              "x": 220,
+              "y": 240,
+              "target": "cell-a",
+              "dx": 0,
+              "dy": -135
+            },
+            {
+              "x": 340,
+              "y": 115
+            },
+            {
+              "x": 620,
+              "y": 115
+            },
+            {
+              "x": 740,
+              "y": 240,
+              "target": "cell-b",
+              "dx": 0,
+              "dy": -135
+            }
+          ],
+          "color": "#b9b0e5",
+          "width": 4,
+          "opacity": 100,
+          "label": "Señal",
+          "start": 0,
+          "length": 6,
+          "reveal": 0,
+          "fade": 0,
+          "direction": "forward",
+          "marker": "dot",
+          "cycles": 3,
+          "count": 8
+        },
+        {
+          "id": "return",
+          "type": "route",
+          "space": "world",
+          "points": [
+            {
+              "x": 740,
+              "y": 370,
+              "target": "cell-b",
+              "dx": 0,
+              "dy": 25
+            },
+            {
+              "x": 620,
+              "y": 445
+            },
+            {
+              "x": 340,
+              "y": 445
+            },
+            {
+              "x": 220,
+              "y": 370,
+              "target": "cell-a",
+              "dx": 0,
+              "dy": 25
+            }
+          ],
+          "color": "#92d5c1",
+          "width": 4,
+          "opacity": 100,
+          "label": "Respuesta",
+          "start": 0,
+          "length": 6,
+          "reveal": 0,
+          "fade": 0,
+          "direction": "forward",
+          "marker": "arrow",
+          "cycles": 1.5,
+          "count": 4
+        }
+      ],
+      "typography": [
+        {
+          "id": "title",
+          "type": "title",
+          "text": "TRANSFERENCIA ILUSTRATIVA ENTRE CÉLULAS",
+          "space": "screen",
+          "x": 480,
+          "y": 45,
+          "dx": 0,
+          "dy": -80,
+          "size": 26,
+          "rotation": 0,
+          "color": "#f2eee0",
+          "background": "#24444a",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 6,
+          "fade": 0
+        }
+      ],
+      "lighting": 0
+    }
+  ]
+}
