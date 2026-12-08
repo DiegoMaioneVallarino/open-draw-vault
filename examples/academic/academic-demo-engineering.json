@@ -1,0 +1,54 @@
+{
+  "title": "Ingeniería · Primer laboratorio",
+  "scenes": [
+    {
+      "sceneId": "academic-demo-engineering",
+      "name": "Ingeniería · Primer laboratorio",
+      "duration": 6,
+      "background": "academic-studio",
+      "lighting": 0,
+      "academic": {
+        "discipline": "engineering",
+        "mode": "illustration",
+        "objective": "Distinguir estructuras de barras y ensamblajes.",
+        "provenance": "Esquemas originales didácticos; datos ficticios, sin escala científica ni cálculo validado."
+      },
+      "captions": [
+        {
+          "start": 0,
+          "stop": 3,
+          "text": "Ingeniería · Representación ilustrativa"
+        },
+        {
+          "start": 3,
+          "stop": 6,
+          "text": "Modifica los parámetros gráficos en el inspector."
+        }
+      ],
+      "animals": [
+        {
+          "id": "academic-engineering-truss",
+          "actorId": "academic-engineering-truss-demo",
+          "x": 250,
+          "y": 402,
+          "scale": 2.15,
+          "parameters": {
+            "academicCount": 6,
+            "academicLevel": 45
+          }
+        },
+        {
+          "id": "academic-engineering-assembly",
+          "actorId": "academic-engineering-assembly-demo",
+          "x": 710,
+          "y": 402,
+          "scale": 2.15,
+          "parameters": {
+            "academicCount": 5,
+            "academicLevel": 65
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "title": "Geopolítica · Primer laboratorio",
+  "scenes": [
+    {
+      "sceneId": "academic-demo-geopolitics",
+      "name": "Geopolítica · Primer laboratorio",
+      "duration": 6,
+      "background": "academic-studio",
+      "lighting": 0,
+      "academic": {
+        "discipline": "geopolitics",
+        "mode": "illustration",
+        "objective": "Diferenciar regiones ficticias y conexiones entre nodos.",
+        "provenance": "Esquemas originales didácticos; datos ficticios, sin escala científica ni cálculo validado."
+      },
+      "captions": [
+        {
+          "start": 0,
+          "stop": 3,
+          "text": "Geopolítica · Representación ilustrativa"
+        },
+        {
+          "start": 3,
+          "stop": 6,
+          "text": "Modifica los parámetros gráficos en el inspector."
+        }
+      ],
+      "animals": [
+        {
+          "id": "academic-geopolitics-region",
+          "actorId": "academic-geopolitics-region-demo",
+          "x": 250,
+          "y": 402,
+          "scale": 2.15,
+          "parameters": {
+            "academicCount": 6,
+            "academicLevel": 45
+          }
+        },
+        {
+          "id": "academic-geopolitics-network",
+          "actorId": "academic-geopolitics-network-demo",
+          "x": 710,
+          "y": 402,
+          "scale": 2.15,
+          "parameters": {
+            "academicCount": 5,
+            "academicLevel": 65
+          }
+        }
+      ]
+    }
+  ]
+}

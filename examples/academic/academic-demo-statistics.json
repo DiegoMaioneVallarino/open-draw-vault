@@ -1,0 +1,54 @@
+{
+  "title": "Estadística · Primer laboratorio",
+  "scenes": [
+    {
+      "sceneId": "academic-demo-statistics",
+      "name": "Estadística · Primer laboratorio",
+      "duration": 6,
+      "background": "academic-studio",
+      "lighting": 0,
+      "academic": {
+        "discipline": "statistics",
+        "mode": "illustration",
+        "objective": "Comparar barras y dispersión con datos ficticios.",
+        "provenance": "Esquemas originales didácticos; datos ficticios, sin escala científica ni cálculo validado."
+      },
+      "captions": [
+        {
+          "start": 0,
+          "stop": 3,
+          "text": "Estadística · Representación ilustrativa"
+        },
+        {
+          "start": 3,
+          "stop": 6,
+          "text": "Modifica los parámetros gráficos en el inspector."
+        }
+      ],
+      "animals": [
+        {
+          "id": "academic-statistics-bars",
+          "actorId": "academic-statistics-bars-demo",
+          "x": 250,
+          "y": 402,
+          "scale": 2.15,
+          "parameters": {
+            "academicCount": 6,
+            "academicLevel": 45
+          }
+        },
+        {
+          "id": "academic-statistics-scatter",
+          "actorId": "academic-statistics-scatter-demo",
+          "x": 710,
+          "y": 402,
+          "scale": 2.15,
+          "parameters": {
+            "academicCount": 5,
+            "academicLevel": 65
+          }
+        }
+      ]
+    }
+  ]
+}

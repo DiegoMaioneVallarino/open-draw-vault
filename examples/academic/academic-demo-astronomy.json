@@ -1,0 +1,54 @@
+{
+  "title": "Astronomía · Primer laboratorio",
+  "scenes": [
+    {
+      "sceneId": "academic-demo-astronomy",
+      "name": "Astronomía · Primer laboratorio",
+      "duration": 6,
+      "background": "academic-studio",
+      "lighting": 0,
+      "academic": {
+        "discipline": "astronomy",
+        "mode": "illustration",
+        "objective": "Distinguir un cuerpo celeste de una representación orbital.",
+        "provenance": "Esquemas originales didácticos; datos ficticios, sin escala científica ni cálculo validado."
+      },
+      "captions": [
+        {
+          "start": 0,
+          "stop": 3,
+          "text": "Astronomía · Representación ilustrativa"
+        },
+        {
+          "start": 3,
+          "stop": 6,
+          "text": "Modifica los parámetros gráficos en el inspector."
+        }
+      ],
+      "animals": [
+        {
+          "id": "academic-astronomy-planet",
+          "actorId": "academic-astronomy-planet-demo",
+          "x": 250,
+          "y": 402,
+          "scale": 2.15,
+          "parameters": {
+            "academicCount": 6,
+            "academicLevel": 45
+          }
+        },
+        {
+          "id": "academic-astronomy-orbit",
+          "actorId": "academic-astronomy-orbit-demo",
+          "x": 710,
+          "y": 402,
+          "scale": 2.15,
+          "parameters": {
+            "academicCount": 5,
+            "academicLevel": 65
+          }
+        }
+      ]
+    }
+  ]
+}

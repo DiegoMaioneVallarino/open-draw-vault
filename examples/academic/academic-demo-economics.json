@@ -1,0 +1,54 @@
+{
+  "title": "Economía · Primer laboratorio",
+  "scenes": [
+    {
+      "sceneId": "academic-demo-economics",
+      "name": "Economía · Primer laboratorio",
+      "duration": 6,
+      "background": "academic-studio",
+      "lighting": 0,
+      "academic": {
+        "discipline": "economics",
+        "mode": "illustration",
+        "objective": "Comparar curvas ilustrativas y etapas de una cadena productiva.",
+        "provenance": "Esquemas originales didácticos; datos ficticios, sin escala científica ni cálculo validado."
+      },
+      "captions": [
+        {
+          "start": 0,
+          "stop": 3,
+          "text": "Economía · Representación ilustrativa"
+        },
+        {
+          "start": 3,
+          "stop": 6,
+          "text": "Modifica los parámetros gráficos en el inspector."
+        }
+      ],
+      "animals": [
+        {
+          "id": "academic-economics-market",
+          "actorId": "academic-economics-market-demo",
+          "x": 250,
+          "y": 402,
+          "scale": 2.15,
+          "parameters": {
+            "academicCount": 6,
+            "academicLevel": 45
+          }
+        },
+        {
+          "id": "academic-economics-flow",
+          "actorId": "academic-economics-flow-demo",
+          "x": 710,
+          "y": 402,
+          "scale": 2.15,
+          "parameters": {
+            "academicCount": 5,
+            "academicLevel": 65
+          }
+        }
+      ]
+    }
+  ]
+}

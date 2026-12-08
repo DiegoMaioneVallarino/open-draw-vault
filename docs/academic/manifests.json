@@ -1,0 +1,472 @@
+[
+  {
+    "id": "academic-astronomy",
+    "version": "0.1.0",
+    "discipline": "astronomy",
+    "name": "Astronomía",
+    "mode": "illustration",
+    "entities": [
+      {
+        "id": "academic-astronomy-planet",
+        "name": "Planeta ilustrado",
+        "discipline": "astronomy",
+        "topic": "Sistema solar",
+        "subtopic": "Cuerpos celestes",
+        "type": "celestial-body",
+        "color": "#83b4d5",
+        "controls": {
+          "academicCount": "Bandas atmosféricas",
+          "academicLevel": "Radio visual"
+        },
+        "operations": [
+          "compose",
+          "configure",
+          "inspect"
+        ],
+        "packageId": "academic-astronomy"
+      },
+      {
+        "id": "academic-astronomy-orbit",
+        "name": "Sistema orbital esquemático",
+        "discipline": "astronomy",
+        "topic": "Sistema solar",
+        "subtopic": "Órbitas",
+        "type": "orbital-system",
+        "color": "#e6bd7b",
+        "controls": {
+          "academicCount": "Órbitas",
+          "academicLevel": "Separación visual"
+        },
+        "operations": [
+          "compose",
+          "configure",
+          "inspect"
+        ],
+        "packageId": "academic-astronomy"
+      }
+    ]
+  },
+  {
+    "id": "academic-history",
+    "version": "0.1.0",
+    "discipline": "history",
+    "name": "Historia",
+    "mode": "illustration",
+    "entities": [
+      {
+        "id": "academic-history-timeline",
+        "name": "Cronología ilustrada",
+        "discipline": "history",
+        "topic": "Cronología",
+        "subtopic": "Periodización",
+        "type": "timeline",
+        "color": "#e6bd7b",
+        "controls": {
+          "academicCount": "Hitos",
+          "academicLevel": "Separación visual"
+        },
+        "operations": [
+          "compose",
+          "configure",
+          "inspect"
+        ],
+        "packageId": "academic-history"
+      },
+      {
+        "id": "academic-history-monument",
+        "name": "Monumento columnado",
+        "discipline": "history",
+        "topic": "Arquitectura",
+        "subtopic": "Formas históricas",
+        "type": "monument",
+        "color": "#e6bd7b",
+        "controls": {
+          "academicCount": "Columnas",
+          "academicLevel": "Altura visual"
+        },
+        "operations": [
+          "compose",
+          "configure",
+          "inspect"
+        ],
+        "packageId": "academic-history"
+      }
+    ]
+  },
+  {
+    "id": "academic-geopolitics",
+    "version": "0.1.0",
+    "discipline": "geopolitics",
+    "name": "Geopolítica",
+    "mode": "illustration",
+    "entities": [
+      {
+        "id": "academic-geopolitics-region",
+        "name": "Mapa regional ficticio",
+        "discipline": "geopolitics",
+        "topic": "Cartografía",
+        "subtopic": "Regiones",
+        "type": "territory",
+        "color": "#82bd9d",
+        "controls": {
+          "academicCount": "Regiones",
+          "academicLevel": "Intensidad cromática"
+        },
+        "operations": [
+          "compose",
+          "configure",
+          "inspect"
+        ],
+        "packageId": "academic-geopolitics"
+      },
+      {
+        "id": "academic-geopolitics-network",
+        "name": "Red de intercambios",
+        "discipline": "geopolitics",
+        "topic": "Relaciones",
+        "subtopic": "Flujos territoriales",
+        "type": "network",
+        "color": "#83b4d5",
+        "controls": {
+          "academicCount": "Nodos",
+          "academicLevel": "Grosor de conexiones"
+        },
+        "operations": [
+          "compose",
+          "configure",
+          "inspect"
+        ],
+        "packageId": "academic-geopolitics"
+      }
+    ]
+  },
+  {
+    "id": "academic-physics",
+    "version": "0.1.0",
+    "discipline": "physics",
+    "name": "Física",
+    "mode": "illustration",
+    "entities": [
+      {
+        "id": "academic-physics-wave",
+        "name": "Onda esquemática",
+        "discipline": "physics",
+        "topic": "Ondas",
+        "subtopic": "Propagación",
+        "type": "wave",
+        "color": "#83b4d5",
+        "controls": {
+          "academicCount": "Ciclos",
+          "academicLevel": "Amplitud visual"
+        },
+        "operations": [
+          "compose",
+          "configure",
+          "inspect"
+        ],
+        "packageId": "academic-physics"
+      },
+      {
+        "id": "academic-physics-vectors",
+        "name": "Diagrama de fuerzas",
+        "discipline": "physics",
+        "topic": "Mecánica",
+        "subtopic": "Vectores",
+        "type": "vector-diagram",
+        "color": "#e6bd7b",
+        "controls": {
+          "academicCount": "Vectores",
+          "academicLevel": "Longitud visual"
+        },
+        "operations": [
+          "compose",
+          "configure",
+          "inspect"
+        ],
+        "packageId": "academic-physics"
+      }
+    ]
+  },
+  {
+    "id": "academic-biology",
+    "version": "0.1.0",
+    "discipline": "biology",
+    "name": "Biología",
+    "mode": "illustration",
+    "entities": [
+      {
+        "id": "academic-biology-cell",
+        "name": "Célula animal esquemática",
+        "discipline": "biology",
+        "topic": "Biología celular",
+        "subtopic": "Orgánulos",
+        "type": "cell",
+        "color": "#82bd9d",
+        "controls": {
+          "academicCount": "Orgánulos decorativos",
+          "academicLevel": "Tamaño del núcleo"
+        },
+        "operations": [
+          "compose",
+          "configure",
+          "inspect"
+        ],
+        "packageId": "academic-biology"
+      },
+      {
+        "id": "academic-biology-dna",
+        "name": "Doble hélice esquemática",
+        "discipline": "biology",
+        "topic": "Genética",
+        "subtopic": "ADN",
+        "type": "helix",
+        "color": "#b3a2d7",
+        "controls": {
+          "academicCount": "Pares gráficos",
+          "academicLevel": "Anchura visual"
+        },
+        "operations": [
+          "compose",
+          "configure",
+          "inspect"
+        ],
+        "packageId": "academic-biology"
+      }
+    ]
+  },
+  {
+    "id": "academic-statistics",
+    "version": "0.1.0",
+    "discipline": "statistics",
+    "name": "Estadística",
+    "mode": "illustration",
+    "entities": [
+      {
+        "id": "academic-statistics-bars",
+        "name": "Gráfico de barras ilustrativo",
+        "discipline": "statistics",
+        "topic": "Visualización",
+        "subtopic": "Barras",
+        "type": "chart",
+        "color": "#83b4d5",
+        "controls": {
+          "academicCount": "Barras",
+          "academicLevel": "Altura máxima visual"
+        },
+        "operations": [
+          "compose",
+          "configure",
+          "inspect"
+        ],
+        "packageId": "academic-statistics"
+      },
+      {
+        "id": "academic-statistics-scatter",
+        "name": "Nube de puntos ilustrativa",
+        "discipline": "statistics",
+        "topic": "Visualización",
+        "subtopic": "Dispersión",
+        "type": "scatter",
+        "color": "#b3a2d7",
+        "controls": {
+          "academicCount": "Grupos de puntos",
+          "academicLevel": "Dispersión visual"
+        },
+        "operations": [
+          "compose",
+          "configure",
+          "inspect"
+        ],
+        "packageId": "academic-statistics"
+      }
+    ]
+  },
+  {
+    "id": "academic-chemistry",
+    "version": "0.1.0",
+    "discipline": "chemistry",
+    "name": "Química",
+    "mode": "illustration",
+    "entities": [
+      {
+        "id": "academic-chemistry-atom",
+        "name": "Átomo didáctico",
+        "discipline": "chemistry",
+        "topic": "Estructura atómica",
+        "subtopic": "Modelo esquemático",
+        "type": "atom",
+        "color": "#b3a2d7",
+        "controls": {
+          "academicCount": "Partículas gráficas",
+          "academicLevel": "Radio visual"
+        },
+        "operations": [
+          "compose",
+          "configure",
+          "inspect"
+        ],
+        "packageId": "academic-chemistry"
+      },
+      {
+        "id": "academic-chemistry-molecule",
+        "name": "Grafo molecular ilustrativo",
+        "discipline": "chemistry",
+        "topic": "Enlaces",
+        "subtopic": "Red de átomos",
+        "type": "molecule-graph",
+        "color": "#d68e83",
+        "controls": {
+          "academicCount": "Nodos periféricos",
+          "academicLevel": "Longitud visual de enlaces"
+        },
+        "operations": [
+          "compose",
+          "configure",
+          "inspect"
+        ],
+        "packageId": "academic-chemistry"
+      }
+    ]
+  },
+  {
+    "id": "academic-economics",
+    "version": "0.1.0",
+    "discipline": "economics",
+    "name": "Economía",
+    "mode": "illustration",
+    "entities": [
+      {
+        "id": "academic-economics-market",
+        "name": "Curvas de mercado ilustrativas",
+        "discipline": "economics",
+        "topic": "Microeconomía",
+        "subtopic": "Oferta y demanda",
+        "type": "market-chart",
+        "color": "#82bd9d",
+        "controls": {
+          "academicCount": "Marcas de eje",
+          "academicLevel": "Desplazamiento visual"
+        },
+        "operations": [
+          "compose",
+          "configure",
+          "inspect"
+        ],
+        "packageId": "academic-economics"
+      },
+      {
+        "id": "academic-economics-flow",
+        "name": "Flujo productivo",
+        "discipline": "economics",
+        "topic": "Producción",
+        "subtopic": "Cadena de valor",
+        "type": "flow-chain",
+        "color": "#e6bd7b",
+        "controls": {
+          "academicCount": "Etapas",
+          "academicLevel": "Grosor de flujo"
+        },
+        "operations": [
+          "compose",
+          "configure",
+          "inspect"
+        ],
+        "packageId": "academic-economics"
+      }
+    ]
+  },
+  {
+    "id": "academic-engineering",
+    "version": "0.1.0",
+    "discipline": "engineering",
+    "name": "Ingeniería",
+    "mode": "illustration",
+    "entities": [
+      {
+        "id": "academic-engineering-truss",
+        "name": "Armadura esquemática",
+        "discipline": "engineering",
+        "topic": "Estructuras",
+        "subtopic": "Barras y nodos",
+        "type": "truss",
+        "color": "#83b4d5",
+        "controls": {
+          "academicCount": "Tramos",
+          "academicLevel": "Altura visual"
+        },
+        "operations": [
+          "compose",
+          "configure",
+          "inspect"
+        ],
+        "packageId": "academic-engineering"
+      },
+      {
+        "id": "academic-engineering-assembly",
+        "name": "Ensamblaje explotado",
+        "discipline": "engineering",
+        "topic": "Mecánica",
+        "subtopic": "Componentes",
+        "type": "assembly",
+        "color": "#8da7ad",
+        "controls": {
+          "academicCount": "Componentes",
+          "academicLevel": "Separación visual"
+        },
+        "operations": [
+          "compose",
+          "configure",
+          "inspect"
+        ],
+        "packageId": "academic-engineering"
+      }
+    ]
+  },
+  {
+    "id": "academic-electronics",
+    "version": "0.1.0",
+    "discipline": "electronics",
+    "name": "Electrónica",
+    "mode": "illustration",
+    "entities": [
+      {
+        "id": "academic-electronics-circuit",
+        "name": "Circuito esquemático",
+        "discipline": "electronics",
+        "topic": "Electricidad",
+        "subtopic": "Componentes",
+        "type": "circuit",
+        "color": "#82bd9d",
+        "controls": {
+          "academicCount": "Resistencias gráficas",
+          "academicLevel": "Altura gráfica"
+        },
+        "operations": [
+          "compose",
+          "configure",
+          "inspect"
+        ],
+        "packageId": "academic-electronics"
+      },
+      {
+        "id": "academic-electronics-signal",
+        "name": "Señal digital ilustrativa",
+        "discipline": "electronics",
+        "topic": "Electrónica digital",
+        "subtopic": "Pulsos",
+        "type": "signal",
+        "color": "#83b4d5",
+        "controls": {
+          "academicCount": "Pulsos",
+          "academicLevel": "Ciclo útil visual"
+        },
+        "operations": [
+          "compose",
+          "configure",
+          "inspect"
+        ],
+        "packageId": "academic-electronics"
+      }
+    ]
+  }
+]
