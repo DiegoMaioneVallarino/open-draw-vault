@@ -319,3 +319,16 @@ Los personajes pueden copiarse a otra escena conservando `actorId`. **Sincroniza
 Abre **Entornos → Demostraciones → El reparto de la expedición** o importa `examples/modular-cast.json`. El esquema de IA incluye los parámetros específicos, que son nulos para otros recursos. Las poses son estáticas; los ciclos articulados y la biblioteca de culturas históricas quedan para fases posteriores. Los 35 personajes anteriores conservan su arte original.
 
 Verificación: `FAUNA_TEST_RENDER=1 npm test` (26 pruebas, incluidas exportaciones MP4 reales en un entorno con FFmpeg y librsvg). `npm run build` y `npm run build:offline` generan las dos builds.
+
+### v0.12.0 — Civilizations Library
+
+Cuatro paquetes culturales estilizados (Egipto antiguo, Roma antigua, Mesoamérica y Europa medieval), cada uno con 20 entradas: seis construcciones, seis perfiles del generador de personajes y ocho objetos/herramientas/transportes. Los nombres históricos describen inspiración artística, no reconstrucciones arqueológicas; Mesoamérica y Europa medieval son agrupaciones amplias, no culturas homogéneas.
+
+- 80 entradas de catálogo adicionales (449 totales). Las 24 construcciones derivan de 16 arquetipos geométricos y ocho variantes. El resto incluye perfiles y equipamiento reutilizable, no 80 motores independientes.
+- Filtros de cultura en Personajes y Mundo, alias de búsqueda y cuatro fondos específicos con iluminación ambiental. Cuatro demostraciones de dos escenas; JSON en `examples/demo-*.json`.
+- Generador `cultural-building`: muros, cubierta/base, detalles, densidad de ornamentos y deterioro visual (pátina y marcas en la base); además de los parámetros comunes. La semilla determina las marcas. Sin cambios estructurales por daño en esta versión.
+- Cuatro vestimentas y cuatro tocados nuevos en el generador de personajes. El equipamiento incluye anclajes de mano y asiento cuando corresponde. Se conservan los IDs anteriores.
+- Metadatos de cultura y esquema de parámetros disponibles en el Worker y servidor local. No requiere una API para editar, reproducir o exportar los recursos.
+- `FAUNA_TEST_RENDER=1 npm test` verifica también la exportación MP4 con FFmpeg; los tests de cultura cubren catálogo, búsqueda, parámetros, fondos, persistencia y render.
+
+Pendiente: precisión histórica por región y periodo, rig articulado, conjuntos de edificios, formación de ejércitos, pruebas completas de interacción de navegador y llamada real al proveedor de IA.
