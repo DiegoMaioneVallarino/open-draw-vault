@@ -1,0 +1,620 @@
+{
+  "title": "Laboratorio de identidades",
+  "variants": [
+    {
+      "id": "variant-symbol-flag",
+      "name": "Bandera personalizable",
+      "assetId": "symbol-flag",
+      "parameters": {
+        "symbolDesign": {
+          "surface": "flag",
+          "pattern": "horizontal",
+          "background": "#426d89",
+          "accent": "#e1c58b",
+          "border": "#e7d7ae",
+          "borderWidth": 2,
+          "layers": [
+            {
+              "shape": "circle",
+              "color": "#426d89",
+              "x": 0,
+              "y": 0,
+              "size": 43,
+              "rotation": 0,
+              "opacity": 100
+            },
+            {
+              "shape": "star",
+              "color": "#f2d99c",
+              "x": 0,
+              "y": 0,
+              "size": 34,
+              "rotation": 0,
+              "opacity": 100
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "variant-symbol-shield",
+      "name": "Escudo heráldico personalizable",
+      "assetId": "symbol-shield",
+      "parameters": {
+        "symbolDesign": {
+          "surface": "shield",
+          "pattern": "quarters",
+          "background": "#9b514c",
+          "accent": "#dab97d",
+          "border": "#e7d7ae",
+          "borderWidth": 2,
+          "layers": [
+            {
+              "shape": "diamond",
+              "color": "#713b40",
+              "x": 0,
+              "y": 0,
+              "size": 48,
+              "rotation": 0,
+              "opacity": 100
+            },
+            {
+              "shape": "cross",
+              "color": "#f2d99c",
+              "x": 0,
+              "y": 0,
+              "size": 34,
+              "rotation": 0,
+              "opacity": 100
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "variant-symbol-emblem",
+      "name": "Emblema circular personalizable",
+      "assetId": "symbol-emblem",
+      "parameters": {
+        "symbolDesign": {
+          "surface": "emblem",
+          "pattern": "solid",
+          "background": "#477966",
+          "accent": "#d6c58f",
+          "border": "#e7d7ae",
+          "borderWidth": 2,
+          "layers": [
+            {
+              "shape": "sun",
+              "color": "#f2d99c",
+              "x": 0,
+              "y": 0,
+              "size": 72,
+              "rotation": 0,
+              "opacity": 100
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "variant-symbol-banner",
+      "name": "Estandarte personalizable",
+      "assetId": "symbol-banner",
+      "parameters": {
+        "symbolDesign": {
+          "surface": "banner",
+          "pattern": "vertical",
+          "background": "#655680",
+          "accent": "#c5b493",
+          "border": "#e7d7ae",
+          "borderWidth": 2,
+          "layers": [
+            {
+              "shape": "hexagon",
+              "color": "#655680",
+              "x": 0,
+              "y": 0,
+              "size": 47,
+              "rotation": 0,
+              "opacity": 100
+            },
+            {
+              "shape": "diamond",
+              "color": "#f2d99c",
+              "x": 0,
+              "y": 0,
+              "size": 34,
+              "rotation": 0,
+              "opacity": 100
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "variant-symbol-icon",
+      "name": "Icono geométrico personalizable",
+      "assetId": "symbol-icon",
+      "parameters": {
+        "symbolDesign": {
+          "surface": "icon",
+          "pattern": "diagonal",
+          "background": "#386971",
+          "accent": "#87b9af",
+          "border": "#e7d7ae",
+          "borderWidth": 2,
+          "layers": [
+            {
+              "shape": "arrow",
+              "color": "#f2d99c",
+              "x": 0,
+              "y": 0,
+              "size": 62,
+              "rotation": -35,
+              "opacity": 100
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "variant-symbol-scientific",
+      "name": "Insignia científica personalizable",
+      "assetId": "symbol-scientific",
+      "parameters": {
+        "symbolDesign": {
+          "surface": "scientific",
+          "pattern": "solid",
+          "background": "#293e57",
+          "accent": "#91b7d0",
+          "border": "#e7d7ae",
+          "borderWidth": 2,
+          "layers": [
+            {
+              "shape": "atom",
+              "color": "#acd6e3",
+              "x": 0,
+              "y": 0,
+              "size": 80,
+              "rotation": 0,
+              "opacity": 100
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "scenes": [
+    {
+      "sceneId": "symbol-studio-front",
+      "name": "Galería de símbolos",
+      "duration": 5,
+      "background": "academic-studio",
+      "lighting": 0,
+      "animals": [
+        {
+          "id": "symbol-flag",
+          "actorId": "design-flag",
+          "x": 180,
+          "y": 205,
+          "scale": 1.2,
+          "animation": "idle",
+          "parameters": {
+            "symbolDesign": {
+              "surface": "flag",
+              "pattern": "horizontal",
+              "background": "#426d89",
+              "accent": "#e1c58b",
+              "border": "#e7d7ae",
+              "borderWidth": 2,
+              "layers": [
+                {
+                  "shape": "circle",
+                  "color": "#426d89",
+                  "x": 0,
+                  "y": 0,
+                  "size": 43,
+                  "rotation": 0,
+                  "opacity": 100
+                },
+                {
+                  "shape": "star",
+                  "color": "#f2d99c",
+                  "x": 0,
+                  "y": 0,
+                  "size": 34,
+                  "rotation": 0,
+                  "opacity": 100
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "symbol-shield",
+          "actorId": "design-shield",
+          "x": 480,
+          "y": 205,
+          "scale": 1.2,
+          "animation": "idle",
+          "parameters": {
+            "symbolDesign": {
+              "surface": "shield",
+              "pattern": "quarters",
+              "background": "#9b514c",
+              "accent": "#dab97d",
+              "border": "#e7d7ae",
+              "borderWidth": 2,
+              "layers": [
+                {
+                  "shape": "diamond",
+                  "color": "#713b40",
+                  "x": 0,
+                  "y": 0,
+                  "size": 48,
+                  "rotation": 0,
+                  "opacity": 100
+                },
+                {
+                  "shape": "cross",
+                  "color": "#f2d99c",
+                  "x": 0,
+                  "y": 0,
+                  "size": 34,
+                  "rotation": 0,
+                  "opacity": 100
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "symbol-emblem",
+          "actorId": "design-emblem",
+          "x": 780,
+          "y": 205,
+          "scale": 1.2,
+          "animation": "idle",
+          "parameters": {
+            "symbolDesign": {
+              "surface": "emblem",
+              "pattern": "solid",
+              "background": "#477966",
+              "accent": "#d6c58f",
+              "border": "#e7d7ae",
+              "borderWidth": 2,
+              "layers": [
+                {
+                  "shape": "sun",
+                  "color": "#f2d99c",
+                  "x": 0,
+                  "y": 0,
+                  "size": 72,
+                  "rotation": 0,
+                  "opacity": 100
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "symbol-banner",
+          "actorId": "design-banner",
+          "x": 180,
+          "y": 430,
+          "scale": 1.2,
+          "animation": "idle",
+          "parameters": {
+            "symbolDesign": {
+              "surface": "banner",
+              "pattern": "vertical",
+              "background": "#655680",
+              "accent": "#c5b493",
+              "border": "#e7d7ae",
+              "borderWidth": 2,
+              "layers": [
+                {
+                  "shape": "hexagon",
+                  "color": "#655680",
+                  "x": 0,
+                  "y": 0,
+                  "size": 47,
+                  "rotation": 0,
+                  "opacity": 100
+                },
+                {
+                  "shape": "diamond",
+                  "color": "#f2d99c",
+                  "x": 0,
+                  "y": 0,
+                  "size": 34,
+                  "rotation": 0,
+                  "opacity": 100
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "symbol-icon",
+          "actorId": "design-icon",
+          "x": 480,
+          "y": 430,
+          "scale": 1.2,
+          "animation": "idle",
+          "parameters": {
+            "symbolDesign": {
+              "surface": "icon",
+              "pattern": "diagonal",
+              "background": "#386971",
+              "accent": "#87b9af",
+              "border": "#e7d7ae",
+              "borderWidth": 2,
+              "layers": [
+                {
+                  "shape": "arrow",
+                  "color": "#f2d99c",
+                  "x": 0,
+                  "y": 0,
+                  "size": 62,
+                  "rotation": -35,
+                  "opacity": 100
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "symbol-scientific",
+          "actorId": "design-scientific",
+          "x": 780,
+          "y": 430,
+          "scale": 1.2,
+          "animation": "idle",
+          "parameters": {
+            "symbolDesign": {
+              "surface": "scientific",
+              "pattern": "solid",
+              "background": "#293e57",
+              "accent": "#91b7d0",
+              "border": "#e7d7ae",
+              "borderWidth": 2,
+              "layers": [
+                {
+                  "shape": "atom",
+                  "color": "#acd6e3",
+                  "x": 0,
+                  "y": 0,
+                  "size": 80,
+                  "rotation": 0,
+                  "opacity": 100
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "sceneId": "symbol-studio-map",
+      "name": "Identidades en el mapa",
+      "duration": 5,
+      "background": "savanna",
+      "spatial": {
+        "view": "top",
+        "yaw": 0,
+        "cuts": [
+          {
+            "at": 2.5,
+            "view": "oblique",
+            "yaw": 45
+          }
+        ]
+      },
+      "animals": [
+        {
+          "id": "symbol-flag",
+          "actorId": "design-flag",
+          "x": 180,
+          "y": 140,
+          "scale": 1.45,
+          "animation": "idle",
+          "parameters": {
+            "symbolDesign": {
+              "surface": "flag",
+              "pattern": "horizontal",
+              "background": "#426d89",
+              "accent": "#e1c58b",
+              "border": "#e7d7ae",
+              "borderWidth": 2,
+              "layers": [
+                {
+                  "shape": "circle",
+                  "color": "#426d89",
+                  "x": 0,
+                  "y": 0,
+                  "size": 43,
+                  "rotation": 0,
+                  "opacity": 100
+                },
+                {
+                  "shape": "star",
+                  "color": "#f2d99c",
+                  "x": 0,
+                  "y": 0,
+                  "size": 34,
+                  "rotation": 0,
+                  "opacity": 100
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "symbol-shield",
+          "actorId": "design-shield",
+          "x": 480,
+          "y": 140,
+          "scale": 1.45,
+          "animation": "idle",
+          "parameters": {
+            "symbolDesign": {
+              "surface": "shield",
+              "pattern": "quarters",
+              "background": "#9b514c",
+              "accent": "#dab97d",
+              "border": "#e7d7ae",
+              "borderWidth": 2,
+              "layers": [
+                {
+                  "shape": "diamond",
+                  "color": "#713b40",
+                  "x": 0,
+                  "y": 0,
+                  "size": 48,
+                  "rotation": 0,
+                  "opacity": 100
+                },
+                {
+                  "shape": "cross",
+                  "color": "#f2d99c",
+                  "x": 0,
+                  "y": 0,
+                  "size": 34,
+                  "rotation": 0,
+                  "opacity": 100
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "symbol-emblem",
+          "actorId": "design-emblem",
+          "x": 780,
+          "y": 140,
+          "scale": 1.45,
+          "animation": "idle",
+          "parameters": {
+            "symbolDesign": {
+              "surface": "emblem",
+              "pattern": "solid",
+              "background": "#477966",
+              "accent": "#d6c58f",
+              "border": "#e7d7ae",
+              "borderWidth": 2,
+              "layers": [
+                {
+                  "shape": "sun",
+                  "color": "#f2d99c",
+                  "x": 0,
+                  "y": 0,
+                  "size": 72,
+                  "rotation": 0,
+                  "opacity": 100
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "symbol-banner",
+          "actorId": "design-banner",
+          "x": 180,
+          "y": 400,
+          "scale": 1.45,
+          "animation": "idle",
+          "parameters": {
+            "symbolDesign": {
+              "surface": "banner",
+              "pattern": "vertical",
+              "background": "#655680",
+              "accent": "#c5b493",
+              "border": "#e7d7ae",
+              "borderWidth": 2,
+              "layers": [
+                {
+                  "shape": "hexagon",
+                  "color": "#655680",
+                  "x": 0,
+                  "y": 0,
+                  "size": 47,
+                  "rotation": 0,
+                  "opacity": 100
+                },
+                {
+                  "shape": "diamond",
+                  "color": "#f2d99c",
+                  "x": 0,
+                  "y": 0,
+                  "size": 34,
+                  "rotation": 0,
+                  "opacity": 100
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "symbol-icon",
+          "actorId": "design-icon",
+          "x": 480,
+          "y": 400,
+          "scale": 1.45,
+          "animation": "idle",
+          "parameters": {
+            "symbolDesign": {
+              "surface": "icon",
+              "pattern": "diagonal",
+              "background": "#386971",
+              "accent": "#87b9af",
+              "border": "#e7d7ae",
+              "borderWidth": 2,
+              "layers": [
+                {
+                  "shape": "arrow",
+                  "color": "#f2d99c",
+                  "x": 0,
+                  "y": 0,
+                  "size": 62,
+                  "rotation": -35,
+                  "opacity": 100
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "symbol-scientific",
+          "actorId": "design-scientific",
+          "x": 780,
+          "y": 400,
+          "scale": 1.45,
+          "animation": "idle",
+          "parameters": {
+            "symbolDesign": {
+              "surface": "scientific",
+              "pattern": "solid",
+              "background": "#293e57",
+              "accent": "#91b7d0",
+              "border": "#e7d7ae",
+              "borderWidth": 2,
+              "layers": [
+                {
+                  "shape": "atom",
+                  "color": "#acd6e3",
+                  "x": 0,
+                  "y": 0,
+                  "size": 80,
+                  "rotation": 0,
+                  "opacity": 100
+                }
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -518,3 +518,9 @@ La demostración **De los cimientos al taller** (`examples/construction-yard.jso
 ## v0.34.0 — Academic Core
 
 Nueva biblioteca **Académico**, diez paquetes registrados, veinte recursos vectoriales tipados y diez demostraciones. Clasificación por disciplina, tema y subtema, dos parámetros gráficos por recurso, lienzo neutro y metadatos opcionales por escena. Conserva la biblioteca narrativa de 800 recursos. Modo inicial exclusivamente ilustrativo, sin modelos científicos validados. Véase `docs/academic/README.md` y `docs/academic/manifests.json`.
+
+## v0.35.0 — Symbol Designer
+
+En Mundo → Símbolos hay seis arquetipos: bandera, escudo, emblema, estandarte, icono e insignia científica. Selecciona una entidad y abre Modificadores y variantes. El diseñador permite combinar siete patrones y hasta doce capas de doce tipos geométricos; arrastra un motivo en la vista previa o ajusta su posición, tamaño, rotación, color y opacidad. Puedes ordenar, duplicar y eliminar capas. Aplicar confirma un cambio reversible, Descartar restaura el diseño de la escena. Guarda variantes para reutilizarlas en cualquier arquetipo de símbolos del proyecto o exporta el diseño como SVG sin soporte. La galería Laboratorio de identidades incluye seis ejemplos ficticios y dos escenas.
+
+`symbolDesign` es un parámetro JSON validado, no código SVG arbitrario. Los polígonos se recortan contra los contornos convexos sin identificadores SVG compartidos. El registro académico no cambia; símbolos son una familia transversal, no una undécima disciplina. Las vistas espaciales representan los diseños como insignias planas. La aplicación de identidades sobre ropa y vehículos, la sincronización automática de variantes, fuentes tipográficas y trazos libres quedan fuera de v0.35. La IA no edita las capas todavía.
