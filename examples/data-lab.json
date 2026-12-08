@@ -1,0 +1,270 @@
+{
+  "version": 2,
+  "title": "Laboratorio de datos vinculados",
+  "scenes": [
+    {
+      "sceneId": "temperature",
+      "narration": "",
+      "name": "Una tabla, tres vistas",
+      "duration": 6,
+      "background": "academic-studio",
+      "animals": [],
+      "datasets": [
+        {
+          "id": "samples",
+          "name": "Temperaturas ficticias",
+          "columns": [
+            {
+              "name": "Día",
+              "type": "text"
+            },
+            {
+              "name": "Temperatura (°C)",
+              "type": "number"
+            },
+            {
+              "name": "Humedad (%)",
+              "type": "number"
+            }
+          ],
+          "rows": [
+            [
+              "Lun",
+              18,
+              68
+            ],
+            [
+              "Mar",
+              21,
+              62
+            ],
+            [
+              "Mié",
+              19,
+              66
+            ],
+            [
+              "Jue",
+              24,
+              53
+            ],
+            [
+              "Vie",
+              23,
+              56
+            ],
+            [
+              "Sáb",
+              26,
+              48
+            ],
+            [
+              "Dom",
+              22,
+              59
+            ]
+          ]
+        }
+      ],
+      "dataViews": [
+        {
+          "id": "table",
+          "datasetId": "samples",
+          "type": "table",
+          "title": "Registro semanal",
+          "x": 20,
+          "y": 64,
+          "width": 410,
+          "height": 312,
+          "start": 0,
+          "length": 6,
+          "color": "#83cdb2",
+          "reveal": false,
+          "row": 0
+        },
+        {
+          "id": "bar",
+          "datasetId": "samples",
+          "type": "bar",
+          "title": "Temperatura por día",
+          "x": 450,
+          "y": 64,
+          "width": 490,
+          "height": 312,
+          "start": 0,
+          "length": 6,
+          "color": "#8fb9dc",
+          "reveal": true,
+          "xColumn": "Día",
+          "yColumn": "Temperatura (°C)"
+        },
+        {
+          "id": "value",
+          "datasetId": "samples",
+          "type": "value",
+          "title": "Lectura vinculada",
+          "x": 20,
+          "y": 390,
+          "width": 920,
+          "height": 150,
+          "start": 0,
+          "length": 6,
+          "color": "#83cdb2",
+          "reveal": true,
+          "row": 0,
+          "column": "Humedad (%)"
+        }
+      ],
+      "typography": [
+        {
+          "id": "heading",
+          "type": "title",
+          "text": "DATOS SINTÉTICOS · REGISTRO SEMANAL",
+          "space": "screen",
+          "x": 480,
+          "y": 27,
+          "dx": 0,
+          "dy": -80,
+          "size": 23,
+          "rotation": 0,
+          "color": "#f2eee0",
+          "background": "#24444a",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 6,
+          "fade": 0
+        }
+      ],
+      "academic": {
+        "discipline": "statistics",
+        "mode": "illustration",
+        "objective": "Representar datos tabulares mediante vistas vinculadas.",
+        "provenance": "Datos sintéticos de demostración; no son mediciones reales."
+      },
+      "lighting": 0
+    },
+    {
+      "sceneId": "experiment",
+      "narration": "",
+      "name": "Series y dispersión",
+      "duration": 6,
+      "background": "academic-studio",
+      "animals": [],
+      "datasets": [
+        {
+          "id": "experiment",
+          "name": "Mediciones sintéticas",
+          "columns": [
+            {
+              "name": "Tiempo (s)",
+              "type": "number"
+            },
+            {
+              "name": "Distancia (m)",
+              "type": "number"
+            }
+          ],
+          "rows": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              4.2
+            ],
+            [
+              3,
+              6.1
+            ],
+            [
+              4,
+              8.3
+            ],
+            [
+              5,
+              null
+            ],
+            [
+              6,
+              12.4
+            ],
+            [
+              7,
+              14.1
+            ]
+          ]
+        }
+      ],
+      "dataViews": [
+        {
+          "id": "line",
+          "datasetId": "experiment",
+          "type": "line",
+          "title": "Distancia frente al tiempo",
+          "x": 20,
+          "y": 65,
+          "width": 450,
+          "height": 405,
+          "start": 0,
+          "length": 6,
+          "color": "#83cdb2",
+          "reveal": true,
+          "xColumn": "Tiempo (s)",
+          "yColumn": "Distancia (m)"
+        },
+        {
+          "id": "scatter",
+          "datasetId": "experiment",
+          "type": "scatter",
+          "title": "Mediciones individuales",
+          "x": 490,
+          "y": 65,
+          "width": 450,
+          "height": 405,
+          "start": 0,
+          "length": 6,
+          "color": "#e3c48b",
+          "reveal": true,
+          "xColumn": "Tiempo (s)",
+          "yColumn": "Distancia (m)"
+        }
+      ],
+      "typography": [
+        {
+          "id": "heading",
+          "type": "title",
+          "text": "DATOS SINTÉTICOS · MEDICIONES",
+          "space": "screen",
+          "x": 480,
+          "y": 27,
+          "dx": 0,
+          "dy": -80,
+          "size": 23,
+          "rotation": 0,
+          "color": "#f2eee0",
+          "background": "#24444a",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 6,
+          "fade": 0
+        }
+      ],
+      "academic": {
+        "discipline": "statistics",
+        "mode": "illustration",
+        "objective": "Representar datos tabulares mediante vistas vinculadas.",
+        "provenance": "Datos sintéticos de demostración; no son mediciones reales."
+      },
+      "lighting": 0
+    }
+  ]
+}
