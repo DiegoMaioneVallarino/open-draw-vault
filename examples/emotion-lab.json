@@ -1,0 +1,268 @@
+{
+  "version": 2,
+  "title": "Laboratorio de emociones",
+  "scenes": [
+    {
+      "sceneId": "emotion-frontal",
+      "narration": "",
+      "name": "Diez emociones",
+      "duration": 20,
+      "background": "savanna",
+      "animals": [
+        {
+          "id": "person-custom-traveler",
+          "actorId": "viajera",
+          "assetId": "person-custom-traveler",
+          "x": 330,
+          "y": 450,
+          "scale": 2,
+          "animation": "idle",
+          "flip": false,
+          "emotionEvents": [
+            {
+              "type": "neutral",
+              "start": 0,
+              "length": 2,
+              "intensity": 100,
+              "fade": 0.3,
+              "gaze": "inherit"
+            },
+            {
+              "type": "happy",
+              "start": 2,
+              "length": 2,
+              "intensity": 100,
+              "fade": 0.3,
+              "gaze": "inherit"
+            },
+            {
+              "type": "sad",
+              "start": 4,
+              "length": 2,
+              "intensity": 100,
+              "fade": 0.3,
+              "gaze": "inherit"
+            },
+            {
+              "type": "angry",
+              "start": 6,
+              "length": 2,
+              "intensity": 100,
+              "fade": 0.3,
+              "gaze": "inherit"
+            },
+            {
+              "type": "fear",
+              "start": 8,
+              "length": 2,
+              "intensity": 100,
+              "fade": 0.3,
+              "gaze": "inherit"
+            },
+            {
+              "type": "surprised",
+              "start": 10,
+              "length": 2,
+              "intensity": 100,
+              "fade": 0.3,
+              "gaze": "inherit"
+            },
+            {
+              "type": "confused",
+              "start": 12,
+              "length": 2,
+              "intensity": 100,
+              "fade": 0.3,
+              "gaze": "inherit"
+            },
+            {
+              "type": "tired",
+              "start": 14,
+              "length": 2,
+              "intensity": 100,
+              "fade": 0.3,
+              "gaze": "inherit"
+            },
+            {
+              "type": "sleep",
+              "start": 16,
+              "length": 2,
+              "intensity": 100,
+              "fade": 0.3,
+              "gaze": "inherit"
+            },
+            {
+              "type": "proud",
+              "start": 18,
+              "length": 2,
+              "intensity": 100,
+              "fade": 0.3,
+              "gaze": "inherit"
+            }
+          ],
+          "parameters": {
+            "clothingColor": "#9479a1",
+            "hairstyle": "braid"
+          }
+        },
+        {
+          "id": "person-custom-merchant",
+          "actorId": "mercader",
+          "assetId": "person-custom-merchant",
+          "x": 630,
+          "y": 450,
+          "scale": 1.5,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "clothingColor": "#719b91"
+          }
+        }
+      ]
+    },
+    {
+      "sceneId": "emotion-spatial",
+      "narration": "",
+      "name": "Miradas en la plaza",
+      "duration": 20,
+      "background": "savanna",
+      "animals": [
+        {
+          "id": "person-custom-traveler",
+          "actorId": "viajera",
+          "assetId": "person-custom-traveler",
+          "x": 330,
+          "y": 270,
+          "scale": 2,
+          "animation": "idle",
+          "flip": false,
+          "emotionEvents": [
+            {
+              "type": "neutral",
+              "start": 0,
+              "length": 2,
+              "intensity": 100,
+              "fade": 0.3,
+              "gaze": "target",
+              "target": "mercader"
+            },
+            {
+              "type": "happy",
+              "start": 2,
+              "length": 2,
+              "intensity": 100,
+              "fade": 0.3,
+              "gaze": "target",
+              "target": "mercader"
+            },
+            {
+              "type": "sad",
+              "start": 4,
+              "length": 2,
+              "intensity": 100,
+              "fade": 0.3,
+              "gaze": "target",
+              "target": "mercader"
+            },
+            {
+              "type": "angry",
+              "start": 6,
+              "length": 2,
+              "intensity": 100,
+              "fade": 0.3,
+              "gaze": "target",
+              "target": "mercader"
+            },
+            {
+              "type": "fear",
+              "start": 8,
+              "length": 2,
+              "intensity": 100,
+              "fade": 0.3,
+              "gaze": "target",
+              "target": "mercader"
+            },
+            {
+              "type": "surprised",
+              "start": 10,
+              "length": 2,
+              "intensity": 100,
+              "fade": 0.3,
+              "gaze": "target",
+              "target": "mercader"
+            },
+            {
+              "type": "confused",
+              "start": 12,
+              "length": 2,
+              "intensity": 100,
+              "fade": 0.3,
+              "gaze": "target",
+              "target": "mercader"
+            },
+            {
+              "type": "tired",
+              "start": 14,
+              "length": 2,
+              "intensity": 100,
+              "fade": 0.3,
+              "gaze": "target",
+              "target": "mercader"
+            },
+            {
+              "type": "sleep",
+              "start": 16,
+              "length": 2,
+              "intensity": 100,
+              "fade": 0.3,
+              "gaze": "target",
+              "target": "mercader"
+            },
+            {
+              "type": "proud",
+              "start": 18,
+              "length": 2,
+              "intensity": 100,
+              "fade": 0.3,
+              "gaze": "target",
+              "target": "mercader"
+            }
+          ],
+          "parameters": {
+            "clothingColor": "#9479a1",
+            "hairstyle": "braid"
+          }
+        },
+        {
+          "id": "person-custom-merchant",
+          "actorId": "mercader",
+          "assetId": "person-custom-merchant",
+          "x": 630,
+          "y": 270,
+          "scale": 1.5,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "clothingColor": "#719b91"
+          }
+        }
+      ],
+      "spatial": {
+        "view": "oblique",
+        "yaw": 0,
+        "cuts": [
+          {
+            "at": 8,
+            "view": "top",
+            "yaw": 90
+          },
+          {
+            "at": 12,
+            "view": "low",
+            "yaw": 180
+          }
+        ]
+      }
+    }
+  ]
+}
