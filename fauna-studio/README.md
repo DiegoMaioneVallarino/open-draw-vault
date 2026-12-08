@@ -365,3 +365,13 @@ El catálogo contiene 800 perfiles registrados (320 incorporaciones), de los cua
 - La metadata de los recursos y el esquema de IA incluyen `segments` y su máximo por recurso. No se ha verificado una llamada real a la API.
 
 Pruebas: `npm test`; para incluir exportaciones MP4 reales, `FAUNA_TEST_RENDER=1 npm test` (CMD: `set FAUNA_TEST_RENDER=1 && npm test`).
+
+### v0.16.0 — Articulated Motion Engine
+
+- 99 perfiles existentes con rig procedural: 60 humanos modulares, 10 criaturas terrestres, 7 aladas, 2 acuáticas, 14 vehículos con ruedas, 2 molinos, 2 submarinos y 2 robots. No aumenta el número de entradas del catálogo (800).
+- Selecciona el recurso y abre **Modificadores y variantes**: animación interna (auto, still o clips compatibles), velocidad del ciclo (0.25–3), intensidad (0–100), desfase (0–360°). Los controles se filtran según el rig. `auto` usa la animación de la instancia; con pistas de dirección usa locomoción durante `move`/`approach`, con una envolvente de entrada y salida. `still` conserva la geometría estática; no desactiva el desplazamiento global.
+- Personajes: brazos con extremos variables, piernas con rodillas calculadas, cabeza, respiración, parpadeo y boca de habla procedural, saludo, baile, salto y flexión de piernas para sentarse. La mano y los accesorios compatibles siguen la pose. Los ajustes de movimiento son locales a la escena y no se propagan al sincronizar apariencia.
+- Criaturas: rotaciones locales de patas/colas, aletas y deformación del plano de alas. Vehículos: radios de rueda, aspas y hélices. Robots: extremidades articuladas. El movimiento depende del tiempo de la escena, no de temporizadores o animaciones CSS.
+- Dos demostraciones, seis escenas: `examples/motion-character-lab.json` y `examples/motion-world-lab.json`. Compatibilidad con JSON, inspector, variantes, renderizador común y esquema AI. Los metadatos del servidor indican los clips compatibles.
+- Alcance: rigs procedurales básicos, no editor de huesos ni cinemática inversa, retargeting, colisiones, contacto exacto con el suelo, lip sync fonético ni pistas de clips arbitrarios. Las ilustraciones antiguas sin rig conservan su movimiento previo; grupos de v0.14 conservan su movimiento colectivo. La flexión de piernas no simula una silla ni desplaza todo el torso. Los atuendos largos pueden ocultar las extremidades.
+- Pruebas: `npm test`; para habilitar MP4 real, `FAUNA_TEST_RENDER=1 npm test` en Linux/macOS, o `set FAUNA_TEST_RENDER=1&& npm test` en CMD.

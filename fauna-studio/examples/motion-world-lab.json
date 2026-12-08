@@ -1,0 +1,106 @@
+{
+  "version": 2,
+  "title": "Mundos en movimiento",
+  "scenes": [
+    {
+      "sceneId": "scene-1",
+      "narration": "",
+      "name": "Mecánica",
+      "duration": 5,
+      "background": "savanna",
+      "animals": [
+        {
+          "id": "lib-car-1bc5qkl",
+          "actorId": "actor-1-1",
+          "assetId": "lib-car-1bc5qkl",
+          "x": 230,
+          "y": 450,
+          "scale": 1.4,
+          "animation": "roll",
+          "flip": false
+        },
+        {
+          "id": "lib-windmill-1a7maw2",
+          "actorId": "actor-1-2",
+          "assetId": "lib-windmill-1a7maw2",
+          "x": 490,
+          "y": 425,
+          "scale": 1.5,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "motionClip": "spin"
+          }
+        },
+        {
+          "id": "lib-bicycle-1rutyn0",
+          "actorId": "actor-1-3",
+          "assetId": "lib-bicycle-1rutyn0",
+          "x": 740,
+          "y": 450,
+          "scale": 1.2,
+          "animation": "roll",
+          "flip": false
+        }
+      ]
+    },
+    {
+      "sceneId": "scene-2",
+      "narration": "",
+      "name": "Fauna prehistórica",
+      "duration": 5,
+      "background": "forest",
+      "animals": [
+        {
+          "id": "lib-dino-10hovl7",
+          "actorId": "actor-2-1",
+          "assetId": "lib-dino-10hovl7",
+          "x": 250,
+          "y": 450,
+          "scale": 1.6,
+          "animation": "walk",
+          "flip": false
+        },
+        {
+          "id": "lib-winged-2uanea",
+          "actorId": "actor-2-2",
+          "assetId": "lib-winged-2uanea",
+          "x": 660,
+          "y": 255,
+          "scale": 1.5,
+          "animation": "fly",
+          "flip": false
+        }
+      ]
+    },
+    {
+      "sceneId": "scene-3",
+      "narration": "",
+      "name": "Bajo el agua",
+      "duration": 5,
+      "background": "ocean",
+      "animals": [
+        {
+          "id": "lib-aquatic-izf596",
+          "actorId": "actor-3-1",
+          "assetId": "lib-aquatic-izf596",
+          "x": 280,
+          "y": 310,
+          "scale": 1.4,
+          "animation": "swim",
+          "flip": false
+        },
+        {
+          "id": "lib-sub-17bpkpn",
+          "actorId": "actor-3-2",
+          "assetId": "lib-sub-17bpkpn",
+          "x": 660,
+          "y": 340,
+          "scale": 1.4,
+          "animation": "swim",
+          "flip": false
+        }
+      ]
+    }
+  ]
+}

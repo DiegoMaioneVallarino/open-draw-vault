@@ -1,3 +1,4 @@
+import { rigKind, rigClips } from '../dist/articulated-motion.mjs';
 import { parameterJsonSchema, parameterDefinitions } from '../dist/parameters.mjs';
 import { narrate } from './voice.mjs'
 import { bodyOf,json } from './cinema-api.mjs'
@@ -18,7 +19,7 @@ import { createWorker } from '../worker/index.mjs'
 
 const directory = fileURLToPath(new URL('../dist', import.meta.url))
 const figureMetadata = catalog.map(asset => ({
-  id: asset.id, name: asset.name, kind: assetKind(asset), aliases: asset.aliases, generator: asset.generator, culture: asset.culture, family: asset.family, shape: asset.shape, maxSegments: parameterDefinitions(asset).segments?.max,
+  id: asset.id, name: asset.name, kind: assetKind(asset), aliases: asset.aliases, generator: asset.generator, culture: asset.culture, family: asset.family, shape: asset.shape, maxSegments: parameterDefinitions(asset).segments?.max, rig:rigKind(asset), clips:rigClips(asset),
 }))
 const sceneOptions = {
   parameterSchema: parameterJsonSchema(),

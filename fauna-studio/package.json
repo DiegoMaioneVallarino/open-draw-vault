@@ -8,5 +8,5 @@
     "build": "node scripts/build-worker.mjs",
     "build:offline": "node scripts/build-offline.mjs"
   },
-  "version": "0.15.0"
+  "version": "0.16.0"
 }

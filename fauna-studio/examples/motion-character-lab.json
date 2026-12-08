@@ -1,0 +1,153 @@
+{
+  "version": 2,
+  "title": "Laboratorio de movimiento",
+  "scenes": [
+    {
+      "sceneId": "scene-1",
+      "narration": "",
+      "name": "Locomoción",
+      "duration": 5,
+      "background": "savanna",
+      "animals": [
+        {
+          "id": "person-custom",
+          "actorId": "actor-1-1",
+          "assetId": "person-custom",
+          "x": 220,
+          "y": 455,
+          "scale": 2,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "motionClip": "walk"
+          }
+        },
+        {
+          "id": "person-custom",
+          "actorId": "actor-1-2",
+          "assetId": "person-custom",
+          "x": 480,
+          "y": 455,
+          "scale": 2,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "motionClip": "run",
+            "clothingColor": "#a67562"
+          }
+        },
+        {
+          "id": "person-custom",
+          "actorId": "actor-1-3",
+          "assetId": "person-custom",
+          "x": 740,
+          "y": 455,
+          "scale": 2,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "motionClip": "jump",
+            "clothingColor": "#a08aaf"
+          }
+        }
+      ]
+    },
+    {
+      "sceneId": "scene-2",
+      "narration": "",
+      "name": "Gestos y expresión",
+      "duration": 5,
+      "background": "forest",
+      "animals": [
+        {
+          "id": "person-custom",
+          "actorId": "actor-2-1",
+          "assetId": "person-custom",
+          "x": 220,
+          "y": 455,
+          "scale": 2,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "motionClip": "wave",
+            "expression": "happy"
+          }
+        },
+        {
+          "id": "person-custom",
+          "actorId": "actor-2-2",
+          "assetId": "person-custom",
+          "x": 480,
+          "y": 455,
+          "scale": 2,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "motionClip": "talk",
+            "accessory": "glasses"
+          }
+        },
+        {
+          "id": "person-custom",
+          "actorId": "actor-2-3",
+          "assetId": "person-custom",
+          "x": 740,
+          "y": 455,
+          "scale": 2,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "motionClip": "breathe",
+            "motionPhase": 90
+          }
+        }
+      ]
+    },
+    {
+      "sceneId": "scene-3",
+      "narration": "",
+      "name": "Dirección de actores",
+      "duration": 5,
+      "background": "desert",
+      "animals": [
+        {
+          "id": "person-custom",
+          "actorId": "viajero",
+          "assetId": "person-custom",
+          "x": 185,
+          "y": 455,
+          "scale": 2,
+          "animation": "idle",
+          "flip": false,
+          "actions": [
+            {
+              "type": "move",
+              "start": 0.5,
+              "length": 3,
+              "x": 740,
+              "y": 455
+            },
+            {
+              "type": "wait",
+              "start": 3.5,
+              "length": 1.5
+            }
+          ]
+        },
+        {
+          "id": "person-custom",
+          "actorId": "actor-3-2",
+          "assetId": "person-custom",
+          "x": 500,
+          "y": 455,
+          "scale": 2,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "motionClip": "sit"
+          }
+        }
+      ]
+    }
+  ]
+}

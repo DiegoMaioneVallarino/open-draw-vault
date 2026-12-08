@@ -1,3 +1,4 @@
+import { rigKind, rigClips } from '../dist/articulated-motion.mjs';
 import { parameterJsonSchema, parameterDefinitions } from '../dist/parameters.mjs';
 import { mkdir, readdir, readFile, writeFile } from 'node:fs/promises'
 import { extname } from 'node:path'
@@ -46,7 +47,7 @@ if (sourceArchiveFlag !== -1) {
 
 const workerSource = await readFile(new URL('../worker/index.mjs', import.meta.url), 'utf8')
 const figureMetadata = catalog.map(asset => ({
-  id: asset.id, name: asset.name, kind: assetKind(asset), aliases: asset.aliases, generator: asset.generator, culture: asset.culture, family: asset.family, shape: asset.shape, maxSegments: parameterDefinitions(asset).segments?.max,
+  id: asset.id, name: asset.name, kind: assetKind(asset), aliases: asset.aliases, generator: asset.generator, culture: asset.culture, family: asset.family, shape: asset.shape, maxSegments: parameterDefinitions(asset).segments?.max, rig:rigKind(asset), clips:rigClips(asset),
 }))
 const optionMetadata = options => options.map(({ id, name }) => ({ id, name }))
 const sceneMetadata = {
