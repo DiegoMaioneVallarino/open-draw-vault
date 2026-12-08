@@ -1,0 +1,109 @@
+{
+  "title": "Cuatro mundos",
+  "scenes": [
+    {
+      "name": "Egipto antiguo",
+      "duration": 5,
+      "background": "culture-nile",
+      "animals": [
+        {
+          "id": "world-egypt",
+          "x": 480,
+          "y": 443,
+          "scale": 2.8,
+          "animation": "idle",
+          "parameters": {
+            "width": 1.5,
+            "seed": 42,
+            "buildings": 18
+          }
+        },
+        {
+          "id": "culture-egypt-person-scribe",
+          "x": 480,
+          "y": 495,
+          "scale": 0.65,
+          "animation": "idle"
+        }
+      ]
+    },
+    {
+      "name": "Roma antigua",
+      "duration": 5,
+      "background": "culture-rome",
+      "animals": [
+        {
+          "id": "world-rome",
+          "x": 480,
+          "y": 443,
+          "scale": 2.8,
+          "animation": "idle",
+          "parameters": {
+            "width": 1.5,
+            "seed": 42,
+            "buildings": 18
+          }
+        },
+        {
+          "id": "culture-rome-person-citizen",
+          "x": 480,
+          "y": 495,
+          "scale": 0.65,
+          "animation": "idle"
+        }
+      ]
+    },
+    {
+      "name": "Mesoamérica",
+      "duration": 5,
+      "background": "culture-meso",
+      "animals": [
+        {
+          "id": "world-mesoamerica",
+          "x": 480,
+          "y": 443,
+          "scale": 2.8,
+          "animation": "idle",
+          "parameters": {
+            "width": 1.5,
+            "seed": 42,
+            "buildings": 18
+          }
+        },
+        {
+          "id": "culture-mesoamerica-person-farmer",
+          "x": 480,
+          "y": 495,
+          "scale": 0.65,
+          "animation": "idle"
+        }
+      ]
+    },
+    {
+      "name": "Europa medieval",
+      "duration": 5,
+      "background": "culture-medieval",
+      "animals": [
+        {
+          "id": "world-medieval",
+          "x": 480,
+          "y": 443,
+          "scale": 2.8,
+          "animation": "idle",
+          "parameters": {
+            "width": 1.5,
+            "seed": 42,
+            "buildings": 18
+          }
+        },
+        {
+          "id": "culture-medieval-person-knight",
+          "x": 480,
+          "y": 495,
+          "scale": 0.65,
+          "animation": "idle"
+        }
+      ]
+    }
+  ]
+}

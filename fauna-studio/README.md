@@ -332,3 +332,13 @@ Cuatro paquetes culturales estilizados (Egipto antiguo, Roma antigua, Mesoaméri
 - `FAUNA_TEST_RENDER=1 npm test` verifica también la exportación MP4 con FFmpeg; los tests de cultura cubren catálogo, búsqueda, parámetros, fondos, persistencia y render.
 
 Pendiente: precisión histórica por región y periodo, rig articulado, conjuntos de edificios, formación de ejércitos, pruebas completas de interacción de navegador y llamada real al proveedor de IA.
+
+### v0.13.0 — World Builder
+
+- 13 recursos de asentamientos, con siete distribuciones y seis perfiles culturales.
+- En **Mundo → Asentamientos**, añade un conjunto y abre **Modificadores y variantes**. Cambia distribución, cantidad (4–40), separación, variación de tamaño, vegetación, edificio destacado, suelo, caminos, colores y deterioro. La semilla reproduce la composición; el botón Variar crea otra.
+- Los asentamientos reutilizan los edificios culturales y el generador modular. Se guardan como una sola capa lógica, con los parámetros y variantes del proyecto, sin crear 40 actores independientes.
+- Dos demostraciones: **Cuatro mundos** y **Del campamento a la ciudad**. Los JSON correspondientes están en `examples/`.
+- Caché acotada de 96 composiciones paramétricas. El renderizador compartido mantiene las configuraciones en la previsualización y la exportación.
+- No incluye edición individual de edificios dentro del conjunto ni una simulación urbana. Las composiciones son estilizadas; la cantidad cuenta módulos de edificios o tiendas, sin contar caminos, vegetación o murallas.
+- `npm test` y `FAUNA_TEST_RENDER=1 npm test` (FFmpeg instalado). 37 pruebas superadas con exportación real habilitada.

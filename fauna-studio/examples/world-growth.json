@@ -1,0 +1,138 @@
+{
+  "title": "Del campamento a la ciudad",
+  "scenes": [
+    {
+      "name": "Campamento modular",
+      "duration": 4,
+      "background": "savanna",
+      "animals": [
+        {
+          "id": "world-camp",
+          "x": 480,
+          "y": 460,
+          "scale": 2.8,
+          "animation": "idle",
+          "parameters": {
+            "buildings": 8,
+            "width": 1.55,
+            "seed": 18
+          }
+        }
+      ]
+    },
+    {
+      "name": "Granja modular",
+      "duration": 4,
+      "background": "savanna",
+      "animals": [
+        {
+          "id": "world-farm",
+          "x": 480,
+          "y": 460,
+          "scale": 2.8,
+          "animation": "idle",
+          "parameters": {
+            "buildings": 6,
+            "width": 1.55,
+            "seed": 18
+          }
+        }
+      ]
+    },
+    {
+      "name": "Aldea modular",
+      "duration": 4,
+      "background": "savanna",
+      "animals": [
+        {
+          "id": "world-village",
+          "x": 480,
+          "y": 460,
+          "scale": 2.8,
+          "animation": "idle",
+          "parameters": {
+            "buildings": 14,
+            "width": 1.55,
+            "seed": 18
+          }
+        }
+      ]
+    },
+    {
+      "name": "Ciudad modular",
+      "duration": 4,
+      "background": "savanna",
+      "animals": [
+        {
+          "id": "world-city",
+          "x": 480,
+          "y": 460,
+          "scale": 2.8,
+          "animation": "idle",
+          "parameters": {
+            "buildings": 32,
+            "width": 1.55,
+            "seed": 18
+          }
+        }
+      ]
+    },
+    {
+      "name": "Puerto modular",
+      "duration": 4,
+      "background": "savanna",
+      "animals": [
+        {
+          "id": "world-port",
+          "x": 480,
+          "y": 460,
+          "scale": 2.8,
+          "animation": "idle",
+          "parameters": {
+            "buildings": 12,
+            "width": 1.55,
+            "seed": 18
+          }
+        }
+      ]
+    },
+    {
+      "name": "Ciudad amurallada",
+      "duration": 4,
+      "background": "savanna",
+      "animals": [
+        {
+          "id": "world-fortress",
+          "x": 480,
+          "y": 460,
+          "scale": 2.8,
+          "animation": "idle",
+          "parameters": {
+            "buildings": 20,
+            "width": 1.55,
+            "seed": 18
+          }
+        }
+      ]
+    },
+    {
+      "name": "Calle modular",
+      "duration": 4,
+      "background": "savanna",
+      "animals": [
+        {
+          "id": "world-street",
+          "x": 480,
+          "y": 460,
+          "scale": 2.8,
+          "animation": "idle",
+          "parameters": {
+            "buildings": 8,
+            "width": 1.55,
+            "seed": 18
+          }
+        }
+      ]
+    }
+  ]
+}
