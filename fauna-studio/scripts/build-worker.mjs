@@ -46,7 +46,7 @@ if (sourceArchiveFlag !== -1) {
 
 const workerSource = await readFile(new URL('../worker/index.mjs', import.meta.url), 'utf8')
 const figureMetadata = catalog.map(asset => ({
-  id: asset.id, name: asset.name, kind: assetKind(asset), aliases: asset.aliases, generator: asset.generator, culture: asset.culture,
+  id: asset.id, name: asset.name, kind: assetKind(asset), aliases: asset.aliases, generator: asset.generator, culture: asset.culture, family: asset.family,
 }))
 const optionMetadata = options => options.map(({ id, name }) => ({ id, name }))
 const sceneMetadata = {

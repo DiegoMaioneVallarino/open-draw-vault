@@ -11,6 +11,7 @@ const kindLabels = {
   instrument: 'instrumento',
   building: 'construcción',
   settlement: 'asentamiento modular',
+  formation: 'agrupación ilustrada',
 }
 const defaultModel = 'gpt-4.1-mini'
 const maxRequestBytes = 40_000
@@ -110,13 +111,14 @@ function projectSchema(catalog, { actionOptions, animationOptions, backgroundOpt
 }
 
 function instructionsFor(catalog, { actionOptions, animationOptions, backgroundOptions, filterOptions, transitionOptions, weatherOptions, particleOptions, maxParticleLayers }) {
-  const figures = catalog.map(({ id, name, kind, aliases, generator, culture }) => ({
+  const figures = catalog.map(({ id, name, kind, aliases, generator, culture, family }) => ({
     id,
     name,
     kind: Object.hasOwn(kindLabels, kind) ? kindLabels[kind] : 'animal',
     ...(aliases?.length ? { aliases } : {}),
     ...(generator ? {generator} : {}),
     ...(culture ? {culture} : {}),
+    ...(family ? {family} : {}),
   }))
   const optionsText = options => options.map(({ id, name }) => `${id} (${name})`).join(', ')
   return `Eres guionista de Fauna Studio, un editor de animaciones vectoriales 2D de animales, personajes, plantas, paisajes, herramientas, vehículos e instrumentos. Convierte el guion del usuario en un proyecto completo y coherente para el reproductor. Escribe sus títulos en el mismo idioma del usuario. Respeta la cantidad de escenas que pide y, si no indica cantidad, usa entre 2 y 4 escenas. La duración está en segundos.
@@ -139,7 +141,7 @@ Deja un margen horizontal para el movimiento. Para una figura que nade, vuele u 
 
 Coloca árboles, rocas, flores terrestres y objetos fijos junto al suelo con idle, generalmente entre y=425 e y=495. El nenúfar puede aparecer sobre el agua con idle o float. Si el guion pide polinización, sitúa los insectos voladores a la altura de las flores sin taparlas. Usa walk para personajes que se desplacen por tierra, float para personajes en ingravidez y fly u orbit para naves en vuelo.
 
-Si el esquema incluye parameters, usa null para conservar la figura original. Cuando personalices una figura, incluye todas las claves del esquema de parameters (null para las que no necesitas). rotation, width, height, opacity, primary (hexadecimal), material, weathering, seed y variation son generales. generator=building permite floors, windows, roof, wall, roofColor, trim y damage. generator=cultural-building permite wall, roofColor, trim, damage y ornaments (1–8). generator=settlement permite buildings (4–40), layout (village, street, city, fortress, port, farm, camp), spacing, sizeVariation, greenery, landmark, ground, roads, wall, roofColor, trim y damage. Cada asentamiento ocupa una sola capa, úsalo para componer poblados completos con escala 2–3 y animación idle. Usa null para parámetros que no correspondan. Los recursos culture identifican paquetes históricos estilizados; selecciona actores, edificios, objetos y fondos de la misma cultura cuando el guion lo requiera, sin inventar identificadores ni presentar los dibujos como reconstrucciones arqueológicas. Solo generator=character permite age, stature, build, skin, hairColor, hairstyle, beard, expression, outfit, clothingColor, secondaryColor, accentColor, shoes, headwear, accessory, pose y gaze. Para protagonistas personalizables usa person-custom o sus perfiles; conserva sus parámetros de apariencia entre escenas con el mismo actorId, pero puedes variar expresión, postura y mirada. Conserva la misma apariencia para actores recurrentes. Las construcciones son estáticas, usa idle y colócalas sobre el suelo.
+Si el esquema incluye parameters, usa null para conservar la figura original. Cuando personalices una figura, incluye todas las claves del esquema de parameters (null para las que no necesitas). rotation, width, height, opacity, primary (hexadecimal), material, weathering, seed y variation son generales. generator=building permite floors, windows, roof, wall, roofColor, trim y damage. generator=cultural-building permite wall, roofColor, trim, damage y ornaments (1–8). generator=settlement permite buildings (4–40), layout (village, street, city, fortress, port, farm, camp), spacing, sizeVariation, greenery, landmark, ground, roads, wall, roofColor, trim y damage. generator=formation permite units (1–180), formation (rows, columns, wedge, ring, scatter), unitSpacing, unitVariation, unitColor, groupMotion, unitSpeed, synchrony y detail; solo family=army admite unitMix y bannerColor; detail cambia la geometría en family=army o crowd. Una agrupación ocupa una capa lógica; usa animation idle para movimiento interno y acciones de dirección para trasladar el conjunto. Cada asentamiento ocupa una sola capa, úsalo para componer poblados completos con escala 2–3 y animación idle. Usa null para parámetros que no correspondan. Los recursos culture identifican paquetes históricos estilizados; selecciona actores, edificios, objetos y fondos de la misma cultura cuando el guion lo requiera, sin inventar identificadores ni presentar los dibujos como reconstrucciones arqueológicas. Solo generator=character permite age, stature, build, skin, hairColor, hairstyle, beard, expression, outfit, clothingColor, secondaryColor, accentColor, shoes, headwear, accessory, pose y gaze. Para protagonistas personalizables usa person-custom o sus perfiles; conserva sus parámetros de apariencia entre escenas con el mismo actorId, pero puedes variar expresión, postura y mirada. Conserva la misma apariencia para actores recurrentes. Las construcciones son estáticas, usa idle y colócalas sobre el suelo.
 
 Incluye action con type y asset en cada elemento. Usa {"type":"none","asset":null} cuando no haga falta una acción. Flap anima las alas de las aves y lleva asset:null. Para hold, swing, dig y water, asset es el id de una herramienta apropiada del catálogo. Para music, asset es el id de un instrumento del catálogo y el personaje hace el gesto de tocarlo. Para ride, asset es el id de un vehículo. Con ride, usa roll para desplazamientos en tierra y elige fly o swim si el guion pide un trayecto aéreo o submarino. Las herramientas, los vehículos y los instrumentos asignados a action se dibujan con el personaje. Inclúyelos por separado solo si deben verse como elementos independientes. Tipos de acción: ${optionsText(actionOptions)}.
 

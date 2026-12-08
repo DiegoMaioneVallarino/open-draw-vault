@@ -18,7 +18,7 @@ import { createWorker } from '../worker/index.mjs'
 
 const directory = fileURLToPath(new URL('../dist', import.meta.url))
 const figureMetadata = catalog.map(asset => ({
-  id: asset.id, name: asset.name, kind: assetKind(asset), aliases: asset.aliases, generator: asset.generator, culture: asset.culture,
+  id: asset.id, name: asset.name, kind: assetKind(asset), aliases: asset.aliases, generator: asset.generator, culture: asset.culture, family: asset.family,
 }))
 const sceneOptions = {
   parameterSchema: parameterJsonSchema(),

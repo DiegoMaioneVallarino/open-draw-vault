@@ -342,3 +342,12 @@ Pendiente: precisión histórica por región y periodo, rig articulado, conjunto
 - Caché acotada de 96 composiciones paramétricas. El renderizador compartido mantiene las configuraciones en la previsualización y la exportación.
 - No incluye edición individual de edificios dentro del conjunto ni una simulación urbana. Las composiciones son estilizadas; la cantidad cuenta módulos de edificios o tiendas, sin contar caminos, vegetación o murallas.
 - `npm test` y `FAUNA_TEST_RENDER=1 npm test` (FFmpeg instalado). 37 pruebas superadas con exportación real habilitada.
+
+### v0.14.0 — Army & Crowd Engine
+
+- 18 nuevos perfiles de agrupaciones (480 entradas de catálogo): ejército modular, infantería, caballería ilustrada, desfile, multitud, procesión, caravana, rebaño, bandada, banco de peces y ocho perfiles culturales de ejército/población.
+- **Mundo → Agrupaciones → Modificadores y variantes**: 1–180 integrantes en una capa, cinco distribuciones visuales, separación, variación, colores, semilla, movimiento interno (quieto/marcha/paseo/flujo), velocidad y sincronización. Las agrupaciones humanas disponen de detalle compacto/detallado/automático; los ejércitos también tienen composición de unidades y color de estandartes.
+- Los grupos humanos de hasta 24 integrantes usan el generador de personajes detallado en modo automático; a partir de 25 usan geometría compacta. Las agrupaciones animales usan siluetas vectoriales especializadas, no rigs de las especies existentes. La geometría y distribución se cachean (64 configuraciones), y los movimientos internos se calculan por tiempo local de escena.
+- Compatible con variantes, JSON, direcciones de movimiento del actor, render de escena y exportación MP4. Dos demostraciones de cuatro escenas: Cuatro desfiles históricos y Poblaciones en movimiento; ejemplos JSON en `examples/`.
+- Los movimientos son transformaciones de figuras completas, no animación esquelética, física ni simulación de combate. El límite de 180 es por agrupación, no una garantía de rendimiento con 48 agrupaciones simultáneas. No se puede seleccionar un individuo dentro del conjunto. El detalle histórico es ilustrativo. No se ha validado aún la interacción de navegador ni una llamada real al proveedor de IA.
+- Verificación: `FAUNA_TEST_RENDER=1 npm test` (44 pruebas con exportación MP4 real), `npm run build`, `npm run build:offline`.
