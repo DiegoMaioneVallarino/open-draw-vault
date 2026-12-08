@@ -1,0 +1,154 @@
+{
+  "version": 2,
+  "title": "De los cimientos al taller",
+  "scenes": [
+    {
+      "sceneId": "construction-front",
+      "narration": "",
+      "name": "Construcción del taller",
+      "duration": 12,
+      "background": "savanna",
+      "animals": [
+        {
+          "id": "building-house",
+          "actorId": "house",
+          "assetId": "building-house",
+          "x": 310,
+          "y": 390,
+          "scale": 2,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "wall": "#c7ae8e",
+            "roofColor": "#9f6d57"
+          }
+        },
+        {
+          "id": "building-workshop",
+          "actorId": "workshop",
+          "assetId": "building-workshop",
+          "x": 680,
+          "y": 390,
+          "scale": 1.8,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "wall": "#b58d76"
+          }
+        }
+      ],
+      "construction": [
+        {
+          "id": "dig",
+          "actorId": "house",
+          "type": "excavate",
+          "start": 0,
+          "length": 2
+        },
+        {
+          "id": "build",
+          "actorId": "house",
+          "type": "build",
+          "start": 2,
+          "length": 5
+        },
+        {
+          "id": "assemble",
+          "actorId": "workshop",
+          "type": "assemble",
+          "start": 1,
+          "length": 4
+        },
+        {
+          "id": "dismantle",
+          "actorId": "workshop",
+          "type": "dismantle",
+          "start": 8,
+          "length": 3
+        }
+      ]
+    },
+    {
+      "sceneId": "construction-map",
+      "narration": "",
+      "name": "Obra desde el mapa",
+      "duration": 12,
+      "background": "savanna",
+      "animals": [
+        {
+          "id": "building-house",
+          "actorId": "house",
+          "assetId": "building-house",
+          "x": 330,
+          "y": 280,
+          "scale": 2,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "wall": "#c7ae8e",
+            "roofColor": "#9f6d57"
+          }
+        },
+        {
+          "id": "building-workshop",
+          "actorId": "workshop",
+          "assetId": "building-workshop",
+          "x": 690,
+          "y": 300,
+          "scale": 1.8,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "wall": "#b58d76"
+          }
+        }
+      ],
+      "construction": [
+        {
+          "id": "dig",
+          "actorId": "house",
+          "type": "excavate",
+          "start": 0,
+          "length": 2
+        },
+        {
+          "id": "build",
+          "actorId": "house",
+          "type": "build",
+          "start": 2,
+          "length": 5
+        },
+        {
+          "id": "assemble",
+          "actorId": "workshop",
+          "type": "assemble",
+          "start": 1,
+          "length": 4
+        },
+        {
+          "id": "dismantle",
+          "actorId": "workshop",
+          "type": "dismantle",
+          "start": 8,
+          "length": 3
+        }
+      ],
+      "spatial": {
+        "view": "oblique",
+        "yaw": 0,
+        "cuts": [
+          {
+            "at": 3,
+            "view": "top",
+            "yaw": 0
+          },
+          {
+            "at": 7,
+            "view": "low",
+            "yaw": 90
+          }
+        ]
+      }
+    }
+  ]
+}
