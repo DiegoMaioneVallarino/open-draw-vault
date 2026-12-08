@@ -1,0 +1,272 @@
+{
+  "version": 2,
+  "title": "Laboratorio de mecanismos",
+  "scenes": [
+    {
+      "sceneId": "mechanical-front",
+      "narration": "",
+      "name": "Banco de mecanismos",
+      "duration": 8,
+      "background": "savanna",
+      "animals": [],
+      "mechanisms": [
+        {
+          "id": "motor",
+          "type": "gear",
+          "x": 185,
+          "y": 210,
+          "start": 0,
+          "length": 8,
+          "size": 140,
+          "turns": 2,
+          "phase": 0,
+          "teeth": 16,
+          "color": "#729e95"
+        },
+        {
+          "id": "gear-small",
+          "type": "gear",
+          "x": 286,
+          "y": 210,
+          "start": 0,
+          "length": 8,
+          "size": 85,
+          "turns": 2,
+          "phase": 0,
+          "teeth": 10,
+          "color": "#c5a275",
+          "drive": {
+            "id": "motor",
+            "ratio": "mesh"
+          }
+        },
+        {
+          "id": "piston",
+          "type": "piston",
+          "x": 420,
+          "y": 210,
+          "start": 0,
+          "length": 8,
+          "size": 125,
+          "turns": 2,
+          "phase": 0,
+          "teeth": 12,
+          "color": "#729e95",
+          "drive": {
+            "id": "motor",
+            "ratio": 1
+          }
+        },
+        {
+          "id": "pulley",
+          "type": "pulley",
+          "x": 620,
+          "y": 210,
+          "start": 0,
+          "length": 8,
+          "size": 125,
+          "turns": 2,
+          "phase": 0,
+          "teeth": 12,
+          "color": "#729e95",
+          "drive": {
+            "id": "motor",
+            "ratio": 0.5
+          }
+        },
+        {
+          "id": "crane",
+          "type": "crane",
+          "x": 180,
+          "y": 380,
+          "start": 0,
+          "length": 8,
+          "size": 125,
+          "turns": 2,
+          "phase": 0,
+          "teeth": 12,
+          "color": "#c5a275",
+          "drive": {
+            "id": "pulley",
+            "ratio": 1
+          }
+        },
+        {
+          "id": "lever",
+          "type": "lever",
+          "x": 420,
+          "y": 380,
+          "start": 0,
+          "length": 8,
+          "size": 125,
+          "turns": 2,
+          "phase": 0,
+          "teeth": 12,
+          "color": "#729e95",
+          "drive": {
+            "id": "motor",
+            "ratio": 1
+          }
+        },
+        {
+          "id": "belt",
+          "type": "belt",
+          "x": 660,
+          "y": 380,
+          "start": 0,
+          "length": 8,
+          "size": 200,
+          "turns": 2,
+          "phase": 0,
+          "teeth": 12,
+          "color": "#729e95",
+          "drive": {
+            "id": "motor",
+            "ratio": 0.75
+          }
+        }
+      ]
+    },
+    {
+      "sceneId": "mechanical-map",
+      "narration": "",
+      "name": "Vista espacial del taller",
+      "duration": 8,
+      "background": "savanna",
+      "animals": [],
+      "mechanisms": [
+        {
+          "id": "motor",
+          "type": "gear",
+          "x": 185,
+          "y": 210,
+          "start": 0,
+          "length": 8,
+          "size": 140,
+          "turns": 2,
+          "phase": 0,
+          "teeth": 16,
+          "color": "#729e95"
+        },
+        {
+          "id": "gear-small",
+          "type": "gear",
+          "x": 286,
+          "y": 210,
+          "start": 0,
+          "length": 8,
+          "size": 85,
+          "turns": 2,
+          "phase": 0,
+          "teeth": 10,
+          "color": "#c5a275",
+          "drive": {
+            "id": "motor",
+            "ratio": "mesh"
+          }
+        },
+        {
+          "id": "piston",
+          "type": "piston",
+          "x": 420,
+          "y": 210,
+          "start": 0,
+          "length": 8,
+          "size": 125,
+          "turns": 2,
+          "phase": 0,
+          "teeth": 12,
+          "color": "#729e95",
+          "drive": {
+            "id": "motor",
+            "ratio": 1
+          }
+        },
+        {
+          "id": "pulley",
+          "type": "pulley",
+          "x": 620,
+          "y": 210,
+          "start": 0,
+          "length": 8,
+          "size": 125,
+          "turns": 2,
+          "phase": 0,
+          "teeth": 12,
+          "color": "#729e95",
+          "drive": {
+            "id": "motor",
+            "ratio": 0.5
+          }
+        },
+        {
+          "id": "crane",
+          "type": "crane",
+          "x": 180,
+          "y": 380,
+          "start": 0,
+          "length": 8,
+          "size": 125,
+          "turns": 2,
+          "phase": 0,
+          "teeth": 12,
+          "color": "#c5a275",
+          "drive": {
+            "id": "pulley",
+            "ratio": 1
+          }
+        },
+        {
+          "id": "lever",
+          "type": "lever",
+          "x": 420,
+          "y": 380,
+          "start": 0,
+          "length": 8,
+          "size": 125,
+          "turns": 2,
+          "phase": 0,
+          "teeth": 12,
+          "color": "#729e95",
+          "drive": {
+            "id": "motor",
+            "ratio": 1
+          }
+        },
+        {
+          "id": "belt",
+          "type": "belt",
+          "x": 660,
+          "y": 380,
+          "start": 0,
+          "length": 8,
+          "size": 200,
+          "turns": 2,
+          "phase": 0,
+          "teeth": 12,
+          "color": "#729e95",
+          "drive": {
+            "id": "motor",
+            "ratio": 0.75
+          }
+        }
+      ],
+      "spatial": {
+        "view": "oblique",
+        "yaw": 0,
+        "cuts": [
+          {
+            "at": 2.7,
+            "view": "top",
+            "yaw": 0
+          },
+          {
+            "at": 5.3,
+            "view": "low",
+            "yaw": 90
+          }
+        ]
+      }
+    }
+  ]
+}
