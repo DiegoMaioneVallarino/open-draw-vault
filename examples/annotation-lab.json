@@ -1,0 +1,313 @@
+{
+  "version": 2,
+  "title": "Anatomía visual de una explicación",
+  "scenes": [
+    {
+      "sceneId": "annotation-class",
+      "narration": "",
+      "name": "Señalar y explicar",
+      "duration": 6,
+      "background": "academic-studio",
+      "animals": [
+        {
+          "id": "academic-biology-cell",
+          "actorId": "cell",
+          "assetId": "academic-biology-cell",
+          "x": 280,
+          "y": 340,
+          "scale": 2.2,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "academic-chemistry-molecule",
+          "actorId": "molecule",
+          "assetId": "academic-chemistry-molecule",
+          "x": 680,
+          "y": 340,
+          "scale": 2,
+          "animation": "idle",
+          "flip": false
+        }
+      ],
+      "annotations": [
+        {
+          "id": "arrow",
+          "type": "arrow",
+          "space": "screen",
+          "points": [
+            {
+              "x": 80,
+              "y": 180
+            },
+            {
+              "x": 140,
+              "y": 115
+            },
+            {
+              "x": 218,
+              "y": 209
+            }
+          ],
+          "color": "#e9ca83",
+          "width": 3,
+          "opacity": 100,
+          "label": "Inspeccionar",
+          "start": 0,
+          "length": 6,
+          "reveal": 1,
+          "fade": 0
+        },
+        {
+          "id": "highlight",
+          "type": "highlight",
+          "space": "screen",
+          "points": [
+            {
+              "x": 490,
+              "y": 405
+            },
+            {
+              "x": 800,
+              "y": 405
+            }
+          ],
+          "color": "#e8c46f",
+          "width": 29,
+          "opacity": 45,
+          "label": "",
+          "start": 0,
+          "length": 6,
+          "reveal": 0,
+          "fade": 0
+        },
+        {
+          "id": "dimension",
+          "type": "dimension",
+          "space": "screen",
+          "points": [
+            {
+              "x": 110,
+              "y": 430
+            },
+            {
+              "x": 450,
+              "y": 430
+            }
+          ],
+          "color": "#98d6d0",
+          "width": 2,
+          "opacity": 100,
+          "label": "Anchura ilustrativa",
+          "start": 0,
+          "length": 6,
+          "reveal": 0,
+          "fade": 0
+        },
+        {
+          "id": "connector",
+          "type": "connector",
+          "space": "screen",
+          "points": [
+            {
+              "x": 375,
+              "y": 210
+            },
+            {
+              "x": 562,
+              "y": 265
+            }
+          ],
+          "color": "#b5a1e0",
+          "width": 3,
+          "opacity": 100,
+          "label": "Relación conceptual",
+          "start": 0,
+          "length": 6,
+          "reveal": 0,
+          "fade": 0
+        },
+        {
+          "id": "free",
+          "type": "stroke",
+          "space": "screen",
+          "points": [
+            {
+              "x": 570,
+              "y": 165
+            },
+            {
+              "x": 590,
+              "y": 143
+            },
+            {
+              "x": 620,
+              "y": 135
+            },
+            {
+              "x": 655,
+              "y": 141
+            }
+          ],
+          "color": "#d8a4a1",
+          "width": 4,
+          "opacity": 100,
+          "label": "",
+          "start": 0,
+          "length": 6,
+          "reveal": 1,
+          "fade": 0
+        }
+      ],
+      "typography": [
+        {
+          "id": "title",
+          "type": "title",
+          "text": "ESTRUCTURAS Y RELACIONES",
+          "space": "screen",
+          "x": 480,
+          "y": 45,
+          "dx": 0,
+          "dy": -80,
+          "size": 30,
+          "rotation": 0,
+          "color": "#f2eee0",
+          "background": "#24444a",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 6,
+          "fade": 0
+        }
+      ],
+      "lighting": 0
+    },
+    {
+      "sceneId": "annotation-focus",
+      "narration": "",
+      "name": "Dirigir la atención",
+      "duration": 6,
+      "background": "academic-studio",
+      "animals": [
+        {
+          "id": "academic-astronomy-orbit",
+          "actorId": "orbit",
+          "assetId": "academic-astronomy-orbit",
+          "x": 280,
+          "y": 330,
+          "scale": 2.1,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "academic-physics-wave",
+          "actorId": "wave",
+          "assetId": "academic-physics-wave",
+          "x": 700,
+          "y": 330,
+          "scale": 2,
+          "animation": "idle",
+          "flip": false
+        }
+      ],
+      "annotations": [
+        {
+          "id": "focus",
+          "type": "focus",
+          "space": "screen",
+          "points": [
+            {
+              "x": 535,
+              "y": 135
+            },
+            {
+              "x": 865,
+              "y": 345
+            }
+          ],
+          "color": "#e9ca83",
+          "width": 3,
+          "opacity": 100,
+          "label": "Onda",
+          "start": 0,
+          "length": 6,
+          "reveal": 0,
+          "fade": 0
+        },
+        {
+          "id": "mask",
+          "type": "mask",
+          "space": "screen",
+          "points": [
+            {
+              "x": 85,
+              "y": 104
+            },
+            {
+              "x": 467,
+              "y": 365
+            }
+          ],
+          "color": "#111e29",
+          "width": 3,
+          "opacity": 78,
+          "label": "Sistema orbital",
+          "start": 2,
+          "length": 4,
+          "reveal": 0,
+          "fade": 0.5
+        },
+        {
+          "id": "follow",
+          "type": "arrow",
+          "space": "world",
+          "points": [
+            {
+              "x": 150,
+              "y": 440
+            },
+            {
+              "x": 280,
+              "y": 330,
+              "target": "orbit",
+              "dx": 0,
+              "dy": -75
+            }
+          ],
+          "color": "#9ed6ba",
+          "width": 3,
+          "opacity": 100,
+          "label": "",
+          "start": 0,
+          "length": 2,
+          "reveal": 0.5,
+          "fade": 0
+        }
+      ],
+      "typography": [
+        {
+          "id": "title",
+          "type": "title",
+          "text": "ENFOQUE SELECTIVO",
+          "space": "screen",
+          "x": 480,
+          "y": 45,
+          "dx": 0,
+          "dy": -80,
+          "size": 30,
+          "rotation": 0,
+          "color": "#f2eee0",
+          "background": "#24444a",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 6,
+          "fade": 0
+        }
+      ],
+      "lighting": 0
+    }
+  ]
+}
