@@ -482,3 +482,11 @@ Se validan los intervalos, referencias y disponibilidad de ambos actores, y se r
 ## v0.28.0 — Emotional Engine
 
 El inspector de personajes modulares incluye **Emociones y mirada**: elige uno de diez estados, intensidad, inicio, duración, transición y dirección de mirada (incluido un actor objetivo). La pista local `emotionEvents` interpola rasgos faciales y postura de forma determinista sin reemplazar la locomoción ni las coreografías. Los eventos no se solapan y admiten 24 por personaje, 128 por escena. La duplicación remapea objetivos internos; eliminar un objetivo restaura la mirada habitual. La demostración **Laboratorio de emociones** contiene dos escenas. El efecto cenital es limitado; no hay seguimiento ocular 3D, cinemática inversa ni generación IA de pistas emocionales en esta versión.
+
+## v0.29.0 — Projectile Engine
+
+El inspector de escena incorpora **Trayectorias y objetos en vuelo**. Elige forma, curva (arco, recta o caída), color, tamaño, altura gráfica, inicio, duración, estela y efecto de llegada. Pulsa «Marcar origen y destino», selecciona dos puntos del escenario y aplica. La previsualización no modifica el proyecto hasta confirmar. Pulsa una entrada de la pista para saltar a su punto medio, o × para eliminarla.
+
+Las pistas `scene.projectiles` contienen hasta 32 eventos con identificador, forma, puntos `from` y `to`, tiempo y estilo. El motor evalúa cada fotograma de manera determinista; las coordenadas se proyectan mediante la cámara espacial cuando está activa. La vista cenital no representa altura. Las llegadas ofrecen anillo o destello durante 0,45 s, recortado al final de la toma. La demo «Laboratorio de trayectorias» y `examples/projectile-lab.json` contienen seis eventos entre dos escenas.
+
+Son curvas gráficas dirigidas por el usuario, no física balística: no hay cálculo de armas, colisiones, daños, seguimiento de blancos, lanzamiento desde anclajes ni reacciones causales sobre actores. Los efectos se componen por encima de las figuras. El director IA no genera esta pista todavía. La próxima versión ampliará los efectos y las reacciones narrativas.

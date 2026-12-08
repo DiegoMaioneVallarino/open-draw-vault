@@ -1,0 +1,216 @@
+{
+  "version": 2,
+  "title": "Laboratorio de trayectorias",
+  "scenes": [
+    {
+      "sceneId": "flight-frontal",
+      "narration": "",
+      "name": "Objetos en movimiento",
+      "duration": 9,
+      "background": "savanna",
+      "animals": [
+        {
+          "id": "person-custom-traveler",
+          "actorId": "viajera",
+          "assetId": "person-custom-traveler",
+          "x": 210,
+          "y": 370,
+          "scale": 1.5,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "clothingColor": "#9479a1"
+          }
+        },
+        {
+          "id": "person-custom-merchant",
+          "actorId": "mercader",
+          "assetId": "person-custom-merchant",
+          "x": 750,
+          "y": 370,
+          "scale": 1.5,
+          "animation": "idle",
+          "flip": true,
+          "parameters": {
+            "clothingColor": "#719b91"
+          }
+        }
+      ],
+      "projectiles": [
+        {
+          "id": "ball",
+          "shape": "ball",
+          "path": "arc",
+          "from": {
+            "x": 250,
+            "y": 300
+          },
+          "to": {
+            "x": 710,
+            "y": 300
+          },
+          "start": 0,
+          "length": 2.4,
+          "color": "#f3d486",
+          "size": 18,
+          "lift": 130,
+          "trail": true,
+          "arrival": "ring"
+        },
+        {
+          "id": "paper",
+          "shape": "paper",
+          "path": "line",
+          "from": {
+            "x": 250,
+            "y": 280
+          },
+          "to": {
+            "x": 710,
+            "y": 280
+          },
+          "start": 3,
+          "length": 2.4,
+          "color": "#f4f5e9",
+          "size": 18,
+          "lift": 130,
+          "trail": true,
+          "arrival": "sparkle"
+        },
+        {
+          "id": "stone",
+          "shape": "stone",
+          "path": "fall",
+          "from": {
+            "x": 480,
+            "y": 350
+          },
+          "to": {
+            "x": 520,
+            "y": 430
+          },
+          "start": 6,
+          "length": 2.4,
+          "color": "#b7b6a5",
+          "size": 18,
+          "lift": 130,
+          "trail": true,
+          "arrival": "ring"
+        }
+      ]
+    },
+    {
+      "sceneId": "flight-map",
+      "narration": "",
+      "name": "Trayectorias y cámaras",
+      "duration": 9,
+      "background": "savanna",
+      "animals": [
+        {
+          "id": "person-custom-traveler",
+          "actorId": "viajera",
+          "assetId": "person-custom-traveler",
+          "x": 210,
+          "y": 270,
+          "scale": 1.5,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "clothingColor": "#9479a1"
+          }
+        },
+        {
+          "id": "person-custom-merchant",
+          "actorId": "mercader",
+          "assetId": "person-custom-merchant",
+          "x": 750,
+          "y": 270,
+          "scale": 1.5,
+          "animation": "idle",
+          "flip": true,
+          "parameters": {
+            "clothingColor": "#719b91"
+          }
+        }
+      ],
+      "projectiles": [
+        {
+          "id": "light",
+          "shape": "spark",
+          "path": "arc",
+          "from": {
+            "x": 250,
+            "y": 270
+          },
+          "to": {
+            "x": 710,
+            "y": 270
+          },
+          "start": 0,
+          "length": 2.4,
+          "color": "#fff2a7",
+          "size": 18,
+          "lift": 130,
+          "trail": true,
+          "arrival": "ring"
+        },
+        {
+          "id": "arrow",
+          "shape": "arrow",
+          "path": "line",
+          "from": {
+            "x": 250,
+            "y": 270
+          },
+          "to": {
+            "x": 710,
+            "y": 270
+          },
+          "start": 3,
+          "length": 2.4,
+          "color": "#f9e4a0",
+          "size": 18,
+          "lift": 130,
+          "trail": true,
+          "arrival": "sparkle"
+        },
+        {
+          "id": "paper",
+          "shape": "paper",
+          "path": "fall",
+          "from": {
+            "x": 480,
+            "y": 180
+          },
+          "to": {
+            "x": 520,
+            "y": 380
+          },
+          "start": 6,
+          "length": 2.4,
+          "color": "#f4f5e9",
+          "size": 18,
+          "lift": 130,
+          "trail": true,
+          "arrival": "ring"
+        }
+      ],
+      "spatial": {
+        "view": "oblique",
+        "yaw": 0,
+        "cuts": [
+          {
+            "at": 3,
+            "view": "top",
+            "yaw": 90
+          },
+          {
+            "at": 6,
+            "view": "low",
+            "yaw": 180
+          }
+        ]
+      }
+    }
+  ]
+}
