@@ -1,0 +1,77 @@
+{
+  "title": "Poblaciones en movimiento",
+  "scenes": [
+    {
+      "name": "Rebaño",
+      "duration": 4,
+      "background": "savanna",
+      "animals": [
+        {
+          "id": "group-herd",
+          "x": 480,
+          "y": 480,
+          "scale": 2.5,
+          "animation": "idle",
+          "parameters": {
+            "units": 75,
+            "seed": 12
+          }
+        }
+      ]
+    },
+    {
+      "name": "Caravana de carga",
+      "duration": 4,
+      "background": "desert",
+      "animals": [
+        {
+          "id": "group-caravan",
+          "x": 480,
+          "y": 480,
+          "scale": 2.5,
+          "animation": "idle",
+          "parameters": {
+            "units": 75,
+            "seed": 12
+          }
+        }
+      ]
+    },
+    {
+      "name": "Bandada",
+      "duration": 4,
+      "background": "savanna",
+      "animals": [
+        {
+          "id": "group-flock",
+          "x": 480,
+          "y": 290,
+          "scale": 2.5,
+          "animation": "idle",
+          "parameters": {
+            "units": 75,
+            "seed": 12
+          }
+        }
+      ]
+    },
+    {
+      "name": "Multitud civil",
+      "duration": 4,
+      "background": "culture-medieval",
+      "animals": [
+        {
+          "id": "group-crowd",
+          "x": 480,
+          "y": 480,
+          "scale": 2.5,
+          "animation": "idle",
+          "parameters": {
+            "units": 75,
+            "seed": 12
+          }
+        }
+      ]
+    }
+  ]
+}

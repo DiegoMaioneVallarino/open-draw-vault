@@ -1,0 +1,153 @@
+{
+  "title": "Cuatro desfiles históricos",
+  "scenes": [
+    {
+      "name": "Egipto antiguo",
+      "duration": 4,
+      "background": "culture-nile",
+      "animals": [
+        {
+          "id": "world-egypt",
+          "x": 480,
+          "y": 400,
+          "scale": 2,
+          "parameters": {
+            "buildings": 12
+          }
+        },
+        {
+          "id": "group-egypt-army",
+          "x": 390,
+          "y": 493,
+          "scale": 2.5,
+          "animation": "idle",
+          "parameters": {
+            "units": 48,
+            "seed": 22
+          }
+        },
+        {
+          "id": "group-egypt-crowd",
+          "x": 710,
+          "y": 495,
+          "scale": 2.5,
+          "animation": "idle",
+          "parameters": {
+            "units": 24
+          }
+        }
+      ]
+    },
+    {
+      "name": "Roma antigua",
+      "duration": 4,
+      "background": "culture-rome",
+      "animals": [
+        {
+          "id": "world-rome",
+          "x": 480,
+          "y": 400,
+          "scale": 2,
+          "parameters": {
+            "buildings": 12
+          }
+        },
+        {
+          "id": "group-rome-army",
+          "x": 390,
+          "y": 493,
+          "scale": 2.5,
+          "animation": "idle",
+          "parameters": {
+            "units": 48,
+            "seed": 22
+          }
+        },
+        {
+          "id": "group-rome-crowd",
+          "x": 710,
+          "y": 495,
+          "scale": 2.5,
+          "animation": "idle",
+          "parameters": {
+            "units": 24
+          }
+        }
+      ]
+    },
+    {
+      "name": "Mesoamérica",
+      "duration": 4,
+      "background": "culture-meso",
+      "animals": [
+        {
+          "id": "world-mesoamerica",
+          "x": 480,
+          "y": 400,
+          "scale": 2,
+          "parameters": {
+            "buildings": 12
+          }
+        },
+        {
+          "id": "group-mesoamerica-army",
+          "x": 390,
+          "y": 493,
+          "scale": 2.5,
+          "animation": "idle",
+          "parameters": {
+            "units": 48,
+            "seed": 22
+          }
+        },
+        {
+          "id": "group-mesoamerica-crowd",
+          "x": 710,
+          "y": 495,
+          "scale": 2.5,
+          "animation": "idle",
+          "parameters": {
+            "units": 24
+          }
+        }
+      ]
+    },
+    {
+      "name": "Europa medieval",
+      "duration": 4,
+      "background": "culture-medieval",
+      "animals": [
+        {
+          "id": "world-medieval",
+          "x": 480,
+          "y": 400,
+          "scale": 2,
+          "parameters": {
+            "buildings": 12
+          }
+        },
+        {
+          "id": "group-medieval-army",
+          "x": 390,
+          "y": 493,
+          "scale": 2.5,
+          "animation": "idle",
+          "parameters": {
+            "units": 48,
+            "seed": 22
+          }
+        },
+        {
+          "id": "group-medieval-crowd",
+          "x": 710,
+          "y": 495,
+          "scale": 2.5,
+          "animation": "idle",
+          "parameters": {
+            "units": 24
+          }
+        }
+      ]
+    }
+  ]
+}

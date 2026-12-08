@@ -1,5 +1,9 @@
+import {bundleDirector} from './bundle-director.mjs';
+import { rigKind, rigClips } from '../dist/articulated-motion.mjs';
+import { parameterJsonSchema, parameterDefinitions } from '../dist/parameters.mjs';
 import { mkdir, readdir, readFile, writeFile } from 'node:fs/promises'
 import { extname } from 'node:path'
+import { animationOptions, backgroundOptions } from '../dist/engine.mjs'
 import { actionOptions } from '../dist/actions.mjs'
 import { assetKind, catalog } from '../dist/catalog.mjs'
 import { maxParticleLayers, particleOptions } from '../dist/particles.mjs'
@@ -42,13 +46,16 @@ if (sourceArchiveFlag !== -1) {
   browserAssets[sourceDownloadPath] = { base64: archive.toString('base64') }
 }
 
-const workerSource = await readFile(new URL('../worker/index.mjs', import.meta.url), 'utf8')
+const workerSource = (await bundleDirector()) + (await readFile(new URL('../worker/index.mjs', import.meta.url), 'utf8')).replace(/^import \{ directStory, directorCatalog \}[^\n]*\n/, '')
 const figureMetadata = catalog.map(asset => ({
-  id: asset.id, name: asset.name, kind: assetKind(asset), aliases: asset.aliases,
+  id: asset.id, name: asset.name, kind: assetKind(asset), aliases: asset.aliases, generator: asset.generator, culture: asset.culture, family: asset.family, shape: asset.shape, maxSegments: parameterDefinitions(asset).segments?.max, rig:rigKind(asset), clips:rigClips(asset),
 }))
 const optionMetadata = options => options.map(({ id, name }) => ({ id, name }))
 const sceneMetadata = {
+  parameterSchema: parameterJsonSchema(),
   actionOptions,
+  animationOptions,
+  backgroundOptions: backgroundOptions.map(({ id, name, description, placement }) => ({ id, name, description, placement })),
   filterOptions: optionMetadata(filterOptions),
   maxParticleLayers,
   particleOptions: optionMetadata(particleOptions),

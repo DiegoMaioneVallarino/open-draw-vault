@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "title": "La caravana de los vínculos",
+  "scenes": [
+    {
+      "sceneId": "entity-travel",
+      "narration": "",
+      "name": "Viaje con equipaje",
+      "duration": 8,
+      "background": "forest",
+      "animals": [
+        {
+          "id": "lib-car-1bc5qkl",
+          "actorId": "carro",
+          "assetId": "lib-car-1bc5qkl",
+          "x": 210,
+          "y": 270,
+          "scale": 1.6,
+          "animation": "idle",
+          "flip": false,
+          "entityState": "active",
+          "parameters": {
+            "primary": "#71958d"
+          },
+          "actions": [
+            {
+              "type": "move",
+              "start": 0,
+              "length": 8,
+              "x": 740,
+              "y": 270
+            }
+          ]
+        },
+        {
+          "id": "person-custom-traveler",
+          "actorId": "viajera",
+          "assetId": "person-custom-traveler",
+          "x": 210,
+          "y": 270,
+          "scale": 0.7,
+          "animation": "idle",
+          "flip": false,
+          "attachment": {
+            "parentId": "carro",
+            "anchor": "center",
+            "dx": -6,
+            "dy": 0,
+            "dz": 10,
+            "inheritScale": false
+          },
+          "parameters": {
+            "pose": "sit",
+            "clothingColor": "#ac7395"
+          }
+        },
+        {
+          "id": "prop-lantern",
+          "actorId": "farol",
+          "assetId": "prop-lantern",
+          "x": 210,
+          "y": 270,
+          "scale": 0.28,
+          "animation": "idle",
+          "flip": false,
+          "attachment": {
+            "parentId": "viajera",
+            "anchor": "hand",
+            "dx": 0,
+            "dy": 0,
+            "dz": 0,
+            "inheritScale": false
+          }
+        },
+        {
+          "id": "building-house",
+          "actorId": "casa",
+          "assetId": "building-house",
+          "x": 735,
+          "y": 110,
+          "scale": 1.25,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "prop-flag",
+          "actorId": "bandera",
+          "assetId": "prop-flag",
+          "x": 735,
+          "y": 110,
+          "scale": 0.55,
+          "animation": "idle",
+          "flip": false,
+          "attachment": {
+            "parentId": "casa",
+            "anchor": "upper",
+            "dx": 22,
+            "dy": 0,
+            "dz": 0,
+            "inheritScale": false
+          }
+        }
+      ],
+      "spatial": {
+        "view": "oblique",
+        "yaw": 0,
+        "cuts": [
+          {
+            "at": 3,
+            "view": "top",
+            "yaw": 0
+          },
+          {
+            "at": 5,
+            "view": "low",
+            "yaw": 90
+          }
+        ]
+      }
+    }
+  ]
+}

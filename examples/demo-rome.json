@@ -1,0 +1,144 @@
+{
+  "version": 2,
+  "title": "Una jornada en Roma antigua",
+  "scenes": [
+    {
+      "sceneId": "scene-1",
+      "narration": "",
+      "name": "La plaza",
+      "duration": 5,
+      "background": "culture-rome",
+      "animals": [
+        {
+          "id": "culture-rome-building-1",
+          "actorId": "actor-1-1",
+          "assetId": "culture-rome-building-1",
+          "x": 215,
+          "y": 410,
+          "scale": 2.2,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "culture-rome-building-2",
+          "actorId": "actor-1-2",
+          "assetId": "culture-rome-building-2",
+          "x": 690,
+          "y": 410,
+          "scale": 2,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "culture-rome-building-4",
+          "actorId": "actor-1-3",
+          "assetId": "culture-rome-building-4",
+          "x": 480,
+          "y": 415,
+          "scale": 1.3,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "culture-rome-person-citizen",
+          "actorId": "actor-1-4",
+          "assetId": "culture-rome-person-citizen",
+          "x": 335,
+          "y": 487,
+          "scale": 1.15,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "culture-rome-person-senator",
+          "actorId": "actor-1-5",
+          "assetId": "culture-rome-person-senator",
+          "x": 575,
+          "y": 490,
+          "scale": 1.2,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "culture-rome-prop-amphora",
+          "actorId": "actor-1-6",
+          "assetId": "culture-rome-prop-amphora",
+          "x": 430,
+          "y": 495,
+          "scale": 0.53,
+          "animation": "idle",
+          "flip": false
+        }
+      ]
+    },
+    {
+      "sceneId": "scene-2",
+      "narration": "",
+      "name": "La vida cotidiana",
+      "duration": 5,
+      "background": "culture-rome",
+      "animals": [
+        {
+          "id": "culture-rome-building-5",
+          "actorId": "actor-2-1",
+          "assetId": "culture-rome-building-5",
+          "x": 225,
+          "y": 420,
+          "scale": 2,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "culture-rome-building-6",
+          "actorId": "actor-2-2",
+          "assetId": "culture-rome-building-6",
+          "x": 710,
+          "y": 420,
+          "scale": 2,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "culture-rome-person-legionary",
+          "actorId": "actor-2-3",
+          "assetId": "culture-rome-person-legionary",
+          "x": 350,
+          "y": 480,
+          "scale": 1.2,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "culture-rome-person-artisan",
+          "actorId": "actor-2-4",
+          "assetId": "culture-rome-person-artisan",
+          "x": 580,
+          "y": 480,
+          "scale": 1.2,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "culture-rome-prop-shield",
+          "actorId": "actor-2-5",
+          "assetId": "culture-rome-prop-shield",
+          "x": 480,
+          "y": 495,
+          "scale": 0.6,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "culture-rome-prop-ship",
+          "actorId": "actor-2-6",
+          "assetId": "culture-rome-prop-ship",
+          "x": 650,
+          "y": 500,
+          "scale": 0.55,
+          "animation": "idle",
+          "flip": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,5 +1,4 @@
-const backgrounds = ['savanna', 'forest', 'ocean', 'abyss', 'cosmos', 'arctic', 'volcanic', 'desert', 'night']
-const animations = ['idle', 'walk', 'bounce', 'fly', 'swim', 'float', 'orbit', 'roll']
+import { directStory, directorCatalog } from '../dist/intelligent-director.mjs'
 const kindLabels = {
   animal: 'animal',
   flower: 'flor',
@@ -11,6 +10,9 @@ const kindLabels = {
   tool: 'herramienta',
   vehicle: 'vehículo',
   instrument: 'instrumento',
+  building: 'construcción',
+  settlement: 'asentamiento modular',
+  formation: 'agrupación ilustrada',
 }
 const defaultModel = 'gpt-4.1-mini'
 const maxRequestBytes = 40_000
@@ -51,14 +53,25 @@ function actionSchema(catalog, options) {
   return { anyOf: variants }
 }
 
-function projectSchema(catalog, { actionOptions, filterOptions, transitionOptions, weatherOptions, particleOptions, maxParticleLayers }) {
+function projectSchema(catalog, { actionOptions, animationOptions, backgroundOptions, filterOptions, transitionOptions, weatherOptions, particleOptions, maxParticleLayers, parameterSchema }) {
+  const cue = (types, fields = {}) => schemaObject({
+    type: { type:'string', enum:types }, start:{type:'number',minimum:0}, length:{type:'number',minimum:0.001}, ...fields,
+  })
   const figure = schemaObject({
+    actorId:{type:'string'},
+    actions:{type:'array',maxItems:64,items:{anyOf:[
+      cue(['wait','turn','hide','show']),cue(['approach','behind'],{target:{type:'string'}}),
+      cue(['motion'],{clip:{type:'string',enum:['walk','run','jump','dance','wave','talk','breathe','sit','fly','swim','roll','spin']}}),
+      cue(['scale'],{from:{type:'number',minimum:.15,maximum:3},to:{type:'number',minimum:.15,maximum:3}}),
+      cue(['move'],{x:{type:'number',minimum:0,maximum:960},y:{type:'number',minimum:0,maximum:540}}),
+    ]}},
     id: { type: 'string', enum: catalog.map(({ id }) => id) },
     x: { type: 'number', minimum: 0, maximum: 960 },
     y: { type: 'number', minimum: 0, maximum: 540 },
     scale: { type: 'number', minimum: 0.15, maximum: 3 },
-    animation: { type: 'string', enum: animations },
+    animation: { type: 'string', enum: animationOptions.map(({ id }) => id) },
     flip: { type: 'boolean' },
+    ...(parameterSchema ? {parameters:parameterSchema} : {}),
     action: actionSchema(catalog, actionOptions),
   })
   const particle = schemaObject({
@@ -81,9 +94,12 @@ function projectSchema(catalog, { actionOptions, filterOptions, transitionOption
     duration: { type: 'number', minimum: 0.25, maximum: 3 },
   })
   const scene = schemaObject({
+    camera:schemaObject({mode:{type:'string',enum:['fixed','push','follow']},zoom:{type:'number',minimum:1,maximum:4},target:{type:['string','null']}}),
+    sounds:{type:'array',maxItems:64,items:schemaObject({type:{type:'string',enum:['thunder','bell','water']},at:{type:'number',minimum:0}})},
+    sceneId:{type:'string'}, narration:{type:'string'}, castingNote:{type:'string'},
     name: { type: 'string' },
     duration: { type: 'number', minimum: 0.5, maximum: 60 },
-    background: { type: 'string', enum: backgrounds },
+    background: { type: 'string', enum: backgroundOptions.map(({ id }) => id) },
     lighting: { type: 'integer', minimum: 0, maximum: 100 },
     weather,
     filter,
@@ -97,28 +113,43 @@ function projectSchema(catalog, { actionOptions, filterOptions, transitionOption
   })
 }
 
-function instructionsFor(catalog, { actionOptions, filterOptions, transitionOptions, weatherOptions, particleOptions, maxParticleLayers }) {
-  const figures = catalog.map(({ id, name, kind, aliases }) => ({
+function instructionsFor(catalog, { actionOptions, animationOptions, backgroundOptions, filterOptions, transitionOptions, weatherOptions, particleOptions, maxParticleLayers }) {
+  const figures = catalog.map(({ id, name, kind, aliases, generator, culture, family, shape, maxSegments, rig, clips }) => ({
     id,
     name,
     kind: Object.hasOwn(kindLabels, kind) ? kindLabels[kind] : 'animal',
     ...(aliases?.length ? { aliases } : {}),
+    ...(generator ? {generator} : {}),
+    ...(culture ? {culture} : {}),
+    ...(family ? {family} : {}),
+    ...(shape ? {shape} : {}),
+    ...(maxSegments ? {maxSegments} : {}),
+    ...(rig ? {rig,clips} : {}),
   }))
   const optionsText = options => options.map(({ id, name }) => `${id} (${name})`).join(', ')
-  return `Eres guionista de Fauna Studio, un editor de animaciones vectoriales 2D de animales, personajes, plantas, paisajes, herramientas, vehículos e instrumentos. Convierte el guion del usuario en un proyecto completo y coherente para el reproductor. Escribe sus títulos en el mismo idioma del usuario. Respeta la cantidad de escenas que pide y, si no indica cantidad, usa entre 2 y 4 escenas. La duración está en segundos.
+  return `Eres guionista de Open Draw Vault, un editor de animaciones vectoriales 2D de animales, personajes, plantas, paisajes, herramientas, vehículos e instrumentos. Convierte el guion del usuario en un proyecto completo y coherente para el reproductor. Escribe sus títulos en el mismo idioma del usuario. Respeta la cantidad de escenas que pide y, si no indica cantidad, usa entre 2 y 4 escenas. La duración está en segundos.
+
+Dirige la cámara con fixed (zoom 1 para plano general), push o follow. Si eliges follow, target es el actorId seguido, en los demás modos usa null. Coloca solo los efectos sonoros pertinentes (thunder, bell, water) en segundos locales dentro de la duración. También puedes usar sounds vacío. Devuelve un sceneId único y el fragmento de narración de cada toma en narration. Usa castingNote para indicar toda sustitución de un recurso solicitado o una cadena vacía. Cada aparición tiene actorId: conserva el mismo actorId para el mismo individuo y el mismo recurso en todas las tomas. Usa identificadores ASCII que comiencen con letra. actions es una pista ordenada de eventos sin solapamientos en segundos locales (start y length positivos, start admite cero). Su final debe caber en la duración. Usa move hasta x,y; approach hasta la posición inicial de target; behind para pasar detrás de target; wait, turn, hide o show. target es otro actorId de la misma toma. Con pista, el desplazamiento sigue exclusivamente los eventos. Con actions vacío se usa animation. Interpreta las acciones en la secuencia de la narración.
+
+Para acontecimientos coordinados, distribuye acciones temporales en varios actorId. motion activa un clip compatible con el rig del recurso durante start/length (wave, talk, dance, etc. según clips); scale interpola from y to entre 0.15 y 3. No solapes acciones del mismo actor. Coordina conversaciones alternando talk y wait; para construcción estilizada usa scale.
 
 El lienzo mide 960 por 540 píxeles. x e y representan el centro inferior de cada figura y el origen queda arriba a la izquierda. El tamaño base es 200 por 160 píxeles. scale=1 es tamaño base. Distribuye las figuras para que sus siluetas se distingan. flip=true refleja horizontalmente una figura. El campo animals contiene todos los elementos vectoriales de la escena, incluidos personajes, plantas, rocas y objetos. Coloca primero los elementos del fondo y después los protagonistas y el primer plano.
 
-Elige el fondo según el guion:
+Elige el fondo según el guion. Estos son todos los fondos disponibles:
+${backgroundOptions.map(({ id, name, description, placement }) => `- ${id} (${name}): ${description} Posición de referencia: y=${placement.y}; movimiento sugerido: ${placement.animation}.`).join('\n')}
+
+Para algunos entornos aplica además lo siguiente:
 - ocean (Bajo el agua) para arrecifes y aguas iluminadas. Usa swim para nadar y float para deriva suave. Coloca las figuras entre y=245 e y=390.
 - abyss (Abismo marino) para aguas profundas y bioluminiscencia. Usa swim o float con las figuras entre y=245 e y=390.
 - cosmos (Cosmos) para el espacio, con float para ingravidez u orbit para trayectorias elípticas. Coloca las figuras entre y=220 e y=360. Cuando el guion sea educativo, trata a los animales en el espacio como figuras de una visualización.
 - arctic (Polar) para hielo y auroras y volcanic (Volcánico) para paisajes de lava. Sitúa a los animales terrestres entre y=400 e y=475 y a los voladores entre y=220 e y=350.
 - savanna (Sabana), forest (Bosque), desert (Desierto) y night (Noche) para escenas terrestres. Usa y entre 410 y 485 para figuras en el suelo.
 
-Deja un margen horizontal para el movimiento. Para una figura que nade, vuele u orbite, prefiere x entre 240 y 720 y scale entre 0.7 y 1.45. Los movimientos válidos son idle (reposo), walk (caminar), bounce (saltar), fly (volar), swim (nadar), float (flotar), orbit (orbitar) y roll (rodar).
+Deja un margen horizontal para el movimiento. Para una figura que nade, vuele u orbite, prefiere x entre 240 y 720 y scale entre 0.7 y 1.45. Los movimientos válidos son ${optionsText(animationOptions)}.
 
 Coloca árboles, rocas, flores terrestres y objetos fijos junto al suelo con idle, generalmente entre y=425 e y=495. El nenúfar puede aparecer sobre el agua con idle o float. Si el guion pide polinización, sitúa los insectos voladores a la altura de las flores sin taparlas. Usa walk para personajes que se desplacen por tierra, float para personajes en ingravidez y fly u orbit para naves en vuelo.
+
+Si el esquema incluye parameters, usa null para conservar la figura original. Cuando personalices una figura, incluye todas las claves del esquema de parameters (null para las que no necesitas). rotation, width, height, opacity, primary (hexadecimal), material, weathering, seed y variation son generales. generator=library-shape permite segments (2–8, respeta el máximo indicado para el recurso; null conserva su configuración). generator=building permite floors, windows, roof, wall, roofColor, trim y damage. generator=cultural-building permite wall, roofColor, trim, damage y ornaments (1–8). generator=settlement permite buildings (4–40), layout (village, street, city, fortress, port, farm, camp), spacing, sizeVariation, greenery, landmark, ground, roads, wall, roofColor, trim y damage. generator=formation permite units (1–180), formation (rows, columns, wedge, ring, scatter), unitSpacing, unitVariation, unitColor, groupMotion, unitSpeed, synchrony y detail; solo family=army admite unitMix y bannerColor; detail cambia la geometría en family=army o crowd. Una agrupación ocupa una capa lógica; usa animation idle para movimiento interno y acciones de dirección para trasladar el conjunto. Cada asentamiento ocupa una sola capa, úsalo para componer poblados completos con escala 2–3 y animación idle. Usa null para parámetros que no correspondan. Los recursos culture identifican paquetes históricos estilizados; selecciona actores, edificios, objetos y fondos de la misma cultura cuando el guion lo requiera, sin inventar identificadores ni presentar los dibujos como reconstrucciones arqueológicas. Solo generator=character permite age, stature, build, skin, hairColor, hairstyle, beard, expression, outfit, clothingColor, secondaryColor, accentColor, shoes, headwear, accessory, pose y gaze. Para protagonistas personalizables usa person-custom o sus perfiles; conserva sus parámetros de apariencia entre escenas con el mismo actorId, pero puedes variar expresión, postura y mirada. Conserva la misma apariencia para actores recurrentes. Para recursos con rig interno (personajes modulares, ruedas, dinosaurios, criaturas aladas, acuáticas, robots, molinos y submarinos de library-art), motionClip auto usa animation o locomoción dirigida; still desactiva el rig. motionSpeed (.25–3), motionIntensity (0–100) y motionPhase (0–360) ajustan ciclos. Usa null en recursos incompatibles. Para personajes puedes seleccionar wave, talk, breathe, sit, walk, run, jump o dance; para otros usa auto. Conserva estos ajustes como locales a cada escena. Las construcciones son estáticas, usa idle y colócalas sobre el suelo.
 
 Incluye action con type y asset en cada elemento. Usa {"type":"none","asset":null} cuando no haga falta una acción. Flap anima las alas de las aves y lleva asset:null. Para hold, swing, dig y water, asset es el id de una herramienta apropiada del catálogo. Para music, asset es el id de un instrumento del catálogo y el personaje hace el gesto de tocarlo. Para ride, asset es el id de un vehículo. Con ride, usa roll para desplazamientos en tierra y elige fly o swim si el guion pide un trayecto aéreo o submarino. Las herramientas, los vehículos y los instrumentos asignados a action se dibujan con el personaje. Inclúyelos por separado solo si deben verse como elementos independientes. Tipos de acción: ${optionsText(actionOptions)}.
 
@@ -245,6 +276,28 @@ async function generate(request, env, catalog, sceneOptions) {
     return jsonResponse({ error: error.message }, 400)
   }
 
+  if (data.mode !== 'legacy') {
+    try {
+      const additions=availableFigures.filter(a=>!catalog.some(b=>b.id===a.id));
+      const result=await directStory({script,assets:directorCatalog(additions),signal:request.signal,complete:async ({stage,instructions,input,schema,signal})=>{
+        const response=await fetch('https://api.openai.com/v1/responses',{
+          method:'POST',headers:{Authorization:`Bearer ${key}`,'Content-Type':'application/json'},
+          signal:AbortSignal.any([signal,AbortSignal.timeout(90_000)]),
+          body:JSON.stringify({model,store:false,instructions,input,max_output_tokens:12000,text:{format:{type:'json_schema',name:'fauna_'+stage,strict:true,schema}}}),
+        });
+        if(!response.ok){const [message,status]=providerErrors.get(response.status)??['OpenAI no pudo completar la etapa.',502];throw Object.assign(Error(message),{status});}
+        const result=await response.json();
+        const serialized=(result.output??[]).flatMap(i=>i.content??[]).filter(i=>i.type==='output_text').map(i=>i.text).join('');
+        if(result.status==='incomplete'||!serialized)throw Object.assign(Error('Respuesta incompleta en '+stage+'. Reduce la extensión del guion.'),{status:422});
+        try{return JSON.parse(serialized);}catch{throw Object.assign(Error('JSON inválido en '+stage+'.'),{status:502});}
+      }});
+      return jsonResponse(result);
+    } catch(error) {
+      const status=error.status??(error.name==='TimeoutError'?504:error.name==='AbortError'?499:422);
+      return jsonResponse({error:error.name==='TimeoutError'?'Una etapa de generación superó el tiempo límite.':error.name==='AbortError'?'Generación cancelada.':error.message},status);
+    }
+  }
+
   try {
     const response = await fetch('https://api.openai.com/v1/responses', {
       method: 'POST',
@@ -285,7 +338,7 @@ function assetResponse(path, method, assets) {
     headers['Referrer-Policy'] = 'same-origin'
   }
   if (filename === sourceDownloadPath) {
-    headers['Content-Disposition'] = 'attachment; filename="fauna-studio-src.zip"'
+    headers['Content-Disposition'] = 'attachment; filename="open-draw-vault-src.zip"'
     headers['Cache-Control'] = 'private, no-store'
   }
   return new Response(method === 'HEAD' ? null : assets[filename], { headers })

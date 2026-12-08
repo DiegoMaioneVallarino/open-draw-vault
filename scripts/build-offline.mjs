@@ -34,7 +34,7 @@ const standalone = html
   .replace('<link rel="stylesheet" href="/styles.css">', '<style>\n' + css + '\n</style>')
   .replace('<script type="module" src="/app.mjs"></script>', "<script type=\"module\">import '" + app + "';</script>")
 
-const output = resolve(process.argv[2] ?? 'out/fauna-studio.html')
+const output = resolve(process.argv[2] ?? 'out/open-draw-vault.html')
 await mkdir(dirname(output), { recursive: true })
 await writeFile(output, standalone)
 process.stdout.write(output + '\n')

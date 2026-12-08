@@ -1,0 +1,199 @@
+{
+  "version": 2,
+  "title": "La ciudad desde todos los ángulos",
+  "scenes": [
+    {
+      "sceneId": "spatial-city-tour",
+      "narration": "",
+      "name": "Recorrido por la ciudad",
+      "duration": 12,
+      "background": "culture-rome",
+      "animals": [
+        {
+          "id": "culture-rome-building-1",
+          "actorId": "temple",
+          "assetId": "culture-rome-building-1",
+          "x": 230,
+          "y": 120,
+          "scale": 1.5,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "building-house",
+          "actorId": "home-one",
+          "assetId": "building-house",
+          "x": 660,
+          "y": 120,
+          "scale": 1.2,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "roofColor": "#ad7564"
+          }
+        },
+        {
+          "id": "building-house",
+          "actorId": "home-two",
+          "assetId": "building-house",
+          "x": 810,
+          "y": 135,
+          "scale": 1.1,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "roofColor": "#aa805b"
+          }
+        },
+        {
+          "id": "culture-rome-building-3",
+          "actorId": "arch",
+          "assetId": "culture-rome-building-3",
+          "x": 490,
+          "y": 160,
+          "scale": 1.4,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "culture-rome-building-4",
+          "actorId": "market",
+          "assetId": "culture-rome-building-4",
+          "x": 265,
+          "y": 405,
+          "scale": 1.3,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "building-workshop",
+          "actorId": "workshop",
+          "assetId": "building-workshop",
+          "x": 715,
+          "y": 410,
+          "scale": 1.3,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "tree-round",
+          "actorId": "tree-a",
+          "assetId": "tree-round",
+          "x": 120,
+          "y": 100,
+          "scale": 1.1,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "tree-round",
+          "actorId": "tree-b",
+          "assetId": "tree-round",
+          "x": 850,
+          "y": 390,
+          "scale": 1.2,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "tree-pine",
+          "actorId": "tree-c",
+          "assetId": "tree-pine",
+          "x": 100,
+          "y": 410,
+          "scale": 1,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "person-custom-traveler",
+          "actorId": "viajera",
+          "assetId": "person-custom-traveler",
+          "x": 65,
+          "y": 270,
+          "scale": 1.05,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "clothingColor": "#a35179",
+            "hairstyle": "braid",
+            "skin": "#b78667"
+          },
+          "actions": [
+            {
+              "type": "move",
+              "start": 0,
+              "length": 4,
+              "x": 480,
+              "y": 270
+            },
+            {
+              "type": "move",
+              "start": 4,
+              "length": 4,
+              "x": 480,
+              "y": 460
+            },
+            {
+              "type": "move",
+              "start": 8,
+              "length": 4,
+              "x": 900,
+              "y": 460
+            }
+          ]
+        },
+        {
+          "id": "culture-rome-person-legionary",
+          "actorId": "guardia",
+          "assetId": "culture-rome-person-legionary",
+          "x": 480,
+          "y": 40,
+          "scale": 1.1,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "clothingColor": "#ba6250"
+          },
+          "actions": [
+            {
+              "type": "move",
+              "start": 0,
+              "length": 6,
+              "x": 480,
+              "y": 270
+            },
+            {
+              "type": "move",
+              "start": 6,
+              "length": 6,
+              "x": 75,
+              "y": 270
+            }
+          ]
+        }
+      ],
+      "spatial": {
+        "view": "top",
+        "yaw": 0,
+        "cuts": [
+          {
+            "at": 3,
+            "view": "oblique",
+            "yaw": 45
+          },
+          {
+            "at": 6,
+            "view": "low",
+            "yaw": 180
+          },
+          {
+            "at": 9,
+            "view": "top",
+            "yaw": 90
+          }
+        ]
+      }
+    }
+  ]
+}

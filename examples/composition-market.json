@@ -1,0 +1,140 @@
+{
+  "version": 2,
+  "title": "Laboratorio de composición",
+  "scenes": [
+    {
+      "sceneId": "scene-market",
+      "narration": "",
+      "name": "La plaza",
+      "duration": 6,
+      "background": "savanna",
+      "animals": [
+        {
+          "id": "world-rome",
+          "actorId": "city",
+          "assetId": "world-rome",
+          "x": 480,
+          "y": 320,
+          "scale": 2.6,
+          "animation": "idle",
+          "flip": false,
+          "locked": true,
+          "parameters": {
+            "buildings": 14
+          }
+        },
+        {
+          "id": "building-house",
+          "actorId": "stall-a",
+          "assetId": "building-house",
+          "x": 260,
+          "y": 415,
+          "scale": 1.2,
+          "animation": "idle",
+          "flip": false,
+          "groupId": "group-market",
+          "parameters": {
+            "floors": 1,
+            "wall": "#c7986f"
+          }
+        },
+        {
+          "id": "building-workshop",
+          "actorId": "stall-b",
+          "assetId": "building-workshop",
+          "x": 455,
+          "y": 415,
+          "scale": 1.2,
+          "animation": "idle",
+          "flip": false,
+          "groupId": "group-market"
+        },
+        {
+          "id": "person-custom-merchant",
+          "actorId": "merchant",
+          "assetId": "person-custom-merchant",
+          "x": 390,
+          "y": 480,
+          "scale": 0.85,
+          "animation": "idle",
+          "flip": false,
+          "groupId": "group-market"
+        },
+        {
+          "id": "person-custom-traveler",
+          "actorId": "traveler",
+          "assetId": "person-custom-traveler",
+          "x": 700,
+          "y": 475,
+          "scale": 0.9,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "person-custom-guard",
+          "actorId": "guard",
+          "assetId": "person-custom-guard",
+          "x": 820,
+          "y": 470,
+          "scale": 1,
+          "animation": "idle",
+          "flip": false,
+          "hidden": true
+        }
+      ]
+    },
+    {
+      "sceneId": "scene-empty",
+      "narration": "",
+      "name": "Una plaza nueva",
+      "duration": 5,
+      "background": "desert",
+      "animals": []
+    }
+  ],
+  "sets": [
+    {
+      "id": "set-market",
+      "name": "Mercado modular",
+      "animals": [
+        {
+          "id": "building-house",
+          "actorId": "stall-a",
+          "assetId": "building-house",
+          "x": 260,
+          "y": 415,
+          "scale": 1.2,
+          "animation": "idle",
+          "flip": false,
+          "groupId": "group-market",
+          "parameters": {
+            "floors": 1,
+            "wall": "#c7986f"
+          }
+        },
+        {
+          "id": "building-workshop",
+          "actorId": "stall-b",
+          "assetId": "building-workshop",
+          "x": 455,
+          "y": 415,
+          "scale": 1.2,
+          "animation": "idle",
+          "flip": false,
+          "groupId": "group-market"
+        },
+        {
+          "id": "person-custom-merchant",
+          "actorId": "merchant",
+          "assetId": "person-custom-merchant",
+          "x": 390,
+          "y": 480,
+          "scale": 0.85,
+          "animation": "idle",
+          "flip": false,
+          "groupId": "group-market"
+        }
+      ]
+    }
+  ]
+}

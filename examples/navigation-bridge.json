@@ -1,0 +1,315 @@
+{
+  "version": 2,
+  "title": "El puente del mercado",
+  "scenes": [
+    {
+      "sceneId": "navigation-crossing",
+      "narration": "",
+      "name": "Un viaje por el puente",
+      "duration": 12,
+      "background": "culture-rome",
+      "animals": [
+        {
+          "id": "building-house",
+          "actorId": "west-house",
+          "assetId": "building-house",
+          "x": 235,
+          "y": 265,
+          "scale": 1.45,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "roofColor": "#a77865"
+          }
+        },
+        {
+          "id": "culture-rome-building-4",
+          "actorId": "market",
+          "assetId": "culture-rome-building-4",
+          "x": 820,
+          "y": 390,
+          "scale": 1.6,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "building-house",
+          "actorId": "east-house",
+          "assetId": "building-house",
+          "x": 680,
+          "y": 175,
+          "scale": 1.25,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "tree-round",
+          "actorId": "tree-a",
+          "assetId": "tree-round",
+          "x": 310,
+          "y": 145,
+          "scale": 1.2,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "tree-pine",
+          "actorId": "tree-b",
+          "assetId": "tree-pine",
+          "x": 640,
+          "y": 350,
+          "scale": 1.1,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "person-custom-traveler",
+          "actorId": "viajera",
+          "assetId": "person-custom-traveler",
+          "x": 80,
+          "y": 265,
+          "scale": 0.9,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "clothingColor": "#a35179",
+            "hairstyle": "braid"
+          },
+          "actions": [
+            {
+              "type": "move",
+              "start": 0,
+              "length": 2.0603571396254132,
+              "x": 192,
+              "y": 324
+            },
+            {
+              "type": "move",
+              "start": 2.0603571396254132,
+              "length": 3.5210031562630792,
+              "x": 408,
+              "y": 312
+            },
+            {
+              "type": "move",
+              "start": 5.5813602958884925,
+              "length": 0.8286306369787955,
+              "x": 444,
+              "y": 276
+            },
+            {
+              "type": "move",
+              "start": 6.409990932867288,
+              "length": 1.171860685013269,
+              "x": 516,
+              "y": 276
+            },
+            {
+              "type": "move",
+              "start": 7.581851617880557,
+              "length": 2.605761931567332,
+              "x": 672,
+              "y": 312
+            },
+            {
+              "type": "move",
+              "start": 10.187613549447889,
+              "length": 1.8123864505521112,
+              "x": 751.472,
+              "y": 390
+            }
+          ]
+        },
+        {
+          "id": "person-custom-merchant",
+          "actorId": "mercader",
+          "assetId": "person-custom-merchant",
+          "x": 900,
+          "y": 110,
+          "scale": 0.85,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "clothingColor": "#5c889b"
+          },
+          "actions": [
+            {
+              "type": "move",
+              "start": 0,
+              "length": 3.6528827362042198,
+              "x": 684,
+              "y": 252
+            },
+            {
+              "type": "move",
+              "start": 3.6528827362042198,
+              "length": 4.917696689931979,
+              "x": 336,
+              "y": 252
+            },
+            {
+              "type": "move",
+              "start": 8.570579426136199,
+              "length": 0.7194489677109388,
+              "x": 300,
+              "y": 216
+            },
+            {
+              "type": "move",
+              "start": 9.290028393847138,
+              "length": 2.7099716061528625,
+              "x": 110,
+              "y": 190
+            }
+          ]
+        }
+      ],
+      "spatial": {
+        "view": "top",
+        "yaw": 0,
+        "terrain": {
+          "features": [
+            {
+              "id": "river",
+              "type": "river",
+              "points": [
+                {
+                  "x": 480,
+                  "y": 0
+                },
+                {
+                  "x": 470,
+                  "y": 160
+                },
+                {
+                  "x": 490,
+                  "y": 340
+                },
+                {
+                  "x": 480,
+                  "y": 540
+                }
+              ],
+              "color": "#76aebd",
+              "width": 54
+            },
+            {
+              "id": "bridge",
+              "type": "road",
+              "points": [
+                {
+                  "x": 350,
+                  "y": 265
+                },
+                {
+                  "x": 610,
+                  "y": 265
+                }
+              ],
+              "color": "#cbb08a",
+              "width": 64,
+              "crossing": true
+            },
+            {
+              "id": "west-road",
+              "type": "road",
+              "points": [
+                {
+                  "x": 80,
+                  "y": 265
+                },
+                {
+                  "x": 350,
+                  "y": 265
+                }
+              ],
+              "color": "#d7c2a0",
+              "width": 32
+            },
+            {
+              "id": "east-road",
+              "type": "road",
+              "points": [
+                {
+                  "x": 610,
+                  "y": 265
+                },
+                {
+                  "x": 880,
+                  "y": 265
+                }
+              ],
+              "color": "#d7c2a0",
+              "width": 32
+            },
+            {
+              "id": "market-square",
+              "type": "plaza",
+              "points": [
+                {
+                  "x": 690,
+                  "y": 310
+                },
+                {
+                  "x": 890,
+                  "y": 310
+                },
+                {
+                  "x": 890,
+                  "y": 455
+                },
+                {
+                  "x": 690,
+                  "y": 455
+                }
+              ],
+              "color": "#d0c6b2",
+              "width": 1
+            },
+            {
+              "id": "lake",
+              "type": "lake",
+              "points": [
+                {
+                  "x": 45,
+                  "y": 355
+                },
+                {
+                  "x": 165,
+                  "y": 340
+                },
+                {
+                  "x": 185,
+                  "y": 410
+                },
+                {
+                  "x": 145,
+                  "y": 495
+                },
+                {
+                  "x": 55,
+                  "y": 480
+                }
+              ],
+              "color": "#76aebd",
+              "width": 1
+            }
+          ],
+          "baseColor": "#98b587"
+        },
+        "cuts": [
+          {
+            "at": 4,
+            "view": "oblique",
+            "yaw": 45
+          },
+          {
+            "at": 8,
+            "view": "top",
+            "yaw": 90
+          }
+        ]
+      }
+    }
+  ]
+}

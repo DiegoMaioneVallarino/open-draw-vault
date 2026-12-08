@@ -1,0 +1,291 @@
+{
+  "version": 2,
+  "title": "El encuentro en Roma",
+  "scenes": [
+    {
+      "sceneId": "arrival",
+      "narration": "Marco llega a la ciudad y encuentra a Lia.",
+      "name": "La llegada",
+      "duration": 5,
+      "background": "culture-rome",
+      "animals": [
+        {
+          "id": "world-rome",
+          "actorId": "city",
+          "assetId": "world-rome",
+          "x": 480,
+          "y": 410,
+          "scale": 2.5,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "buildings": 18
+          },
+          "actions": []
+        },
+        {
+          "id": "culture-rome-person-legionary",
+          "actorId": "marco",
+          "assetId": "culture-rome-person-legionary",
+          "x": 260,
+          "y": 490,
+          "scale": 1.25,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "skin": "#b98665"
+          },
+          "actions": [
+            {
+              "type": "move",
+              "start": 0,
+              "length": 3.25,
+              "x": 366.4,
+              "y": 490
+            },
+            {
+              "type": "motion",
+              "start": 3.25,
+              "length": 1.75,
+              "clip": "wave"
+            }
+          ]
+        },
+        {
+          "id": "culture-rome-person-merchant",
+          "actorId": "lia",
+          "assetId": "culture-rome-person-merchant",
+          "x": 640,
+          "y": 490,
+          "scale": 1.25,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "hairstyle": "braid"
+          },
+          "actions": [
+            {
+              "type": "move",
+              "start": 0,
+              "length": 3.25,
+              "x": 533.6,
+              "y": 490
+            },
+            {
+              "type": "motion",
+              "start": 3.25,
+              "length": 1.75,
+              "clip": "wave"
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "mode": "fixed",
+        "zoom": 1
+      },
+      "sounds": [],
+      "lighting": 72,
+      "particles": [],
+      "weather": {
+        "start": "clear",
+        "end": "clear",
+        "intensity": 50,
+        "transition": 50
+      },
+      "filter": {
+        "type": "none",
+        "strength": 0
+      },
+      "transition": {
+        "type": "cut",
+        "duration": 0.8
+      },
+      "choices": [
+        {
+          "label": "Conversar",
+          "target": "talk"
+        },
+        {
+          "label": "Partir",
+          "target": "leave"
+        }
+      ]
+    },
+    {
+      "sceneId": "talk",
+      "narration": "Los viajeros conversan en la plaza.",
+      "name": "Una conversación",
+      "duration": 5,
+      "background": "culture-rome",
+      "animals": [
+        {
+          "id": "world-rome",
+          "actorId": "city",
+          "assetId": "world-rome",
+          "x": 480,
+          "y": 410,
+          "scale": 2.5,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "buildings": 18
+          },
+          "actions": []
+        },
+        {
+          "id": "culture-rome-person-legionary",
+          "actorId": "marco",
+          "assetId": "culture-rome-person-legionary",
+          "x": 390,
+          "y": 490,
+          "scale": 1.25,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "skin": "#b98665"
+          },
+          "actions": [
+            {
+              "type": "motion",
+              "start": 0,
+              "length": 1.5,
+              "clip": "talk"
+            },
+            {
+              "type": "wait",
+              "start": 1.5,
+              "length": 1.75
+            },
+            {
+              "type": "motion",
+              "start": 3.25,
+              "length": 1.75,
+              "clip": "talk"
+            }
+          ]
+        },
+        {
+          "id": "culture-rome-person-merchant",
+          "actorId": "lia",
+          "assetId": "culture-rome-person-merchant",
+          "x": 570,
+          "y": 490,
+          "scale": 1.25,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "hairstyle": "braid"
+          },
+          "actions": [
+            {
+              "type": "wait",
+              "start": 0,
+              "length": 1.5
+            },
+            {
+              "type": "motion",
+              "start": 1.5,
+              "length": 1.75,
+              "clip": "talk"
+            },
+            {
+              "type": "wait",
+              "start": 3.25,
+              "length": 1.75
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "mode": "fixed",
+        "zoom": 1
+      },
+      "sounds": [],
+      "lighting": 72,
+      "particles": [],
+      "weather": {
+        "start": "clear",
+        "end": "clear",
+        "intensity": 50,
+        "transition": 50
+      },
+      "filter": {
+        "type": "none",
+        "strength": 0
+      },
+      "transition": {
+        "type": "cut",
+        "duration": 0.8
+      },
+      "ending": true
+    },
+    {
+      "sceneId": "leave",
+      "narration": "Marco sigue su viaje.",
+      "name": "La partida",
+      "duration": 5,
+      "background": "culture-rome",
+      "animals": [
+        {
+          "id": "world-rome",
+          "actorId": "city",
+          "assetId": "world-rome",
+          "x": 480,
+          "y": 410,
+          "scale": 2.5,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "buildings": 18
+          },
+          "actions": []
+        },
+        {
+          "id": "culture-rome-person-legionary",
+          "actorId": "marco",
+          "assetId": "culture-rome-person-legionary",
+          "x": 260,
+          "y": 490,
+          "scale": 1.25,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "skin": "#b98665"
+          },
+          "actions": [
+            {
+              "type": "move",
+              "start": 0,
+              "length": 5,
+              "x": 880,
+              "y": 490
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "mode": "fixed",
+        "zoom": 1
+      },
+      "sounds": [],
+      "lighting": 72,
+      "particles": [],
+      "weather": {
+        "start": "clear",
+        "end": "clear",
+        "intensity": 50,
+        "transition": 50
+      },
+      "filter": {
+        "type": "none",
+        "strength": 0
+      },
+      "transition": {
+        "type": "cut",
+        "duration": 0.8
+      },
+      "ending": true
+    }
+  ]
+}
