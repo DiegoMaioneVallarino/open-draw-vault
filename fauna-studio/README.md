@@ -309,3 +309,13 @@ npm run dev
 ```
 
 Se recomienda Node.js 22.13 o superior (el servidor utiliza SQLite integrado). Para MP4 en servidor se necesita FFmpeg con librsvg y libx264. En modo autónomo no están disponibles las operaciones que requieren un servidor.
+
+### v0.11.0 — Generador modular de personajes
+
+La biblioteca incorpora 12 perfiles paramétricos (369 recursos en total). En **Personajes → Personas**, busca `modular`, añade un perfil y abre **Modificadores y variantes**. Los 17 parámetros específicos permiten cambiar edad visual, estatura, complexión, piel, cabello, peinado, barba, expresión, vestimenta, tres colores de vestuario, calzado, tocado, accesorio, postura y mirada. Las opciones se dibujan en SVG mediante un único generador; no son imágenes rasterizadas. El botón Variar genera rasgos reproducibles a partir de una semilla, conservando vestimenta y accesorios elegidos.
+
+Los personajes pueden copiarse a otra escena conservando `actorId`. **Sincronizar apariencia** propaga manualmente los parámetros visuales a sus apariciones existentes, respetando expresión, postura, mirada, rotación, anchura, altura, opacidad y posición locales. La copia elimina acciones y pistas dirigidas de la escena de origen para evitar referencias inválidas. Las variantes se guardan por perfil de recurso dentro del proyecto y sobreviven a importación/exportación JSON y deshacer/rehacer.
+
+Abre **Entornos → Demostraciones → El reparto de la expedición** o importa `examples/modular-cast.json`. El esquema de IA incluye los parámetros específicos, que son nulos para otros recursos. Las poses son estáticas; los ciclos articulados y la biblioteca de culturas históricas quedan para fases posteriores. Los 35 personajes anteriores conservan su arte original.
+
+Verificación: `FAUNA_TEST_RENDER=1 npm test` (26 pruebas, incluidas exportaciones MP4 reales en un entorno con FFmpeg y librsvg). `npm run build` y `npm run build:offline` generan las dos builds.

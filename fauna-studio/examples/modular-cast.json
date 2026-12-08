@@ -1,0 +1,125 @@
+{
+  "version": 2,
+  "title": "El reparto de la expedición",
+  "scenes": [
+    {
+      "sceneId": "cast-meeting",
+      "narration": "",
+      "name": "El encuentro",
+      "duration": 5,
+      "background": "savanna",
+      "animals": [
+        {
+          "id": "person-custom-traveler",
+          "actorId": "viajera",
+          "assetId": "person-custom-traveler",
+          "x": 270,
+          "y": 455,
+          "scale": 1.5,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "hairstyle": "braid",
+            "skin": "#bc8968",
+            "clothingColor": "#97749c",
+            "expression": "happy",
+            "pose": "wave"
+          }
+        },
+        {
+          "id": "person-custom-merchant",
+          "actorId": "mercader",
+          "assetId": "person-custom-merchant",
+          "x": 485,
+          "y": 455,
+          "scale": 1.5,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "beard": "short",
+            "pose": "point"
+          }
+        },
+        {
+          "id": "person-custom-guard",
+          "actorId": "guardia",
+          "assetId": "person-custom-guard",
+          "x": 700,
+          "y": 455,
+          "scale": 1.5,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "skin": "#9d6b50"
+          }
+        }
+      ]
+    },
+    {
+      "sceneId": "cast-departure",
+      "narration": "",
+      "name": "La partida",
+      "duration": 5,
+      "background": "desert",
+      "animals": [
+        {
+          "id": "person-custom-traveler",
+          "actorId": "viajera",
+          "assetId": "person-custom-traveler",
+          "x": 320,
+          "y": 460,
+          "scale": 1.5,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "hairstyle": "braid",
+            "skin": "#bc8968",
+            "clothingColor": "#97749c",
+            "expression": "surprised",
+            "pose": "point"
+          }
+        },
+        {
+          "id": "person-custom-guard",
+          "actorId": "guardia",
+          "assetId": "person-custom-guard",
+          "x": 570,
+          "y": 460,
+          "scale": 1.5,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "skin": "#9d6b50",
+            "pose": "rest"
+          }
+        },
+        {
+          "id": "person-custom-child",
+          "actorId": "infante",
+          "assetId": "person-custom-child",
+          "x": 735,
+          "y": 460,
+          "scale": 1.5,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "expression": "happy",
+            "pose": "wave"
+          }
+        }
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": "variant-traveler",
+      "name": "Viajera del valle",
+      "assetId": "person-custom-traveler",
+      "parameters": {
+        "hairstyle": "braid",
+        "skin": "#bc8968",
+        "clothingColor": "#97749c"
+      }
+    }
+  ]
+}
