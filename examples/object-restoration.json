@@ -1,0 +1,200 @@
+{
+  "version": 2,
+  "title": "El taller de restauración",
+  "scenes": [
+    {
+      "sceneId": "restore-front",
+      "narration": "",
+      "name": "Restauración de la casa",
+      "duration": 7,
+      "background": "savanna",
+      "animals": [
+        {
+          "id": "building-house",
+          "actorId": "casa",
+          "assetId": "building-house",
+          "x": 510,
+          "y": 385,
+          "scale": 2,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "wall": "#c4ab8b",
+            "roofColor": "#a56d56"
+          }
+        }
+      ],
+      "reactions": [
+        {
+          "id": "dust",
+          "type": "dust",
+          "trigger": {
+            "kind": "time",
+            "at": 2
+          },
+          "length": 1.2,
+          "color": "#c8b695",
+          "size": 90,
+          "point": {
+            "x": 510,
+            "y": 385
+          }
+        }
+      ],
+      "objectStates": [
+        {
+          "id": "wear",
+          "actorId": "casa",
+          "state": "worn",
+          "trigger": {
+            "kind": "time",
+            "at": 1
+          }
+        },
+        {
+          "id": "damage",
+          "actorId": "casa",
+          "state": "damaged",
+          "trigger": {
+            "kind": "reaction",
+            "id": "dust",
+            "delay": 0
+          }
+        },
+        {
+          "id": "rubble",
+          "actorId": "casa",
+          "state": "destroyed",
+          "trigger": {
+            "kind": "after",
+            "id": "dust",
+            "delay": 0
+          }
+        },
+        {
+          "id": "work",
+          "actorId": "casa",
+          "state": "repairing",
+          "trigger": {
+            "kind": "time",
+            "at": 4
+          }
+        },
+        {
+          "id": "restore",
+          "actorId": "casa",
+          "state": "repaired",
+          "trigger": {
+            "kind": "time",
+            "at": 5.5
+          }
+        }
+      ]
+    },
+    {
+      "sceneId": "restore-map",
+      "narration": "",
+      "name": "Restauración desde el mapa",
+      "duration": 7,
+      "background": "savanna",
+      "animals": [
+        {
+          "id": "building-house",
+          "actorId": "casa",
+          "assetId": "building-house",
+          "x": 480,
+          "y": 300,
+          "scale": 2,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "wall": "#c4ab8b",
+            "roofColor": "#a56d56"
+          }
+        }
+      ],
+      "reactions": [
+        {
+          "id": "dust",
+          "type": "dust",
+          "trigger": {
+            "kind": "time",
+            "at": 2
+          },
+          "length": 1.2,
+          "color": "#c8b695",
+          "size": 90,
+          "point": {
+            "x": 480,
+            "y": 300
+          }
+        }
+      ],
+      "objectStates": [
+        {
+          "id": "wear",
+          "actorId": "casa",
+          "state": "worn",
+          "trigger": {
+            "kind": "time",
+            "at": 1
+          }
+        },
+        {
+          "id": "damage",
+          "actorId": "casa",
+          "state": "damaged",
+          "trigger": {
+            "kind": "reaction",
+            "id": "dust",
+            "delay": 0
+          }
+        },
+        {
+          "id": "rubble",
+          "actorId": "casa",
+          "state": "destroyed",
+          "trigger": {
+            "kind": "after",
+            "id": "dust",
+            "delay": 0
+          }
+        },
+        {
+          "id": "work",
+          "actorId": "casa",
+          "state": "repairing",
+          "trigger": {
+            "kind": "time",
+            "at": 4
+          }
+        },
+        {
+          "id": "restore",
+          "actorId": "casa",
+          "state": "repaired",
+          "trigger": {
+            "kind": "time",
+            "at": 5.5
+          }
+        }
+      ],
+      "spatial": {
+        "view": "oblique",
+        "yaw": 0,
+        "cuts": [
+          {
+            "at": 3,
+            "view": "top",
+            "yaw": 90
+          },
+          {
+            "at": 5,
+            "view": "low",
+            "yaw": 180
+          }
+        ]
+      }
+    }
+  ]
+}
