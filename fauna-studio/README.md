@@ -351,3 +351,17 @@ Pendiente: precisión histórica por región y periodo, rig articulado, conjunto
 - Compatible con variantes, JSON, direcciones de movimiento del actor, render de escena y exportación MP4. Dos demostraciones de cuatro escenas: Cuatro desfiles históricos y Poblaciones en movimiento; ejemplos JSON en `examples/`.
 - Los movimientos son transformaciones de figuras completas, no animación esquelética, física ni simulación de combate. El límite de 180 es por agrupación, no una garantía de rendimiento con 48 agrupaciones simultáneas. No se puede seleccionar un individuo dentro del conjunto. El detalle histórico es ilustrativo. No se ha validado aún la interacción de navegador ni una llamada real al proveedor de IA.
 - Verificación: `FAUNA_TEST_RENDER=1 npm test` (44 pruebas con exportación MP4 real), `npm run build`, `npm run build:offline`.
+
+### v0.15.0 — Massive Library Expansion
+
+El catálogo contiene 800 perfiles registrados (320 incorporaciones), de los cuales 296 nuevos son perfiles de 107 arquetipos SVG y 24 utilizan el generador de personajes de v0.11. No se cuentan las combinaciones arbitrarias de parámetros como entradas del catálogo. Algunos perfiles comparten geometría y difieren en acabado: no son 320 arquetipos independientes.
+
+- Nuevas familias: infraestructura, mobiliario, alimentos, prehistóricos, criaturas, microorganismos, hongos, ciencia y salud, vida cotidiana e industria; ampliaciones de construcciones, transportes, objetos, herramientas, vegetación y flores.
+- 4 paquetes culturales adicionales de 16 perfiles: Japón histórico, China histórica, Andes prehispánicos y Mesopotamia antigua. Cada paquete tiene 5 construcciones, 6 personajes y 5 objetos/elementos complementarios. Son aproximaciones estilizadas, con vestimenta modular genérica y entornos preexistentes; no reconstrucciones históricas ni nuevos generadores de ejércitos/asentamientos.
+- 120 perfiles con `generator: library-shape`, parámetro `segments` (límites por arquetipo), color principal y los modificadores generales; otros perfiles usan los modificadores generales o el generador de personajes. Las variantes se conservan en el formato de proyecto existente.
+- Los nuevos identificadores se derivan de la familia, el nombre y la cultura mediante un hash corto determinista. No renombrar las entradas publicadas sin migración. Se conservan todos los identificadores de la v0.14.
+- Nuevos filtros de biblioteca sin alterar el layout principal; el área de filtros tiene desplazamiento vertical para conservar espacio para las ilustraciones. Las familias nuevas de Mundo se clasifican como `prop` para mantener compatibilidad con el motor. Las tres nuevas familias animadas están disponibles en Animales.
+- Dos demostraciones, nueve escenas, disponibles también en `examples/library-new-worlds.json` y `examples/library-through-time.json`.
+- La metadata de los recursos y el esquema de IA incluyen `segments` y su máximo por recurso. No se ha verificado una llamada real a la API.
+
+Pruebas: `npm test`; para incluir exportaciones MP4 reales, `FAUNA_TEST_RENDER=1 npm test` (CMD: `set FAUNA_TEST_RENDER=1 && npm test`).

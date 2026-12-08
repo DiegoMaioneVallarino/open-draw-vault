@@ -1,0 +1,282 @@
+{
+  "version": 2,
+  "title": "Nuevos contextos culturales",
+  "scenes": [
+    {
+      "sceneId": "scene-1",
+      "narration": "",
+      "name": "Japón histórico",
+      "duration": 5,
+      "background": "cherry-garden",
+      "animals": [
+        {
+          "id": "lib-pagoda-t5l18g",
+          "actorId": "actor-1-1",
+          "assetId": "lib-pagoda-t5l18g",
+          "x": 215,
+          "y": 430,
+          "scale": 2,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "lib-pagoda-inw510",
+          "actorId": "actor-1-2",
+          "assetId": "lib-pagoda-inw510",
+          "x": 710,
+          "y": 430,
+          "scale": 2,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "lib-gate-1yv67ek",
+          "actorId": "actor-1-3",
+          "assetId": "lib-gate-1yv67ek",
+          "x": 480,
+          "y": 435,
+          "scale": 1.6,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "lib-japan-person-viajero",
+          "actorId": "actor-1-4",
+          "assetId": "lib-japan-person-viajero",
+          "x": 370,
+          "y": 491,
+          "scale": 0.9,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "lib-japan-person-artesano",
+          "actorId": "actor-1-5",
+          "assetId": "lib-japan-person-artesano",
+          "x": 565,
+          "y": 491,
+          "scale": 0.9,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "lib-vessel-pxtnhk",
+          "actorId": "actor-1-6",
+          "assetId": "lib-vessel-pxtnhk",
+          "x": 465,
+          "y": 500,
+          "scale": 0.45,
+          "animation": "idle",
+          "flip": false
+        }
+      ]
+    },
+    {
+      "sceneId": "scene-2",
+      "narration": "",
+      "name": "China histórica",
+      "duration": 5,
+      "background": "rice-terraces",
+      "animals": [
+        {
+          "id": "lib-pagoda-1l2cxd5",
+          "actorId": "actor-2-1",
+          "assetId": "lib-pagoda-1l2cxd5",
+          "x": 215,
+          "y": 430,
+          "scale": 2,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "lib-gate-yki0m3",
+          "actorId": "actor-2-2",
+          "assetId": "lib-gate-yki0m3",
+          "x": 710,
+          "y": 430,
+          "scale": 2,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "lib-hall-1jhnl20",
+          "actorId": "actor-2-3",
+          "assetId": "lib-hall-1jhnl20",
+          "x": 480,
+          "y": 435,
+          "scale": 1.6,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "lib-china-person-viajero",
+          "actorId": "actor-2-4",
+          "assetId": "lib-china-person-viajero",
+          "x": 370,
+          "y": 491,
+          "scale": 0.9,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "lib-china-person-artesano",
+          "actorId": "actor-2-5",
+          "assetId": "lib-china-person-artesano",
+          "x": 565,
+          "y": 491,
+          "scale": 0.9,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "lib-vessel-zopuhd",
+          "actorId": "actor-2-6",
+          "assetId": "lib-vessel-zopuhd",
+          "x": 465,
+          "y": 500,
+          "scale": 0.45,
+          "animation": "idle",
+          "flip": false
+        }
+      ]
+    },
+    {
+      "sceneId": "scene-3",
+      "narration": "",
+      "name": "Andes prehispánicos",
+      "duration": 5,
+      "background": "alpine",
+      "animals": [
+        {
+          "id": "lib-terrace-tf73vu",
+          "actorId": "actor-3-1",
+          "assetId": "lib-terrace-tf73vu",
+          "x": 215,
+          "y": 430,
+          "scale": 2,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "lib-terrace-1p58zm0",
+          "actorId": "actor-3-2",
+          "assetId": "lib-terrace-1p58zm0",
+          "x": 710,
+          "y": 430,
+          "scale": 2,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "lib-hall-6qaf7a",
+          "actorId": "actor-3-3",
+          "assetId": "lib-hall-6qaf7a",
+          "x": 480,
+          "y": 435,
+          "scale": 1.6,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "lib-andes-person-viajero",
+          "actorId": "actor-3-4",
+          "assetId": "lib-andes-person-viajero",
+          "x": 370,
+          "y": 491,
+          "scale": 0.9,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "lib-andes-person-artesano",
+          "actorId": "actor-3-5",
+          "assetId": "lib-andes-person-artesano",
+          "x": 565,
+          "y": 491,
+          "scale": 0.9,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "lib-vessel-bowua2",
+          "actorId": "actor-3-6",
+          "assetId": "lib-vessel-bowua2",
+          "x": 465,
+          "y": 500,
+          "scale": 0.45,
+          "animation": "idle",
+          "flip": false
+        }
+      ]
+    },
+    {
+      "sceneId": "scene-4",
+      "narration": "",
+      "name": "Mesopotamia antigua",
+      "duration": 5,
+      "background": "oasis",
+      "animals": [
+        {
+          "id": "lib-terrace-1xwf0r8",
+          "actorId": "actor-4-1",
+          "assetId": "lib-terrace-1xwf0r8",
+          "x": 215,
+          "y": 430,
+          "scale": 2,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "lib-terrace-257w9c",
+          "actorId": "actor-4-2",
+          "assetId": "lib-terrace-257w9c",
+          "x": 710,
+          "y": 430,
+          "scale": 2,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "lib-hall-1f508wk",
+          "actorId": "actor-4-3",
+          "assetId": "lib-hall-1f508wk",
+          "x": 480,
+          "y": 435,
+          "scale": 1.6,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "lib-mesopotamia-person-viajero",
+          "actorId": "actor-4-4",
+          "assetId": "lib-mesopotamia-person-viajero",
+          "x": 370,
+          "y": 491,
+          "scale": 0.9,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "lib-mesopotamia-person-artesano",
+          "actorId": "actor-4-5",
+          "assetId": "lib-mesopotamia-person-artesano",
+          "x": 565,
+          "y": 491,
+          "scale": 0.9,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "lib-vessel-2buzjm",
+          "actorId": "actor-4-6",
+          "assetId": "lib-vessel-2buzjm",
+          "x": 465,
+          "y": 500,
+          "scale": 0.45,
+          "animation": "idle",
+          "flip": false
+        }
+      ]
+    }
+  ]
+}

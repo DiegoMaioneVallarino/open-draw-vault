@@ -1,4 +1,4 @@
-import { parameterJsonSchema } from '../dist/parameters.mjs';
+import { parameterJsonSchema, parameterDefinitions } from '../dist/parameters.mjs';
 import { mkdir, readdir, readFile, writeFile } from 'node:fs/promises'
 import { extname } from 'node:path'
 import { animationOptions, backgroundOptions } from '../dist/engine.mjs'
@@ -46,7 +46,7 @@ if (sourceArchiveFlag !== -1) {
 
 const workerSource = await readFile(new URL('../worker/index.mjs', import.meta.url), 'utf8')
 const figureMetadata = catalog.map(asset => ({
-  id: asset.id, name: asset.name, kind: assetKind(asset), aliases: asset.aliases, generator: asset.generator, culture: asset.culture, family: asset.family,
+  id: asset.id, name: asset.name, kind: assetKind(asset), aliases: asset.aliases, generator: asset.generator, culture: asset.culture, family: asset.family, shape: asset.shape, maxSegments: parameterDefinitions(asset).segments?.max,
 }))
 const optionMetadata = options => options.map(({ id, name }) => ({ id, name }))
 const sceneMetadata = {
