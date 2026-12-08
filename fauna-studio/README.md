@@ -420,3 +420,9 @@ Para mover un actor, arrástralo desde cualquier vista espacial; la proyección 
 Demo: **La ciudad desde todos los ángulos**, 12 segundos y cuatro planos en una sola toma; `examples/spatial-city.json`.
 
 Alcance: 2.5D ortográfico, no reconstrucción 3D. Los recursos originales se usan como sprites verticales en las vistas inclinadas; la vista cenital utiliza representaciones de planta simplificadas con colores y componentes compatibles. Agrupaciones/asentamientos reutilizan su distribución procedural. No hay altura independiente, colisiones, navegación automática, terreno editable, mapas mayores de 960 × 540, ni vistas de espalda/laterales verdaderas de todo el catálogo. Los fondos ilustrados tradicionales se sustituyen por terreno procedural en modo espacial. No se ha verificado la interfaz en un navegador real porque Chromium bloquea el acceso local en el entorno.
+
+## v0.21.0 — Terrain Builder
+
+En Propiedades → Escena → Mapa y perspectivas → Constructor de terreno, selecciona un tipo, pulsa Dibujar y marca puntos sobre el mapa; Aplica para guardar o Cancela para descartar. Caminos y ríos son líneas de al menos dos puntos; las demás zonas son polígonos de al menos tres. Hasta 48 elementos y 32 puntos por elemento. Cambia el color y anchura de una capa, reordénala o elimínala; cada edición confirmada se puede deshacer. Un mapa personalizado reemplaza los caminos automáticos; Restaurar caminos base recupera el fondo anterior. El terreno se guarda en `scene.spatial.terrain` en coordenadas 960×540, independiente de las vistas y compatible con el director inteligente y la exportación. Demo: El valle de los caminos.
+
+Limitaciones: terreno plano ilustrado, sin alturas físicas, colisiones ni búsqueda de caminos. Las capas son por escena, no todavía un mundo global compartido entre escenas. Los contornos existentes se redibujan si se desea cambiar su geometría.
