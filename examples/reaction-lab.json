@@ -1,0 +1,176 @@
+{
+  "version": 2,
+  "title": "Laboratorio de reacciones",
+  "scenes": [
+    {
+      "sceneId": "reaction-frontal",
+      "narration": "",
+      "name": "Destello, humo y fragmentos",
+      "duration": 6,
+      "background": "savanna",
+      "animals": [
+        {
+          "id": "person-custom-traveler",
+          "actorId": "observadora",
+          "assetId": "person-custom-traveler",
+          "x": 240,
+          "y": 365,
+          "scale": 1.6,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "clothingColor": "#9479a1"
+          }
+        }
+      ],
+      "projectiles": [
+        {
+          "id": "paper",
+          "shape": "paper",
+          "path": "arc",
+          "from": {
+            "x": 300,
+            "y": 330
+          },
+          "to": {
+            "x": 650,
+            "y": 365
+          },
+          "start": 0,
+          "length": 1.5,
+          "color": "#f3d486",
+          "size": 18,
+          "lift": 100,
+          "trail": true,
+          "arrival": "none"
+        }
+      ],
+      "reactions": [
+        {
+          "id": "flash",
+          "type": "burst",
+          "trigger": {
+            "kind": "arrival",
+            "id": "paper",
+            "delay": 0
+          },
+          "length": 1.2,
+          "color": "#e8c58a",
+          "size": 76,
+          "response": {
+            "actorId": "observadora",
+            "emotion": "surprised",
+            "intensity": 100
+          }
+        },
+        {
+          "id": "cloud",
+          "type": "smoke",
+          "trigger": {
+            "kind": "after",
+            "id": "flash",
+            "delay": 0
+          },
+          "length": 1.2,
+          "color": "#bbc9c4",
+          "size": 76
+        },
+        {
+          "id": "confetti",
+          "type": "fragments",
+          "trigger": {
+            "kind": "after",
+            "id": "cloud",
+            "delay": 0
+          },
+          "length": 1.2,
+          "color": "#d9b5a0",
+          "size": 76
+        }
+      ]
+    },
+    {
+      "sceneId": "reaction-map",
+      "narration": "",
+      "name": "Agua y polvo desde el mapa",
+      "duration": 6,
+      "background": "savanna",
+      "animals": [
+        {
+          "id": "person-custom-traveler",
+          "actorId": "observadora",
+          "assetId": "person-custom-traveler",
+          "x": 240,
+          "y": 270,
+          "scale": 1.6,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "clothingColor": "#9479a1"
+          }
+        }
+      ],
+      "reactions": [
+        {
+          "id": "water",
+          "type": "splash",
+          "trigger": {
+            "kind": "time",
+            "at": 0
+          },
+          "length": 1.2,
+          "color": "#85c5d5",
+          "size": 76,
+          "point": {
+            "x": 650,
+            "y": 300
+          }
+        },
+        {
+          "id": "waves",
+          "type": "ripple",
+          "trigger": {
+            "kind": "after",
+            "id": "water",
+            "delay": 0.8
+          },
+          "length": 1.2,
+          "color": "#a9dce4",
+          "size": 76
+        },
+        {
+          "id": "dust",
+          "type": "dust",
+          "trigger": {
+            "kind": "after",
+            "id": "waves",
+            "delay": 0.8
+          },
+          "length": 1.2,
+          "color": "#d0be94",
+          "size": 76,
+          "point": {
+            "x": 450,
+            "y": 320
+          }
+        }
+      ],
+      "spatial": {
+        "view": "oblique",
+        "yaw": 0,
+        "cuts": [
+          {
+            "at": 2,
+            "view": "top",
+            "yaw": 90
+          },
+          {
+            "at": 4,
+            "view": "low",
+            "yaw": 180
+          }
+        ]
+      }
+    }
+  ]
+}
