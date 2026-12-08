@@ -437,3 +437,13 @@ En **Propiedades → Escena → Mapa y perspectivas**, selecciona un actor visib
 - El director inteligente repara desplazamientos terrestres de escenas espaciales al compilar la historia. Una ruta imposible se convierte en espera con aviso; las animaciones explícitas de vuelo/nado quedan fuera de la reparación. Los proyectos anteriores no se recalculan automáticamente.
 - La ruta queda horneada como acciones estándar; editar después el terreno o las posiciones de obstáculos exige volver a calcularla. No hay colisión dinámica, prevención de choques entre actores, alturas físicas ni garantía de ruta óptima continua. Los asentamientos se consideran huellas completas; puede no existir una ruta en pasos estrechos. El mapa sigue siendo de 960 × 540 unidades.
 - Demo **El puente del mercado** (`examples/navigation-bridge.json`). Pruebas: `npm test`; para vídeo real, `FAUNA_TEST_RENDER=1 npm test` (en CMD Windows, `set FAUNA_TEST_RENDER=1` antes de `npm test`).
+
+## v0.23.0 — Directional Sprites
+
+- En escenas espaciales, el rumbo mundial (norte 0°, este 90°, sur 180°, oeste 270°) se deriva de los tramos `move` y `approach`, conserva el último rumbo durante las pausas y admite giros de 180° con `turn`.
+- La cámara selecciona uno de ocho sectores relativos al rumbo; los cortes nunca modifican la identidad ni las coordenadas del actor. La vista cenital utiliza el rumbo continuo.
+- 60 personajes modulares con siluetas frontal, lateral, posterior, diagonales y cenital; 3 edificios modulares con fachadas procedurales y 14 perfiles de transporte con ruedas con representaciones según orientación. Los vehículos conservan su dibujo de perfil y su animación original de ruedas. Los demás recursos mantienen el render anterior.
+- El inspector de escenas espaciales ofrece **Orientación en el mapa** (`heading`: `auto` o uno de ocho puntos cardinales). Es una propiedad local de escena, no parte de la identidad visual sincronizada. En `auto`, la dirección sigue la trayectoria; el rumbo manual es fijo, incluso durante el movimiento.
+- Demo: **Una vuelta por la plaza** (`examples/directional-city.json`). Una viajera fija, un guardia que recorre la plaza y dos edificios con orientaciones distintas; ocho cortes de cámara más cenital.
+- Compatibilidad: la representación no espacial no cambia. Las vistas son ilustraciones procedurales 2.5D, no un modelo 3D; los accesorios y gestos laterales/posteriores se aproximan, la cenital no compone herramientas externas, los edificios culturales y la fauna no tienen aún vistas especializadas. Las fachadas y los vehículos no son reconstrucciones geométricas exactas.
+- Pruebas: `npm test`; exportación real: `FAUNA_TEST_RENDER=1 npm test` en bash o `set FAUNA_TEST_RENDER=1&& npm test` en CMD.

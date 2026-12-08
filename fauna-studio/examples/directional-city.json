@@ -1,0 +1,184 @@
+{
+  "version": 2,
+  "title": "Una vuelta por la plaza",
+  "scenes": [
+    {
+      "sceneId": "directional-plaza",
+      "narration": "",
+      "name": "Ocho direcciones",
+      "duration": 18,
+      "background": "culture-rome",
+      "animals": [
+        {
+          "id": "building-house",
+          "actorId": "casa",
+          "assetId": "building-house",
+          "x": 180,
+          "y": 105,
+          "scale": 1.2,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "wall": "#c9b296",
+            "roofColor": "#a6745c",
+            "heading": "south"
+          }
+        },
+        {
+          "id": "building-tower",
+          "actorId": "torre",
+          "assetId": "building-tower",
+          "x": 790,
+          "y": 420,
+          "scale": 1.2,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "heading": "west"
+          }
+        },
+        {
+          "id": "person-custom-traveler",
+          "actorId": "viajera",
+          "assetId": "person-custom-traveler",
+          "x": 480,
+          "y": 270,
+          "scale": 1.7,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "clothingColor": "#a95b83",
+            "hairColor": "#584034",
+            "hairstyle": "braid",
+            "skin": "#ba8968",
+            "heading": "south",
+            "motionClip": "breathe"
+          }
+        },
+        {
+          "id": "culture-rome-person-legionary",
+          "actorId": "guardia",
+          "assetId": "culture-rome-person-legionary",
+          "x": 340,
+          "y": 180,
+          "scale": 1.45,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "clothingColor": "#a95d4d"
+          },
+          "actions": [
+            {
+              "type": "move",
+              "start": 0,
+              "length": 4,
+              "x": 620,
+              "y": 180
+            },
+            {
+              "type": "move",
+              "start": 4,
+              "length": 4,
+              "x": 620,
+              "y": 360
+            },
+            {
+              "type": "move",
+              "start": 8,
+              "length": 4,
+              "x": 340,
+              "y": 360
+            },
+            {
+              "type": "move",
+              "start": 12,
+              "length": 4,
+              "x": 340,
+              "y": 180
+            },
+            {
+              "type": "wait",
+              "start": 16,
+              "length": 2
+            }
+          ]
+        }
+      ],
+      "spatial": {
+        "view": "oblique",
+        "yaw": 0,
+        "terrain": {
+          "features": [
+            {
+              "id": "plaza",
+              "type": "plaza",
+              "points": [
+                {
+                  "x": 300,
+                  "y": 150
+                },
+                {
+                  "x": 660,
+                  "y": 150
+                },
+                {
+                  "x": 660,
+                  "y": 390
+                },
+                {
+                  "x": 300,
+                  "y": 390
+                }
+              ],
+              "color": "#c8b79a",
+              "width": 12
+            }
+          ],
+          "baseColor": "#9fb88b"
+        },
+        "cuts": [
+          {
+            "at": 2,
+            "view": "oblique",
+            "yaw": 45
+          },
+          {
+            "at": 4,
+            "view": "oblique",
+            "yaw": 90
+          },
+          {
+            "at": 6,
+            "view": "oblique",
+            "yaw": 135
+          },
+          {
+            "at": 8,
+            "view": "oblique",
+            "yaw": 180
+          },
+          {
+            "at": 10,
+            "view": "oblique",
+            "yaw": 225
+          },
+          {
+            "at": 12,
+            "view": "oblique",
+            "yaw": 270
+          },
+          {
+            "at": 14,
+            "view": "oblique",
+            "yaw": 315
+          },
+          {
+            "at": 16,
+            "view": "top",
+            "yaw": 0
+          }
+        ]
+      }
+    }
+  ]
+}
