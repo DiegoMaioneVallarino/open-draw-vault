@@ -1,0 +1,5 @@
+# v0.43 — Academic Scene Builder
+
+Ten built-in editable scene templates and up to twelve user snapshots per project. Insert creates a new scene, rather than replacing the active scene. The template preserves all local tracks and actor references but strips worldId, choices, ending and transition (project-external navigation). Actor IDs are retained and the whole project is validated on insertion: incompatible cross-scene actor IDs are rejected. Template snapshots are independent of the original scene. Custom assets remain project dependencies.
+
+Academic context now includes topic, limits and up to 12 sources (original, synthetic, reference, measurement; title and optional locator). The inspector uses one `kind | title | locator` per line. No source is automatically fetched or verified. The eight audit checks are documentary/structural, not scientific validation; mixed disciplines are a review suggestion, not a prohibition. Modes remain illustration-only until domain models are implemented. The built-in templates use existing illustrative assets and synthetic datasets, not new scientific models. Calibration is a reference, not proof of geometry scale.

@@ -562,3 +562,7 @@ La build HTML autónoma utiliza ahora un import map nativo con una copia de cada
 ## v0.42.0 — Multiscale Engine
 
 Calibración espacial, unidades compatibles, regla proyectada, reloj físico e histórico independiente del vídeo. Siete escalas iniciales, conversor de unidades y cuatro demostraciones. Véase `docs/academic/multiscale-engine.md`.
+
+## v0.43.0 — Academic Scene Builder
+
+Ten discipline templates, independent project-local scene snapshots, structured source metadata, topic and limits, and eight documentary checks. Insert a template as a new scene from the Academic context inspector. See `docs/academic/academic-scene-builder.md`. Completes the Academic Core; next: Statistical Graphics.
