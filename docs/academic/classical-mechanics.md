@@ -1,0 +1,7 @@
+# v0.48.0 — Classical Mechanics
+
+Six analytic, isolated SI models: projectile (no drag, frozen at preimpact state), constant horizontal force (work from external force), linearized pendulum (|angle| ≤15°, harmonic energy approximation), point collision (instantaneous restitution 0–1), incline (single friction coefficient used as start threshold and kinetic friction, no reverse motion; preimpact at endpoint), and ideal spring. Bodies in diagrams are schematic points, not general rigid bodies. Physical seconds are mapped linearly onto each view's video interval, independently of the scene's multiscale clock. Visual scale is automatically determined from the model and is not a shared length calibration. Energy bars show current composition, and tall panels include a time-series chart. No aerodynamic drag, actor/terrain coupling, contact solver or 3D dynamics.
+
+Scene property `mechanicsViews`: up to 8 validated models; each includes mode, params, seconds, start, length, rectangle, title and color. `mechanicsState` returns analytic positions, velocities, energy and dissipated energy; `mechanicsDataset` exports a snapshot of 101 evenly spaced samples, not a live link. `fitDuration` scales only the video interval. Academic audit recognizes mechanics views as visual content.
+
+Use Propiedades → Escena → Mecánica clásica, select model and confirm; or load Laboratorio de mecánica clásica. Save a dataset for graphing through Data Core.

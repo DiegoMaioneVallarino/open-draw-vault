@@ -589,3 +589,7 @@ Five new linked data views: histogram, Tukey box plot, descriptive summary, two-
 ## v0.47.0 — Statistical Laboratory
 
 Cierre de Statistics Expansion: cinco nuevas modalidades de Data Core (regresión y correlación, residuos, predicción individual con intervalo t, media móvil retrospectiva y contraste bilateral de Welch). Selecciona **Propiedades → Escena → Datos y visualizaciones** o la demostración **Laboratorio estadístico integrado** (`examples/statistical-laboratory.json`). Ver supuestos, parámetros y límites en `docs/academic/statistical-laboratory.md`. Las muestras son sintéticas y el diagnóstico no certifica supuestos científicos.
+
+## v0.48.0 — Classical Mechanics
+
+Seis modelos analíticos de mecánica clásica, con parámetros SI, reloj físico por vista, diagramas animados, energía y exportación de 101 muestras a Data Core. Laboratorio de tres escenas. Consulta `docs/academic/classical-mechanics.md` para los supuestos y límites.

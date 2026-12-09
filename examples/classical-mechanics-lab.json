@@ -1,0 +1,196 @@
+{
+  "version": 2,
+  "title": "Laboratorio de mecánica clásica",
+  "scenes": [
+    {
+      "sceneId": "motion",
+      "narration": "",
+      "name": "Cinemática y fuerza",
+      "duration": 6,
+      "background": "academic-studio",
+      "animals": [],
+      "mechanicsViews": [
+        {
+          "id": "flight",
+          "mode": "projectile",
+          "title": "Tiro parabólico",
+          "params": {
+            "speed": 14,
+            "angle": 50,
+            "g": 9.81,
+            "mass": 1
+          },
+          "x": 15,
+          "y": 15,
+          "width": 460,
+          "height": 510,
+          "start": 0,
+          "length": 6,
+          "seconds": 3,
+          "color": "#83cdb2"
+        },
+        {
+          "id": "force",
+          "mode": "force",
+          "title": "Fuerza constante",
+          "params": {
+            "force": 8,
+            "mass": 2,
+            "velocity": 0
+          },
+          "x": 485,
+          "y": 15,
+          "width": 460,
+          "height": 510,
+          "start": 0,
+          "length": 6,
+          "seconds": 3,
+          "color": "#83cdb2"
+        }
+      ],
+      "academic": {
+        "discipline": "physics",
+        "mode": "illustration",
+        "objective": "Explorar movimiento, fuerzas y balances de energía en modelos idealizados.",
+        "provenance": "Modelos matemáticos didácticos.",
+        "topic": "Mecánica clásica",
+        "limits": "Modelos analíticos aislados en SI; sin arrastre, péndulo de ángulo pequeño, colisión puntual y fricción simplificada. No son simulaciones de cuerpos rígidos generales.",
+        "sources": [
+          {
+            "kind": "original",
+            "title": "Modelos newtonianos didácticos",
+            "locator": "Classical Mechanics Engine"
+          }
+        ]
+      }
+    },
+    {
+      "sceneId": "oscillation",
+      "narration": "",
+      "name": "Oscilaciones y energía",
+      "duration": 6,
+      "background": "academic-studio",
+      "animals": [],
+      "mechanicsViews": [
+        {
+          "id": "pendulum",
+          "mode": "pendulum",
+          "title": "Péndulo (ángulo pequeño)",
+          "params": {
+            "radius": 2,
+            "angle": 12,
+            "g": 9.81,
+            "mass": 1
+          },
+          "x": 15,
+          "y": 15,
+          "width": 460,
+          "height": 510,
+          "start": 0,
+          "length": 6,
+          "seconds": 6,
+          "color": "#83cdb2"
+        },
+        {
+          "id": "spring",
+          "mode": "spring",
+          "title": "Oscilador armónico",
+          "params": {
+            "mass": 1,
+            "stiffness": 12,
+            "amplitude": 1
+          },
+          "x": 485,
+          "y": 15,
+          "width": 460,
+          "height": 510,
+          "start": 0,
+          "length": 6,
+          "seconds": 6,
+          "color": "#83cdb2"
+        }
+      ],
+      "academic": {
+        "discipline": "physics",
+        "mode": "illustration",
+        "objective": "Explorar movimiento, fuerzas y balances de energía en modelos idealizados.",
+        "provenance": "Modelos matemáticos didácticos.",
+        "topic": "Mecánica clásica",
+        "limits": "Modelos analíticos aislados en SI; sin arrastre, péndulo de ángulo pequeño, colisión puntual y fricción simplificada. No son simulaciones de cuerpos rígidos generales.",
+        "sources": [
+          {
+            "kind": "original",
+            "title": "Modelos newtonianos didácticos",
+            "locator": "Classical Mechanics Engine"
+          }
+        ]
+      }
+    },
+    {
+      "sceneId": "interaction",
+      "narration": "",
+      "name": "Colisión y plano inclinado",
+      "duration": 6,
+      "background": "academic-studio",
+      "animals": [],
+      "mechanicsViews": [
+        {
+          "id": "collision",
+          "mode": "collision",
+          "title": "Colisión unidimensional",
+          "params": {
+            "mass": 2,
+            "massB": 3,
+            "velocity": 3,
+            "velocityB": -1,
+            "gap": 4,
+            "restitution": 0.65
+          },
+          "x": 15,
+          "y": 15,
+          "width": 460,
+          "height": 510,
+          "start": 0,
+          "length": 6,
+          "seconds": 3,
+          "color": "#83cdb2"
+        },
+        {
+          "id": "incline",
+          "mode": "incline",
+          "title": "Plano inclinado",
+          "params": {
+            "angle": 35,
+            "friction": 0.15,
+            "g": 9.81,
+            "mass": 2,
+            "distance": 8
+          },
+          "x": 485,
+          "y": 15,
+          "width": 460,
+          "height": 510,
+          "start": 0,
+          "length": 6,
+          "seconds": 3,
+          "color": "#83cdb2"
+        }
+      ],
+      "academic": {
+        "discipline": "physics",
+        "mode": "illustration",
+        "objective": "Explorar movimiento, fuerzas y balances de energía en modelos idealizados.",
+        "provenance": "Modelos matemáticos didácticos.",
+        "topic": "Mecánica clásica",
+        "limits": "Modelos analíticos aislados en SI; sin arrastre, péndulo de ángulo pequeño, colisión puntual y fricción simplificada. No son simulaciones de cuerpos rígidos generales.",
+        "sources": [
+          {
+            "kind": "original",
+            "title": "Modelos newtonianos didácticos",
+            "locator": "Classical Mechanics Engine"
+          }
+        ]
+      }
+    }
+  ]
+}
