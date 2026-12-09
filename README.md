@@ -585,3 +585,7 @@ Five new linked data views: histogram, Tukey box plot, descriptive summary, two-
 - Bootstrap percentil y distribución de medias de modelos teóricos reproducibles, hasta 512 réplicas.
 - Vistas vinculadas a Data Core, límites científicos explícitos, ejes estables, dos escenas de demostración.
 - Documentación: [Statistical Inference](docs/academic/statistical-inference.md).
+
+## v0.47.0 — Statistical Laboratory
+
+Cierre de Statistics Expansion: cinco nuevas modalidades de Data Core (regresión y correlación, residuos, predicción individual con intervalo t, media móvil retrospectiva y contraste bilateral de Welch). Selecciona **Propiedades → Escena → Datos y visualizaciones** o la demostración **Laboratorio estadístico integrado** (`examples/statistical-laboratory.json`). Ver supuestos, parámetros y límites en `docs/academic/statistical-laboratory.md`. Las muestras son sintéticas y el diagnóstico no certifica supuestos científicos.

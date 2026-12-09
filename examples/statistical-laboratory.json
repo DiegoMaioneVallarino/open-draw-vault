@@ -1,0 +1,490 @@
+{
+  "version": 2,
+  "title": "Laboratorio estadístico integrado",
+  "scenes": [
+    {
+      "sceneId": "fit",
+      "narration": "",
+      "name": "Regresión y diagnóstico",
+      "duration": 6,
+      "background": "academic-studio",
+      "animals": [],
+      "datasets": [
+        {
+          "id": "measurements",
+          "name": "Observaciones sintéticas",
+          "columns": [
+            {
+              "name": "Tiempo",
+              "type": "number"
+            },
+            {
+              "name": "Respuesta",
+              "type": "number"
+            }
+          ],
+          "rows": [
+            [
+              1,
+              8.7
+            ],
+            [
+              2,
+              14.3
+            ],
+            [
+              3,
+              10.9
+            ],
+            [
+              4,
+              9.9
+            ],
+            [
+              5,
+              17.2
+            ],
+            [
+              6,
+              20.1
+            ],
+            [
+              7,
+              15.8
+            ],
+            [
+              8,
+              17.7
+            ],
+            [
+              9,
+              25.3
+            ],
+            [
+              10,
+              25.1
+            ],
+            [
+              11,
+              null
+            ],
+            [
+              12,
+              26.2
+            ],
+            [
+              13,
+              32.4
+            ],
+            [
+              14,
+              29.7
+            ],
+            [
+              15,
+              27.9
+            ],
+            [
+              16,
+              34.8
+            ],
+            [
+              17,
+              38.6
+            ],
+            [
+              18,
+              34.4
+            ],
+            [
+              19,
+              35.4
+            ],
+            [
+              20,
+              43.1
+            ],
+            [
+              21,
+              43.8
+            ],
+            [
+              22,
+              39.7
+            ],
+            [
+              23,
+              43.8
+            ],
+            [
+              24,
+              50.5
+            ]
+          ]
+        }
+      ],
+      "dataViews": [
+        {
+          "id": "fit",
+          "datasetId": "measurements",
+          "type": "regression",
+          "title": "Ajuste y correlación",
+          "x": 15,
+          "y": 15,
+          "width": 460,
+          "height": 510,
+          "start": 0,
+          "length": 6,
+          "color": "#83cdb2",
+          "reveal": true,
+          "xColumn": "Tiempo",
+          "yColumn": "Respuesta"
+        },
+        {
+          "id": "res",
+          "datasetId": "measurements",
+          "type": "residuals",
+          "title": "Diagnóstico de residuos",
+          "x": 485,
+          "y": 15,
+          "width": 460,
+          "height": 510,
+          "start": 0,
+          "length": 6,
+          "color": "#8fb9dc",
+          "reveal": true,
+          "xColumn": "Tiempo",
+          "yColumn": "Respuesta"
+        }
+      ],
+      "academic": {
+        "discipline": "statistics",
+        "mode": "illustration",
+        "objective": "Explorar ajustes lineales, incertidumbre y diferencias entre muestras.",
+        "provenance": "Datos sintéticos originales.",
+        "topic": "Modelos estadísticos",
+        "limits": "Datos sintéticos; los modelos no prueban causalidad. Supuestos de inferencia declarados, no verificados.",
+        "sources": [
+          {
+            "kind": "synthetic",
+            "title": "Observaciones didácticas",
+            "locator": "Statistical Laboratory"
+          }
+        ]
+      }
+    },
+    {
+      "sceneId": "forecast",
+      "narration": "",
+      "name": "Predicción y tendencia",
+      "duration": 6,
+      "background": "academic-studio",
+      "animals": [],
+      "datasets": [
+        {
+          "id": "measurements",
+          "name": "Observaciones sintéticas",
+          "columns": [
+            {
+              "name": "Tiempo",
+              "type": "number"
+            },
+            {
+              "name": "Respuesta",
+              "type": "number"
+            }
+          ],
+          "rows": [
+            [
+              1,
+              8.7
+            ],
+            [
+              2,
+              14.3
+            ],
+            [
+              3,
+              10.9
+            ],
+            [
+              4,
+              9.9
+            ],
+            [
+              5,
+              17.2
+            ],
+            [
+              6,
+              20.1
+            ],
+            [
+              7,
+              15.8
+            ],
+            [
+              8,
+              17.7
+            ],
+            [
+              9,
+              25.3
+            ],
+            [
+              10,
+              25.1
+            ],
+            [
+              11,
+              null
+            ],
+            [
+              12,
+              26.2
+            ],
+            [
+              13,
+              32.4
+            ],
+            [
+              14,
+              29.7
+            ],
+            [
+              15,
+              27.9
+            ],
+            [
+              16,
+              34.8
+            ],
+            [
+              17,
+              38.6
+            ],
+            [
+              18,
+              34.4
+            ],
+            [
+              19,
+              35.4
+            ],
+            [
+              20,
+              43.1
+            ],
+            [
+              21,
+              43.8
+            ],
+            [
+              22,
+              39.7
+            ],
+            [
+              23,
+              43.8
+            ],
+            [
+              24,
+              50.5
+            ]
+          ]
+        }
+      ],
+      "dataViews": [
+        {
+          "id": "pred",
+          "datasetId": "measurements",
+          "type": "prediction",
+          "title": "Predicción en x = 27",
+          "x": 15,
+          "y": 15,
+          "width": 460,
+          "height": 510,
+          "start": 0,
+          "length": 6,
+          "color": "#83cdb2",
+          "reveal": true,
+          "xColumn": "Tiempo",
+          "yColumn": "Respuesta",
+          "confidence": 0.95,
+          "predictX": 27
+        },
+        {
+          "id": "trend",
+          "datasetId": "measurements",
+          "type": "trend",
+          "title": "Media móvil de 4 filas",
+          "x": 485,
+          "y": 15,
+          "width": 460,
+          "height": 510,
+          "start": 0,
+          "length": 6,
+          "color": "#8fb9dc",
+          "reveal": true,
+          "yColumn": "Respuesta",
+          "window": 4
+        }
+      ],
+      "academic": {
+        "discipline": "statistics",
+        "mode": "illustration",
+        "objective": "Explorar ajustes lineales, incertidumbre y diferencias entre muestras.",
+        "provenance": "Datos sintéticos originales.",
+        "topic": "Modelos estadísticos",
+        "limits": "Datos sintéticos; los modelos no prueban causalidad. Supuestos de inferencia declarados, no verificados.",
+        "sources": [
+          {
+            "kind": "synthetic",
+            "title": "Observaciones didácticas",
+            "locator": "Statistical Laboratory"
+          }
+        ]
+      }
+    },
+    {
+      "sceneId": "groups",
+      "narration": "",
+      "name": "Comparación de muestras",
+      "duration": 6,
+      "background": "academic-studio",
+      "animals": [],
+      "datasets": [
+        {
+          "id": "groups",
+          "name": "Muestras independientes sintéticas",
+          "columns": [
+            {
+              "name": "A",
+              "type": "number"
+            },
+            {
+              "name": "B",
+              "type": "number"
+            }
+          ],
+          "rows": [
+            [
+              18,
+              18
+            ],
+            [
+              23,
+              14
+            ],
+            [
+              15,
+              13
+            ],
+            [
+              20,
+              18
+            ],
+            [
+              22,
+              16
+            ],
+            [
+              15,
+              12
+            ],
+            [
+              21,
+              16
+            ],
+            [
+              21,
+              17
+            ],
+            [
+              15,
+              12
+            ],
+            [
+              22,
+              14
+            ],
+            [
+              19,
+              18
+            ],
+            [
+              16,
+              14
+            ],
+            [
+              23,
+              13
+            ],
+            [
+              17,
+              18
+            ],
+            [
+              17,
+              15
+            ],
+            [
+              23,
+              12
+            ]
+          ]
+        }
+      ],
+      "dataViews": [
+        {
+          "id": "welch",
+          "datasetId": "groups",
+          "type": "welch",
+          "title": "Diferencia de medias · Welch",
+          "x": 15,
+          "y": 15,
+          "width": 930,
+          "height": 260,
+          "start": 0,
+          "length": 6,
+          "color": "#83cdb2",
+          "reveal": true,
+          "xColumn": "B",
+          "yColumn": "A",
+          "confidence": 0.95
+        },
+        {
+          "id": "compare",
+          "datasetId": "groups",
+          "type": "compare",
+          "title": "Comparación descriptiva",
+          "x": 15,
+          "y": 285,
+          "width": 930,
+          "height": 240,
+          "start": 0,
+          "length": 6,
+          "color": "#83cdb2",
+          "reveal": true,
+          "yColumn": "A",
+          "xColumn": "B"
+        }
+      ],
+      "academic": {
+        "discipline": "statistics",
+        "mode": "illustration",
+        "objective": "Explorar ajustes lineales, incertidumbre y diferencias entre muestras.",
+        "provenance": "Datos sintéticos originales.",
+        "topic": "Modelos estadísticos",
+        "limits": "Datos sintéticos; los modelos no prueban causalidad. Supuestos de inferencia declarados, no verificados.",
+        "sources": [
+          {
+            "kind": "synthetic",
+            "title": "Observaciones didácticas",
+            "locator": "Statistical Laboratory"
+          }
+        ]
+      }
+    }
+  ]
+}
