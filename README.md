@@ -631,3 +631,6 @@ Optional dated cultural context, 27 approximate profiles, advisory per-actor aud
 
 ### v0.57.3 — Daily Life & Social Structures
 Six illustrative daily-life activities across nine cultures and 27 optional period profiles, twelve new workstation/portable assets, occupation-aware cast selection, temporal object use and market exchange, and a seekable non-destructive scene constructor. See [documentation](docs/academic/daily-life.md) and [extended History roadmap](docs/academic/history-expansion-roadmap.md).
+
+### v0.57.4 — Clothing, Objects & Technology
+Nine illustrated material-culture kits, 36 new assets, four new garment silhouettes, portable objects and optional wardrobe/prop selection in Daily Life. See [documentation](docs/academic/material-culture.md).
