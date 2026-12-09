@@ -1,6 +1,6 @@
 # History Expansion — extended roadmap (16 builds)
 
-The four original versions remain in place. Twelve incremental minor-release patches expand the phase without renumbering Geopolitics (v0.60+) or other disciplines. The global plan changes from 60 to 72 stages; at v0.58.3, 31 are complete, including 11 of 16 History stages. Physics v0.50–0.51 remains deferred. All future stages are proposals, not implemented functionality.
+The four original versions remain in place. Twelve incremental minor-release patches expand the phase without renumbering Geopolitics (v0.60+) or other disciplines. The global plan changes from 60 to 72 stages; at v0.59.0, 32 are complete, including 12 of 16 History stages. Physics v0.50–0.51 remains deferred. All future stages are proposals, not implemented functionality.
 
 | Version | Name | Deliverable / acceptance criterion |
 |---|---|---|
@@ -15,7 +15,7 @@ The four original versions remain in place. Twelve incremental minor-release pat
 | 0.58.1 | Trade & Migration | Done: dated directed schematic networks, trade/migration/cultural exchange filters, optional sourced annual rates and cumulative totals, explicit unknowns, route provenance, Data Core and three fictional scenes. Real geographic datasets remain deferred. |
 | 0.58.2 | Historical Institutions | Done: six institutional categories, six directed relation types, dated lifetimes, filtered qualitative diagrams, source attribution, Data Core exports and three fictional scenes. Historically verified cases remain future work. |
 | 0.58.3 | Historical Conflict & Consequences | Done: retrospective schematic region administration and civilian condition states, dated agreements, displacement episodes with unknown counts preserved, aid and explicit recovery, provenance, layer filters, Data Core and three fictional scenes. No combat simulation. |
-| 0.59.0 | Historical Evolution | Multi-period scenes, dated transitions and before/after comparison. |
+| 0.59.0 | Historical Evolution | Done: three synthetic dated snapshots, shared settlement and surviving building identities, separate terrain worlds, two perspectives, industrial variants, side-by-side comparison, JSON diff and dissolves. |
 | 0.59.1 | Geographic Atlas Import | Import licensed GeoJSON, coordinate projection and simplification; source/license preserved. |
 | 0.59.2 | Temporal Territory Engine | Dated polygon versions, disputed boundaries and uncertainty; no invented interpolation of political control. |
 | 0.59.3 | Historical Evidence & Documentary Sources | Claim-level citations, dates, uncertainty and contradictions; prevent illustrations from appearing as evidence. |

@@ -654,3 +654,7 @@ Six institutional categories and six qualitative directed relations, dated node 
 ### v0.58.3 — Historical Conflict & Consequences
 
 Adds a retrospective event-based schematic atlas of administrative changes, agreements, civilian damage, displacement, relief and recovery. Explicit evidence metadata, unknown quantities, layer filtering, Data Core and three documentary scenes. See `docs/academic/historical-conflict.md`.
+
+### v0.59.0 — Historical Evolution
+
+Three fictional settlement states with shared geography, persistent building IDs, independent terrain worlds, two perspectives, industrial variants, before/after draft previews, JSON change reports and cinematic transitions. See `docs/academic/historical-evolution.md`.

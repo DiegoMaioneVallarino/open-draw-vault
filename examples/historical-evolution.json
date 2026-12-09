@@ -1,0 +1,3091 @@
+{
+  "version": 2,
+  "title": "Historia de un asentamiento ficticio",
+  "scenes": [
+    {
+      "sceneId": "evolution-demo-village",
+      "narration": "",
+      "name": "Aldea agrícola · 1100 d. C.",
+      "duration": 4,
+      "background": "culture-medieval",
+      "animals": [
+        {
+          "id": "history-architecture-medieval-timber-house",
+          "actorId": "evolution-demo-a1",
+          "assetId": "history-architecture-medieval-timber-house",
+          "x": 262,
+          "y": 119,
+          "scale": 0.6930049531394616,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 424640239
+          }
+        },
+        {
+          "id": "history-architecture-medieval-timber-house",
+          "actorId": "evolution-demo-a2",
+          "assetId": "history-architecture-medieval-timber-house",
+          "x": 391,
+          "y": 119,
+          "scale": 0.7470783847849817,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 1401641396
+          }
+        },
+        {
+          "id": "prop-well",
+          "actorId": "evolution-demo-a18",
+          "assetId": "prop-well",
+          "x": 552,
+          "y": 242,
+          "scale": 0.35,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "culture-medieval-person-peasant",
+          "actorId": "evolution-demo-village-person-0",
+          "assetId": "culture-medieval-person-peasant",
+          "x": 230,
+          "y": 265,
+          "scale": 0.32,
+          "animation": "idle",
+          "flip": false,
+          "actions": [
+            {
+              "type": "move",
+              "start": 0,
+              "length": 4,
+              "x": 252,
+              "y": 265
+            }
+          ]
+        },
+        {
+          "id": "culture-medieval-person-peasant",
+          "actorId": "evolution-demo-village-person-1",
+          "assetId": "culture-medieval-person-peasant",
+          "x": 284,
+          "y": 275,
+          "scale": 0.32,
+          "animation": "idle",
+          "flip": false,
+          "actions": [
+            {
+              "type": "move",
+              "start": 0,
+              "length": 4,
+              "x": 306,
+              "y": 275
+            }
+          ]
+        },
+        {
+          "id": "culture-medieval-person-peasant",
+          "actorId": "evolution-demo-village-person-2",
+          "assetId": "culture-medieval-person-peasant",
+          "x": 338,
+          "y": 265,
+          "scale": 0.32,
+          "animation": "idle",
+          "flip": false,
+          "actions": [
+            {
+              "type": "move",
+              "start": 0,
+              "length": 4,
+              "x": 360,
+              "y": 265
+            }
+          ]
+        }
+      ],
+      "worldId": "evolution-demo-village-world",
+      "typography": [
+        {
+          "id": "evolution-title",
+          "type": "label",
+          "text": "Aldea agrícola · 1100 d. C.",
+          "space": "screen",
+          "x": 480,
+          "y": 23,
+          "dx": 0,
+          "dy": -80,
+          "size": 20,
+          "rotation": 0,
+          "color": "#f5e9d0",
+          "background": "#263b40",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 4,
+          "fade": 0
+        },
+        {
+          "id": "evolution-limit",
+          "type": "label",
+          "text": "Asentamiento ficticio · fechas ilustrativas · 6 capas",
+          "space": "screen",
+          "x": 480,
+          "y": 525,
+          "dx": 0,
+          "dy": -80,
+          "size": 12,
+          "rotation": 0,
+          "color": "#f5e9d0",
+          "background": "#263b40",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 4,
+          "fade": 0
+        },
+        {
+          "id": "evolution-river",
+          "type": "label",
+          "text": "Río permanente",
+          "space": "screen",
+          "x": 869,
+          "y": 190,
+          "dx": 0,
+          "dy": -80,
+          "size": 13,
+          "rotation": 0,
+          "color": "#f5e9d0",
+          "background": "#263b40",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 4,
+          "fade": 0
+        },
+        {
+          "id": "evolution-stage",
+          "type": "label",
+          "text": "Agricultura y viviendas",
+          "space": "screen",
+          "x": 480,
+          "y": 310,
+          "dx": 0,
+          "dy": -80,
+          "size": 14,
+          "rotation": 0,
+          "color": "#f5e9d0",
+          "background": "#263b40",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 4,
+          "fade": 0
+        }
+      ],
+      "academic": {
+        "discipline": "history",
+        "mode": "illustration",
+        "objective": "Comparar permanencias, nuevas construcciones y cambios de uso del suelo entre tres estados narrativos.",
+        "provenance": "Recursos originales y composición sintética de Open Draw Vault.",
+        "topic": "Evolución de un asentamiento ficticio",
+        "limits": "Fechas, crecimiento y asentamiento inventados; no es una reconstrucción histórica ni un modelo de población. Los cambios son decisiones editoriales, no una simulación causal. Coordenadas y tamaños ilustrativos.",
+        "sources": [
+          {
+            "kind": "synthetic",
+            "title": "Secuencia urbana ficticia"
+          }
+        ]
+      },
+      "evolutionContext": {
+        "settlementId": "evolution-demo",
+        "stage": "village",
+        "date": {
+          "year": 1100,
+          "era": "CE"
+        },
+        "mode": "synthetic"
+      },
+      "spatial": {
+        "view": "top",
+        "yaw": 0,
+        "terrain": {
+          "features": [
+            {
+              "id": "river",
+              "type": "river",
+              "points": [
+                {
+                  "x": 865,
+                  "y": 0
+                },
+                {
+                  "x": 870,
+                  "y": 130
+                },
+                {
+                  "x": 857,
+                  "y": 270
+                },
+                {
+                  "x": 876,
+                  "y": 410
+                },
+                {
+                  "x": 865,
+                  "y": 540
+                }
+              ],
+              "color": "#71a5b1",
+              "width": 78
+            },
+            {
+              "id": "farm-0",
+              "type": "field",
+              "points": [
+                {
+                  "x": 25,
+                  "y": 46
+                },
+                {
+                  "x": 85,
+                  "y": 46
+                },
+                {
+                  "x": 85,
+                  "y": 171
+                },
+                {
+                  "x": 25,
+                  "y": 171
+                }
+              ],
+              "color": "#b3b476",
+              "width": 1
+            },
+            {
+              "id": "farm-1",
+              "type": "field",
+              "points": [
+                {
+                  "x": 97,
+                  "y": 46
+                },
+                {
+                  "x": 157,
+                  "y": 46
+                },
+                {
+                  "x": 157,
+                  "y": 171
+                },
+                {
+                  "x": 97,
+                  "y": 171
+                }
+              ],
+              "color": "#b3b476",
+              "width": 1
+            },
+            {
+              "id": "farm-2",
+              "type": "field",
+              "points": [
+                {
+                  "x": 25,
+                  "y": 366
+                },
+                {
+                  "x": 85,
+                  "y": 366
+                },
+                {
+                  "x": 85,
+                  "y": 491
+                },
+                {
+                  "x": 25,
+                  "y": 491
+                }
+              ],
+              "color": "#b3b476",
+              "width": 1
+            },
+            {
+              "id": "farm-3",
+              "type": "field",
+              "points": [
+                {
+                  "x": 97,
+                  "y": 366
+                },
+                {
+                  "x": 157,
+                  "y": 366
+                },
+                {
+                  "x": 157,
+                  "y": 491
+                },
+                {
+                  "x": 97,
+                  "y": 491
+                }
+              ],
+              "color": "#b3b476",
+              "width": 1
+            },
+            {
+              "id": "homes",
+              "type": "urban",
+              "points": [
+                {
+                  "x": 198,
+                  "y": 83
+                },
+                {
+                  "x": 462,
+                  "y": 83
+                },
+                {
+                  "x": 462,
+                  "y": 249
+                },
+                {
+                  "x": 198,
+                  "y": 249
+                }
+              ],
+              "color": "#b7ad95",
+              "width": 1
+            },
+            {
+              "id": "main-east-west",
+              "type": "road",
+              "points": [
+                {
+                  "x": 25,
+                  "y": 270
+                },
+                {
+                  "x": 805,
+                  "y": 270
+                }
+              ],
+              "color": "#e2cfa8",
+              "width": 14
+            },
+            {
+              "id": "village-field",
+              "type": "field",
+              "points": [
+                {
+                  "x": 535,
+                  "y": 95
+                },
+                {
+                  "x": 745,
+                  "y": 95
+                },
+                {
+                  "x": 745,
+                  "y": 220
+                },
+                {
+                  "x": 535,
+                  "y": 220
+                }
+              ],
+              "color": "#aab477",
+              "width": 1
+            }
+          ],
+          "baseColor": "#9db18a"
+        }
+      },
+      "atmosphere": false,
+      "lighting": 0,
+      "transition": {
+        "type": "dissolve",
+        "duration": 0.65
+      }
+    },
+    {
+      "sceneId": "evolution-demo-town",
+      "narration": "",
+      "name": "Ciudad preindustrial · 1450 d. C.",
+      "duration": 4,
+      "background": "culture-medieval",
+      "animals": [
+        {
+          "id": "history-architecture-medieval-timber-house",
+          "actorId": "evolution-demo-a1",
+          "assetId": "history-architecture-medieval-timber-house",
+          "x": 262,
+          "y": 119,
+          "scale": 0.6930049531394616,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 424640239
+          }
+        },
+        {
+          "id": "history-architecture-medieval-timber-house",
+          "actorId": "evolution-demo-a2",
+          "assetId": "history-architecture-medieval-timber-house",
+          "x": 391,
+          "y": 119,
+          "scale": 0.7470783847849817,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 1401641396
+          }
+        },
+        {
+          "id": "history-architecture-medieval-timber-house",
+          "actorId": "evolution-demo-a3",
+          "assetId": "history-architecture-medieval-timber-house",
+          "x": 264,
+          "y": 213,
+          "scale": 0.7106244358466939,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 1792953678
+          }
+        },
+        {
+          "id": "history-architecture-medieval-timber-house",
+          "actorId": "evolution-demo-a4",
+          "assetId": "history-architecture-medieval-timber-house",
+          "x": 399,
+          "y": 213,
+          "scale": 0.6865683667827398,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 819609615
+          }
+        },
+        {
+          "id": "history-architecture-medieval-church",
+          "actorId": "evolution-demo-a5",
+          "assetId": "history-architecture-medieval-church",
+          "x": 560,
+          "y": 119,
+          "scale": 0.92,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 1493325219
+          }
+        },
+        {
+          "id": "history-architecture-medieval-timber-house",
+          "actorId": "evolution-demo-a6",
+          "assetId": "history-architecture-medieval-timber-house",
+          "x": 699,
+          "y": 119,
+          "scale": 0.7313450193498284,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 1306129654
+          }
+        },
+        {
+          "id": "history-architecture-medieval-timber-house",
+          "actorId": "evolution-demo-a7",
+          "assetId": "history-architecture-medieval-timber-house",
+          "x": 560,
+          "y": 213,
+          "scale": 0.6890921898419038,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 505408074
+          }
+        },
+        {
+          "id": "history-architecture-medieval-timber-house",
+          "actorId": "evolution-demo-a8",
+          "assetId": "history-architecture-medieval-timber-house",
+          "x": 690,
+          "y": 213,
+          "scale": 0.679164931178093,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 243906549
+          }
+        },
+        {
+          "id": "history-architecture-medieval-market-hall",
+          "actorId": "evolution-demo-a9",
+          "assetId": "history-architecture-medieval-market-hall",
+          "x": 260,
+          "y": 327,
+          "scale": 0.92,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 1244211483
+          }
+        },
+        {
+          "id": "history-architecture-medieval-timber-house",
+          "actorId": "evolution-demo-a10",
+          "assetId": "history-architecture-medieval-timber-house",
+          "x": 397,
+          "y": 327,
+          "scale": 0.7182126906700432,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 1128646942
+          }
+        },
+        {
+          "id": "history-architecture-medieval-timber-house",
+          "actorId": "evolution-demo-a11",
+          "assetId": "history-architecture-medieval-timber-house",
+          "x": 261,
+          "y": 421,
+          "scale": 0.7464006416965276,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 1778026647
+          }
+        },
+        {
+          "id": "history-architecture-medieval-timber-house",
+          "actorId": "evolution-demo-a12",
+          "assetId": "history-architecture-medieval-timber-house",
+          "x": 400,
+          "y": 421,
+          "scale": 0.6884879148099572,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 52355243
+          }
+        },
+        {
+          "id": "history-architecture-medieval-market-hall",
+          "actorId": "evolution-demo-a13",
+          "assetId": "history-architecture-medieval-market-hall",
+          "x": 566,
+          "y": 327,
+          "scale": 0.92,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 1057583572
+          }
+        },
+        {
+          "id": "history-architecture-medieval-timber-house",
+          "actorId": "evolution-demo-a14",
+          "assetId": "history-architecture-medieval-timber-house",
+          "x": 697,
+          "y": 327,
+          "scale": 0.7182951955357567,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 557229595
+          }
+        },
+        {
+          "id": "history-architecture-medieval-timber-house",
+          "actorId": "evolution-demo-a15",
+          "assetId": "history-architecture-medieval-timber-house",
+          "x": 565,
+          "y": 421,
+          "scale": 0.6832333815284074,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 40463780
+          }
+        },
+        {
+          "id": "history-architecture-medieval-timber-house",
+          "actorId": "evolution-demo-a16",
+          "assetId": "history-architecture-medieval-timber-house",
+          "x": 699,
+          "y": 421,
+          "scale": 0.6780703134136274,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 1012020399
+          }
+        },
+        {
+          "id": "history-architecture-medieval-stone-gate",
+          "actorId": "evolution-demo-a17",
+          "assetId": "history-architecture-medieval-stone-gate",
+          "x": 700,
+          "y": 500,
+          "scale": 0.48,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "prop-well",
+          "actorId": "evolution-demo-a18",
+          "assetId": "prop-well",
+          "x": 552,
+          "y": 242,
+          "scale": 0.35,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "history-life-stall",
+          "actorId": "evolution-demo-a19",
+          "assetId": "history-life-stall",
+          "x": 295,
+          "y": 359,
+          "scale": 0.43,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "history-life-pottery",
+          "actorId": "evolution-demo-a20",
+          "assetId": "history-life-pottery",
+          "x": 365,
+          "y": 389,
+          "scale": 0.42,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "culture-medieval-person-peasant",
+          "actorId": "evolution-demo-town-person-0",
+          "assetId": "culture-medieval-person-peasant",
+          "x": 230,
+          "y": 265,
+          "scale": 0.32,
+          "animation": "idle",
+          "flip": false,
+          "actions": [
+            {
+              "type": "move",
+              "start": 0,
+              "length": 4,
+              "x": 252,
+              "y": 265
+            }
+          ]
+        },
+        {
+          "id": "culture-medieval-person-peasant",
+          "actorId": "evolution-demo-town-person-1",
+          "assetId": "culture-medieval-person-peasant",
+          "x": 284,
+          "y": 275,
+          "scale": 0.32,
+          "animation": "idle",
+          "flip": false,
+          "actions": [
+            {
+              "type": "move",
+              "start": 0,
+              "length": 4,
+              "x": 306,
+              "y": 275
+            }
+          ]
+        },
+        {
+          "id": "culture-medieval-person-peasant",
+          "actorId": "evolution-demo-town-person-2",
+          "assetId": "culture-medieval-person-peasant",
+          "x": 338,
+          "y": 265,
+          "scale": 0.32,
+          "animation": "idle",
+          "flip": false,
+          "actions": [
+            {
+              "type": "move",
+              "start": 0,
+              "length": 4,
+              "x": 360,
+              "y": 265
+            }
+          ]
+        },
+        {
+          "id": "culture-medieval-person-peasant",
+          "actorId": "evolution-demo-town-person-3",
+          "assetId": "culture-medieval-person-peasant",
+          "x": 392,
+          "y": 275,
+          "scale": 0.32,
+          "animation": "idle",
+          "flip": false,
+          "actions": [
+            {
+              "type": "move",
+              "start": 0,
+              "length": 4,
+              "x": 414,
+              "y": 275
+            }
+          ]
+        },
+        {
+          "id": "culture-medieval-person-peasant",
+          "actorId": "evolution-demo-town-person-4",
+          "assetId": "culture-medieval-person-peasant",
+          "x": 446,
+          "y": 265,
+          "scale": 0.32,
+          "animation": "idle",
+          "flip": false,
+          "actions": [
+            {
+              "type": "move",
+              "start": 0,
+              "length": 4,
+              "x": 468,
+              "y": 265
+            }
+          ]
+        },
+        {
+          "id": "culture-medieval-person-peasant",
+          "actorId": "evolution-demo-town-person-5",
+          "assetId": "culture-medieval-person-peasant",
+          "x": 500,
+          "y": 275,
+          "scale": 0.32,
+          "animation": "idle",
+          "flip": false,
+          "actions": [
+            {
+              "type": "move",
+              "start": 0,
+              "length": 4,
+              "x": 522,
+              "y": 275
+            }
+          ]
+        }
+      ],
+      "worldId": "evolution-demo-town-world",
+      "typography": [
+        {
+          "id": "evolution-title",
+          "type": "label",
+          "text": "Ciudad preindustrial · 1450 d. C.",
+          "space": "screen",
+          "x": 480,
+          "y": 23,
+          "dx": 0,
+          "dy": -80,
+          "size": 20,
+          "rotation": 0,
+          "color": "#f5e9d0",
+          "background": "#263b40",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 4,
+          "fade": 0
+        },
+        {
+          "id": "evolution-limit",
+          "type": "label",
+          "text": "Asentamiento ficticio · fechas ilustrativas · 26 capas",
+          "space": "screen",
+          "x": 480,
+          "y": 525,
+          "dx": 0,
+          "dy": -80,
+          "size": 12,
+          "rotation": 0,
+          "color": "#f5e9d0",
+          "background": "#263b40",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 4,
+          "fade": 0
+        },
+        {
+          "id": "evolution-river",
+          "type": "label",
+          "text": "Río permanente",
+          "space": "screen",
+          "x": 869,
+          "y": 190,
+          "dx": 0,
+          "dy": -80,
+          "size": 13,
+          "rotation": 0,
+          "color": "#f5e9d0",
+          "background": "#263b40",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 4,
+          "fade": 0
+        },
+        {
+          "id": "evolution-stage",
+          "type": "label",
+          "text": "Distritos, plaza y murallas",
+          "space": "screen",
+          "x": 480,
+          "y": 310,
+          "dx": 0,
+          "dy": -80,
+          "size": 14,
+          "rotation": 0,
+          "color": "#f5e9d0",
+          "background": "#263b40",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 4,
+          "fade": 0
+        }
+      ],
+      "academic": {
+        "discipline": "history",
+        "mode": "illustration",
+        "objective": "Comparar permanencias, nuevas construcciones y cambios de uso del suelo entre tres estados narrativos.",
+        "provenance": "Recursos originales y composición sintética de Open Draw Vault.",
+        "topic": "Evolución de un asentamiento ficticio",
+        "limits": "Fechas, crecimiento y asentamiento inventados; no es una reconstrucción histórica ni un modelo de población. Los cambios son decisiones editoriales, no una simulación causal. Coordenadas y tamaños ilustrativos.",
+        "sources": [
+          {
+            "kind": "synthetic",
+            "title": "Secuencia urbana ficticia"
+          }
+        ]
+      },
+      "evolutionContext": {
+        "settlementId": "evolution-demo",
+        "stage": "town",
+        "date": {
+          "year": 1450,
+          "era": "CE"
+        },
+        "mode": "synthetic"
+      },
+      "spatial": {
+        "view": "top",
+        "yaw": 0,
+        "terrain": {
+          "features": [
+            {
+              "id": "river",
+              "type": "river",
+              "points": [
+                {
+                  "x": 865,
+                  "y": 0
+                },
+                {
+                  "x": 870,
+                  "y": 130
+                },
+                {
+                  "x": 857,
+                  "y": 270
+                },
+                {
+                  "x": 876,
+                  "y": 410
+                },
+                {
+                  "x": 865,
+                  "y": 540
+                }
+              ],
+              "color": "#71a5b1",
+              "width": 78
+            },
+            {
+              "id": "farm-0",
+              "type": "field",
+              "points": [
+                {
+                  "x": 25,
+                  "y": 46
+                },
+                {
+                  "x": 85,
+                  "y": 46
+                },
+                {
+                  "x": 85,
+                  "y": 171
+                },
+                {
+                  "x": 25,
+                  "y": 171
+                }
+              ],
+              "color": "#b3b476",
+              "width": 1
+            },
+            {
+              "id": "farm-1",
+              "type": "field",
+              "points": [
+                {
+                  "x": 97,
+                  "y": 46
+                },
+                {
+                  "x": 157,
+                  "y": 46
+                },
+                {
+                  "x": 157,
+                  "y": 171
+                },
+                {
+                  "x": 97,
+                  "y": 171
+                }
+              ],
+              "color": "#b3b476",
+              "width": 1
+            },
+            {
+              "id": "farm-2",
+              "type": "field",
+              "points": [
+                {
+                  "x": 25,
+                  "y": 366
+                },
+                {
+                  "x": 85,
+                  "y": 366
+                },
+                {
+                  "x": 85,
+                  "y": 491
+                },
+                {
+                  "x": 25,
+                  "y": 491
+                }
+              ],
+              "color": "#b3b476",
+              "width": 1
+            },
+            {
+              "id": "farm-3",
+              "type": "field",
+              "points": [
+                {
+                  "x": 97,
+                  "y": 366
+                },
+                {
+                  "x": 157,
+                  "y": 366
+                },
+                {
+                  "x": 157,
+                  "y": 491
+                },
+                {
+                  "x": 97,
+                  "y": 491
+                }
+              ],
+              "color": "#b3b476",
+              "width": 1
+            },
+            {
+              "id": "homes",
+              "type": "urban",
+              "points": [
+                {
+                  "x": 198,
+                  "y": 83
+                },
+                {
+                  "x": 462,
+                  "y": 83
+                },
+                {
+                  "x": 462,
+                  "y": 249
+                },
+                {
+                  "x": 198,
+                  "y": 249
+                }
+              ],
+              "color": "#b7ad95",
+              "width": 1
+            },
+            {
+              "id": "sacred",
+              "type": "urban",
+              "points": [
+                {
+                  "x": 498,
+                  "y": 83
+                },
+                {
+                  "x": 762,
+                  "y": 83
+                },
+                {
+                  "x": 762,
+                  "y": 249
+                },
+                {
+                  "x": 498,
+                  "y": 249
+                }
+              ],
+              "color": "#c7b692",
+              "width": 1
+            },
+            {
+              "id": "market",
+              "type": "urban",
+              "points": [
+                {
+                  "x": 198,
+                  "y": 291
+                },
+                {
+                  "x": 462,
+                  "y": 291
+                },
+                {
+                  "x": 462,
+                  "y": 457
+                },
+                {
+                  "x": 198,
+                  "y": 457
+                }
+              ],
+              "color": "#bca58a",
+              "width": 1
+            },
+            {
+              "id": "civic",
+              "type": "urban",
+              "points": [
+                {
+                  "x": 498,
+                  "y": 291
+                },
+                {
+                  "x": 762,
+                  "y": 291
+                },
+                {
+                  "x": 762,
+                  "y": 457
+                },
+                {
+                  "x": 498,
+                  "y": 457
+                }
+              ],
+              "color": "#b4b19a",
+              "width": 1
+            },
+            {
+              "id": "central-plaza",
+              "type": "plaza",
+              "points": [
+                {
+                  "x": 425,
+                  "y": 220
+                },
+                {
+                  "x": 535,
+                  "y": 220
+                },
+                {
+                  "x": 535,
+                  "y": 320
+                },
+                {
+                  "x": 425,
+                  "y": 320
+                }
+              ],
+              "color": "#d9ccad",
+              "width": 1
+            },
+            {
+              "id": "main-east-west",
+              "type": "road",
+              "points": [
+                {
+                  "x": 25,
+                  "y": 270
+                },
+                {
+                  "x": 805,
+                  "y": 270
+                }
+              ],
+              "color": "#e2cfa8",
+              "width": 30
+            },
+            {
+              "id": "main-north-south",
+              "type": "road",
+              "points": [
+                {
+                  "x": 480,
+                  "y": 25
+                },
+                {
+                  "x": 480,
+                  "y": 515
+                }
+              ],
+              "color": "#e2cfa8",
+              "width": 30
+            },
+            {
+              "id": "lane-0",
+              "type": "road",
+              "points": [
+                {
+                  "x": 210,
+                  "y": 166
+                },
+                {
+                  "x": 750,
+                  "y": 166
+                }
+              ],
+              "color": "#dfcba8",
+              "width": 14
+            },
+            {
+              "id": "lane-1",
+              "type": "road",
+              "points": [
+                {
+                  "x": 210,
+                  "y": 374
+                },
+                {
+                  "x": 750,
+                  "y": 374
+                }
+              ],
+              "color": "#dfcba8",
+              "width": 14
+            },
+            {
+              "id": "river-bridge",
+              "type": "road",
+              "points": [
+                {
+                  "x": 805,
+                  "y": 270
+                },
+                {
+                  "x": 940,
+                  "y": 270
+                }
+              ],
+              "color": "#c6ab81",
+              "width": 32,
+              "crossing": true
+            },
+            {
+              "id": "wall-0",
+              "type": "wall",
+              "points": [
+                {
+                  "x": 180,
+                  "y": 244
+                },
+                {
+                  "x": 180,
+                  "y": 75
+                },
+                {
+                  "x": 454,
+                  "y": 75
+                }
+              ],
+              "color": "#807969",
+              "width": 14
+            },
+            {
+              "id": "wall-1",
+              "type": "wall",
+              "points": [
+                {
+                  "x": 506,
+                  "y": 75
+                },
+                {
+                  "x": 780,
+                  "y": 75
+                },
+                {
+                  "x": 780,
+                  "y": 244
+                }
+              ],
+              "color": "#807969",
+              "width": 14
+            },
+            {
+              "id": "wall-2",
+              "type": "wall",
+              "points": [
+                {
+                  "x": 780,
+                  "y": 296
+                },
+                {
+                  "x": 780,
+                  "y": 457
+                },
+                {
+                  "x": 506,
+                  "y": 457
+                }
+              ],
+              "color": "#807969",
+              "width": 14
+            },
+            {
+              "id": "wall-3",
+              "type": "wall",
+              "points": [
+                {
+                  "x": 454,
+                  "y": 457
+                },
+                {
+                  "x": 180,
+                  "y": 457
+                },
+                {
+                  "x": 180,
+                  "y": 296
+                }
+              ],
+              "color": "#807969",
+              "width": 14
+            }
+          ],
+          "baseColor": "#9db18a"
+        }
+      },
+      "atmosphere": false,
+      "lighting": 0,
+      "transition": {
+        "type": "dissolve",
+        "duration": 0.65
+      }
+    },
+    {
+      "sceneId": "evolution-demo-industry",
+      "narration": "",
+      "name": "Ciudad industrial · 1850 d. C.",
+      "duration": 4,
+      "background": "culture-medieval",
+      "animals": [
+        {
+          "id": "history-architecture-medieval-timber-house",
+          "actorId": "evolution-demo-a1",
+          "assetId": "history-architecture-medieval-timber-house",
+          "x": 262,
+          "y": 119,
+          "scale": 0.6930049531394616,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 424640239
+          }
+        },
+        {
+          "id": "history-architecture-medieval-timber-house",
+          "actorId": "evolution-demo-a2",
+          "assetId": "history-architecture-medieval-timber-house",
+          "x": 391,
+          "y": 119,
+          "scale": 0.7470783847849817,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 1401641396
+          }
+        },
+        {
+          "id": "history-architecture-medieval-timber-house",
+          "actorId": "evolution-demo-a3",
+          "assetId": "history-architecture-medieval-timber-house",
+          "x": 264,
+          "y": 213,
+          "scale": 0.7106244358466939,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 1792953678
+          }
+        },
+        {
+          "id": "history-architecture-medieval-timber-house",
+          "actorId": "evolution-demo-a4",
+          "assetId": "history-architecture-medieval-timber-house",
+          "x": 399,
+          "y": 213,
+          "scale": 0.6865683667827398,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 819609615
+          }
+        },
+        {
+          "id": "history-architecture-medieval-church",
+          "actorId": "evolution-demo-a5",
+          "assetId": "history-architecture-medieval-church",
+          "x": 560,
+          "y": 119,
+          "scale": 0.92,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 1493325219
+          }
+        },
+        {
+          "id": "history-architecture-medieval-market-hall",
+          "actorId": "evolution-demo-a9",
+          "assetId": "history-architecture-medieval-market-hall",
+          "x": 260,
+          "y": 327,
+          "scale": 0.92,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 1244211483
+          }
+        },
+        {
+          "id": "prop-well",
+          "actorId": "evolution-demo-a18",
+          "assetId": "prop-well",
+          "x": 552,
+          "y": 242,
+          "scale": 0.35,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "history-industrial-mill",
+          "actorId": "evolution-demo-industrial-mill",
+          "assetId": "history-industrial-mill",
+          "x": 570,
+          "y": 335,
+          "scale": 0.9,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "history-industrial-mill",
+          "actorId": "evolution-demo-industrial-mill2",
+          "assetId": "history-industrial-mill",
+          "x": 700,
+          "y": 335,
+          "scale": 0.85,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "history-industrial-housing",
+          "actorId": "evolution-demo-industrial-housing",
+          "assetId": "history-industrial-housing",
+          "x": 265,
+          "y": 425,
+          "scale": 0.73,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "history-industrial-housing",
+          "actorId": "evolution-demo-industrial-housing2",
+          "assetId": "history-industrial-housing",
+          "x": 395,
+          "y": 425,
+          "scale": 0.73,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "history-industrial-station",
+          "actorId": "evolution-demo-industrial-station",
+          "assetId": "history-industrial-station",
+          "x": 570,
+          "y": 445,
+          "scale": 0.72,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "history-industrial-warehouse",
+          "actorId": "evolution-demo-industrial-warehouse",
+          "assetId": "history-industrial-warehouse",
+          "x": 700,
+          "y": 445,
+          "scale": 0.7,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "history-industrial-locomotive",
+          "actorId": "evolution-demo-train-0",
+          "assetId": "history-industrial-locomotive",
+          "x": 340,
+          "y": 505,
+          "scale": 0.72,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "heading": "east"
+          },
+          "actions": [
+            {
+              "type": "move",
+              "start": 0,
+              "length": 4,
+              "x": 680,
+              "y": 505
+            }
+          ]
+        },
+        {
+          "id": "history-industrial-wagon",
+          "actorId": "evolution-demo-train-1",
+          "assetId": "history-industrial-wagon",
+          "x": 230,
+          "y": 505,
+          "scale": 0.72,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "heading": "east"
+          },
+          "actions": [
+            {
+              "type": "move",
+              "start": 0,
+              "length": 4,
+              "x": 570,
+              "y": 505
+            }
+          ]
+        },
+        {
+          "id": "person-custom-worker",
+          "actorId": "evolution-demo-industry-person-0",
+          "assetId": "person-custom-worker",
+          "x": 230,
+          "y": 265,
+          "scale": 0.32,
+          "animation": "idle",
+          "flip": false,
+          "actions": [
+            {
+              "type": "move",
+              "start": 0,
+              "length": 4,
+              "x": 252,
+              "y": 265
+            }
+          ]
+        },
+        {
+          "id": "person-custom-worker",
+          "actorId": "evolution-demo-industry-person-1",
+          "assetId": "person-custom-worker",
+          "x": 284,
+          "y": 275,
+          "scale": 0.32,
+          "animation": "idle",
+          "flip": false,
+          "actions": [
+            {
+              "type": "move",
+              "start": 0,
+              "length": 4,
+              "x": 306,
+              "y": 275
+            }
+          ]
+        },
+        {
+          "id": "person-custom-worker",
+          "actorId": "evolution-demo-industry-person-2",
+          "assetId": "person-custom-worker",
+          "x": 338,
+          "y": 265,
+          "scale": 0.32,
+          "animation": "idle",
+          "flip": false,
+          "actions": [
+            {
+              "type": "move",
+              "start": 0,
+              "length": 4,
+              "x": 360,
+              "y": 265
+            }
+          ]
+        },
+        {
+          "id": "person-custom-worker",
+          "actorId": "evolution-demo-industry-person-3",
+          "assetId": "person-custom-worker",
+          "x": 392,
+          "y": 275,
+          "scale": 0.32,
+          "animation": "idle",
+          "flip": false,
+          "actions": [
+            {
+              "type": "move",
+              "start": 0,
+              "length": 4,
+              "x": 414,
+              "y": 275
+            }
+          ]
+        },
+        {
+          "id": "person-custom-worker",
+          "actorId": "evolution-demo-industry-person-4",
+          "assetId": "person-custom-worker",
+          "x": 446,
+          "y": 265,
+          "scale": 0.32,
+          "animation": "idle",
+          "flip": false,
+          "actions": [
+            {
+              "type": "move",
+              "start": 0,
+              "length": 4,
+              "x": 468,
+              "y": 265
+            }
+          ]
+        },
+        {
+          "id": "person-custom-worker",
+          "actorId": "evolution-demo-industry-person-5",
+          "assetId": "person-custom-worker",
+          "x": 500,
+          "y": 275,
+          "scale": 0.32,
+          "animation": "idle",
+          "flip": false,
+          "actions": [
+            {
+              "type": "move",
+              "start": 0,
+              "length": 4,
+              "x": 522,
+              "y": 275
+            }
+          ]
+        },
+        {
+          "id": "person-custom-worker",
+          "actorId": "evolution-demo-industry-person-6",
+          "assetId": "person-custom-worker",
+          "x": 554,
+          "y": 265,
+          "scale": 0.32,
+          "animation": "idle",
+          "flip": false,
+          "actions": [
+            {
+              "type": "move",
+              "start": 0,
+              "length": 4,
+              "x": 576,
+              "y": 265
+            }
+          ]
+        },
+        {
+          "id": "person-custom-worker",
+          "actorId": "evolution-demo-industry-person-7",
+          "assetId": "person-custom-worker",
+          "x": 608,
+          "y": 275,
+          "scale": 0.32,
+          "animation": "idle",
+          "flip": false,
+          "actions": [
+            {
+              "type": "move",
+              "start": 0,
+              "length": 4,
+              "x": 630,
+              "y": 275
+            }
+          ]
+        }
+      ],
+      "worldId": "evolution-demo-industry-world",
+      "typography": [
+        {
+          "id": "evolution-title",
+          "type": "label",
+          "text": "Ciudad industrial · 1850 d. C.",
+          "space": "screen",
+          "x": 480,
+          "y": 23,
+          "dx": 0,
+          "dy": -80,
+          "size": 20,
+          "rotation": 0,
+          "color": "#f5e9d0",
+          "background": "#263b40",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 4,
+          "fade": 0
+        },
+        {
+          "id": "evolution-limit",
+          "type": "label",
+          "text": "Asentamiento ficticio · fechas ilustrativas · 23 capas",
+          "space": "screen",
+          "x": 480,
+          "y": 525,
+          "dx": 0,
+          "dy": -80,
+          "size": 12,
+          "rotation": 0,
+          "color": "#f5e9d0",
+          "background": "#263b40",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 4,
+          "fade": 0
+        },
+        {
+          "id": "evolution-river",
+          "type": "label",
+          "text": "Río permanente",
+          "space": "screen",
+          "x": 869,
+          "y": 190,
+          "dx": 0,
+          "dy": -80,
+          "size": 13,
+          "rotation": 0,
+          "color": "#f5e9d0",
+          "background": "#263b40",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 4,
+          "fade": 0
+        },
+        {
+          "id": "evolution-stage",
+          "type": "label",
+          "text": "Producción y ferrocarril",
+          "space": "screen",
+          "x": 480,
+          "y": 310,
+          "dx": 0,
+          "dy": -80,
+          "size": 14,
+          "rotation": 0,
+          "color": "#f5e9d0",
+          "background": "#263b40",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 4,
+          "fade": 0
+        }
+      ],
+      "academic": {
+        "discipline": "history",
+        "mode": "illustration",
+        "objective": "Comparar permanencias, nuevas construcciones y cambios de uso del suelo entre tres estados narrativos.",
+        "provenance": "Recursos originales y composición sintética de Open Draw Vault.",
+        "topic": "Evolución de un asentamiento ficticio",
+        "limits": "Fechas, crecimiento y asentamiento inventados; no es una reconstrucción histórica ni un modelo de población. Los cambios son decisiones editoriales, no una simulación causal. Coordenadas y tamaños ilustrativos.",
+        "sources": [
+          {
+            "kind": "synthetic",
+            "title": "Secuencia urbana ficticia"
+          }
+        ]
+      },
+      "evolutionContext": {
+        "settlementId": "evolution-demo",
+        "stage": "industry",
+        "date": {
+          "year": 1850,
+          "era": "CE"
+        },
+        "mode": "synthetic"
+      },
+      "spatial": {
+        "view": "top",
+        "yaw": 0,
+        "terrain": {
+          "features": [
+            {
+              "id": "river",
+              "type": "river",
+              "points": [
+                {
+                  "x": 865,
+                  "y": 0
+                },
+                {
+                  "x": 870,
+                  "y": 130
+                },
+                {
+                  "x": 857,
+                  "y": 270
+                },
+                {
+                  "x": 876,
+                  "y": 410
+                },
+                {
+                  "x": 865,
+                  "y": 540
+                }
+              ],
+              "color": "#71a5b1",
+              "width": 78
+            },
+            {
+              "id": "farm-0",
+              "type": "field",
+              "points": [
+                {
+                  "x": 25,
+                  "y": 46
+                },
+                {
+                  "x": 85,
+                  "y": 46
+                },
+                {
+                  "x": 85,
+                  "y": 171
+                },
+                {
+                  "x": 25,
+                  "y": 171
+                }
+              ],
+              "color": "#b3b476",
+              "width": 1
+            },
+            {
+              "id": "farm-1",
+              "type": "field",
+              "points": [
+                {
+                  "x": 97,
+                  "y": 46
+                },
+                {
+                  "x": 157,
+                  "y": 46
+                },
+                {
+                  "x": 157,
+                  "y": 171
+                },
+                {
+                  "x": 97,
+                  "y": 171
+                }
+              ],
+              "color": "#b3b476",
+              "width": 1
+            },
+            {
+              "id": "farm-2",
+              "type": "field",
+              "points": [
+                {
+                  "x": 25,
+                  "y": 366
+                },
+                {
+                  "x": 85,
+                  "y": 366
+                },
+                {
+                  "x": 85,
+                  "y": 491
+                },
+                {
+                  "x": 25,
+                  "y": 491
+                }
+              ],
+              "color": "#b3b476",
+              "width": 1
+            },
+            {
+              "id": "homes",
+              "type": "urban",
+              "points": [
+                {
+                  "x": 198,
+                  "y": 83
+                },
+                {
+                  "x": 462,
+                  "y": 83
+                },
+                {
+                  "x": 462,
+                  "y": 249
+                },
+                {
+                  "x": 198,
+                  "y": 249
+                }
+              ],
+              "color": "#b7ad95",
+              "width": 1
+            },
+            {
+              "id": "sacred",
+              "type": "urban",
+              "points": [
+                {
+                  "x": 498,
+                  "y": 83
+                },
+                {
+                  "x": 762,
+                  "y": 83
+                },
+                {
+                  "x": 762,
+                  "y": 249
+                },
+                {
+                  "x": 498,
+                  "y": 249
+                }
+              ],
+              "color": "#c7b692",
+              "width": 1
+            },
+            {
+              "id": "market",
+              "type": "urban",
+              "points": [
+                {
+                  "x": 198,
+                  "y": 291
+                },
+                {
+                  "x": 462,
+                  "y": 291
+                },
+                {
+                  "x": 462,
+                  "y": 457
+                },
+                {
+                  "x": 198,
+                  "y": 457
+                }
+              ],
+              "color": "#bca58a",
+              "width": 1
+            },
+            {
+              "id": "civic",
+              "type": "urban",
+              "points": [
+                {
+                  "x": 498,
+                  "y": 291
+                },
+                {
+                  "x": 762,
+                  "y": 291
+                },
+                {
+                  "x": 762,
+                  "y": 457
+                },
+                {
+                  "x": 498,
+                  "y": 457
+                }
+              ],
+              "color": "#b4b19a",
+              "width": 1
+            },
+            {
+              "id": "central-plaza",
+              "type": "plaza",
+              "points": [
+                {
+                  "x": 425,
+                  "y": 220
+                },
+                {
+                  "x": 535,
+                  "y": 220
+                },
+                {
+                  "x": 535,
+                  "y": 320
+                },
+                {
+                  "x": 425,
+                  "y": 320
+                }
+              ],
+              "color": "#d9ccad",
+              "width": 1
+            },
+            {
+              "id": "main-east-west",
+              "type": "road",
+              "points": [
+                {
+                  "x": 25,
+                  "y": 270
+                },
+                {
+                  "x": 805,
+                  "y": 270
+                }
+              ],
+              "color": "#e2cfa8",
+              "width": 38
+            },
+            {
+              "id": "main-north-south",
+              "type": "road",
+              "points": [
+                {
+                  "x": 480,
+                  "y": 25
+                },
+                {
+                  "x": 480,
+                  "y": 515
+                }
+              ],
+              "color": "#e2cfa8",
+              "width": 30
+            },
+            {
+              "id": "lane-0",
+              "type": "road",
+              "points": [
+                {
+                  "x": 210,
+                  "y": 166
+                },
+                {
+                  "x": 750,
+                  "y": 166
+                }
+              ],
+              "color": "#dfcba8",
+              "width": 14
+            },
+            {
+              "id": "lane-1",
+              "type": "road",
+              "points": [
+                {
+                  "x": 210,
+                  "y": 374
+                },
+                {
+                  "x": 750,
+                  "y": 374
+                }
+              ],
+              "color": "#dfcba8",
+              "width": 14
+            },
+            {
+              "id": "river-bridge",
+              "type": "road",
+              "points": [
+                {
+                  "x": 805,
+                  "y": 270
+                },
+                {
+                  "x": 940,
+                  "y": 270
+                }
+              ],
+              "color": "#c6ab81",
+              "width": 32,
+              "crossing": true
+            },
+            {
+              "id": "industrial-zone",
+              "type": "urban",
+              "points": [
+                {
+                  "x": 505,
+                  "y": 300
+                },
+                {
+                  "x": 750,
+                  "y": 300
+                },
+                {
+                  "x": 750,
+                  "y": 445
+                },
+                {
+                  "x": 505,
+                  "y": 445
+                }
+              ],
+              "color": "#b49c86",
+              "width": 1
+            },
+            {
+              "id": "rail-main",
+              "type": "rail",
+              "points": [
+                {
+                  "x": 180,
+                  "y": 505
+                },
+                {
+                  "x": 805,
+                  "y": 505
+                }
+              ],
+              "color": "#a99a85",
+              "width": 26
+            }
+          ],
+          "baseColor": "#9db18a"
+        }
+      },
+      "atmosphere": false,
+      "lighting": 0
+    }
+  ],
+  "worlds": [
+    {
+      "id": "evolution-demo-village-world",
+      "name": "Aldea agrícola · 1100 d. C.",
+      "background": "culture-medieval",
+      "terrain": {
+        "features": [
+          {
+            "id": "river",
+            "type": "river",
+            "points": [
+              {
+                "x": 865,
+                "y": 0
+              },
+              {
+                "x": 870,
+                "y": 130
+              },
+              {
+                "x": 857,
+                "y": 270
+              },
+              {
+                "x": 876,
+                "y": 410
+              },
+              {
+                "x": 865,
+                "y": 540
+              }
+            ],
+            "color": "#71a5b1",
+            "width": 78
+          },
+          {
+            "id": "farm-0",
+            "type": "field",
+            "points": [
+              {
+                "x": 25,
+                "y": 46
+              },
+              {
+                "x": 85,
+                "y": 46
+              },
+              {
+                "x": 85,
+                "y": 171
+              },
+              {
+                "x": 25,
+                "y": 171
+              }
+            ],
+            "color": "#b3b476",
+            "width": 1
+          },
+          {
+            "id": "farm-1",
+            "type": "field",
+            "points": [
+              {
+                "x": 97,
+                "y": 46
+              },
+              {
+                "x": 157,
+                "y": 46
+              },
+              {
+                "x": 157,
+                "y": 171
+              },
+              {
+                "x": 97,
+                "y": 171
+              }
+            ],
+            "color": "#b3b476",
+            "width": 1
+          },
+          {
+            "id": "farm-2",
+            "type": "field",
+            "points": [
+              {
+                "x": 25,
+                "y": 366
+              },
+              {
+                "x": 85,
+                "y": 366
+              },
+              {
+                "x": 85,
+                "y": 491
+              },
+              {
+                "x": 25,
+                "y": 491
+              }
+            ],
+            "color": "#b3b476",
+            "width": 1
+          },
+          {
+            "id": "farm-3",
+            "type": "field",
+            "points": [
+              {
+                "x": 97,
+                "y": 366
+              },
+              {
+                "x": 157,
+                "y": 366
+              },
+              {
+                "x": 157,
+                "y": 491
+              },
+              {
+                "x": 97,
+                "y": 491
+              }
+            ],
+            "color": "#b3b476",
+            "width": 1
+          },
+          {
+            "id": "homes",
+            "type": "urban",
+            "points": [
+              {
+                "x": 198,
+                "y": 83
+              },
+              {
+                "x": 462,
+                "y": 83
+              },
+              {
+                "x": 462,
+                "y": 249
+              },
+              {
+                "x": 198,
+                "y": 249
+              }
+            ],
+            "color": "#b7ad95",
+            "width": 1
+          },
+          {
+            "id": "main-east-west",
+            "type": "road",
+            "points": [
+              {
+                "x": 25,
+                "y": 270
+              },
+              {
+                "x": 805,
+                "y": 270
+              }
+            ],
+            "color": "#e2cfa8",
+            "width": 14
+          },
+          {
+            "id": "village-field",
+            "type": "field",
+            "points": [
+              {
+                "x": 535,
+                "y": 95
+              },
+              {
+                "x": 745,
+                "y": 95
+              },
+              {
+                "x": 745,
+                "y": 220
+              },
+              {
+                "x": 535,
+                "y": 220
+              }
+            ],
+            "color": "#aab477",
+            "width": 1
+          }
+        ],
+        "baseColor": "#9db18a"
+      }
+    },
+    {
+      "id": "evolution-demo-town-world",
+      "name": "Ciudad preindustrial · 1450 d. C.",
+      "background": "culture-medieval",
+      "terrain": {
+        "features": [
+          {
+            "id": "river",
+            "type": "river",
+            "points": [
+              {
+                "x": 865,
+                "y": 0
+              },
+              {
+                "x": 870,
+                "y": 130
+              },
+              {
+                "x": 857,
+                "y": 270
+              },
+              {
+                "x": 876,
+                "y": 410
+              },
+              {
+                "x": 865,
+                "y": 540
+              }
+            ],
+            "color": "#71a5b1",
+            "width": 78
+          },
+          {
+            "id": "farm-0",
+            "type": "field",
+            "points": [
+              {
+                "x": 25,
+                "y": 46
+              },
+              {
+                "x": 85,
+                "y": 46
+              },
+              {
+                "x": 85,
+                "y": 171
+              },
+              {
+                "x": 25,
+                "y": 171
+              }
+            ],
+            "color": "#b3b476",
+            "width": 1
+          },
+          {
+            "id": "farm-1",
+            "type": "field",
+            "points": [
+              {
+                "x": 97,
+                "y": 46
+              },
+              {
+                "x": 157,
+                "y": 46
+              },
+              {
+                "x": 157,
+                "y": 171
+              },
+              {
+                "x": 97,
+                "y": 171
+              }
+            ],
+            "color": "#b3b476",
+            "width": 1
+          },
+          {
+            "id": "farm-2",
+            "type": "field",
+            "points": [
+              {
+                "x": 25,
+                "y": 366
+              },
+              {
+                "x": 85,
+                "y": 366
+              },
+              {
+                "x": 85,
+                "y": 491
+              },
+              {
+                "x": 25,
+                "y": 491
+              }
+            ],
+            "color": "#b3b476",
+            "width": 1
+          },
+          {
+            "id": "farm-3",
+            "type": "field",
+            "points": [
+              {
+                "x": 97,
+                "y": 366
+              },
+              {
+                "x": 157,
+                "y": 366
+              },
+              {
+                "x": 157,
+                "y": 491
+              },
+              {
+                "x": 97,
+                "y": 491
+              }
+            ],
+            "color": "#b3b476",
+            "width": 1
+          },
+          {
+            "id": "homes",
+            "type": "urban",
+            "points": [
+              {
+                "x": 198,
+                "y": 83
+              },
+              {
+                "x": 462,
+                "y": 83
+              },
+              {
+                "x": 462,
+                "y": 249
+              },
+              {
+                "x": 198,
+                "y": 249
+              }
+            ],
+            "color": "#b7ad95",
+            "width": 1
+          },
+          {
+            "id": "sacred",
+            "type": "urban",
+            "points": [
+              {
+                "x": 498,
+                "y": 83
+              },
+              {
+                "x": 762,
+                "y": 83
+              },
+              {
+                "x": 762,
+                "y": 249
+              },
+              {
+                "x": 498,
+                "y": 249
+              }
+            ],
+            "color": "#c7b692",
+            "width": 1
+          },
+          {
+            "id": "market",
+            "type": "urban",
+            "points": [
+              {
+                "x": 198,
+                "y": 291
+              },
+              {
+                "x": 462,
+                "y": 291
+              },
+              {
+                "x": 462,
+                "y": 457
+              },
+              {
+                "x": 198,
+                "y": 457
+              }
+            ],
+            "color": "#bca58a",
+            "width": 1
+          },
+          {
+            "id": "civic",
+            "type": "urban",
+            "points": [
+              {
+                "x": 498,
+                "y": 291
+              },
+              {
+                "x": 762,
+                "y": 291
+              },
+              {
+                "x": 762,
+                "y": 457
+              },
+              {
+                "x": 498,
+                "y": 457
+              }
+            ],
+            "color": "#b4b19a",
+            "width": 1
+          },
+          {
+            "id": "central-plaza",
+            "type": "plaza",
+            "points": [
+              {
+                "x": 425,
+                "y": 220
+              },
+              {
+                "x": 535,
+                "y": 220
+              },
+              {
+                "x": 535,
+                "y": 320
+              },
+              {
+                "x": 425,
+                "y": 320
+              }
+            ],
+            "color": "#d9ccad",
+            "width": 1
+          },
+          {
+            "id": "main-east-west",
+            "type": "road",
+            "points": [
+              {
+                "x": 25,
+                "y": 270
+              },
+              {
+                "x": 805,
+                "y": 270
+              }
+            ],
+            "color": "#e2cfa8",
+            "width": 30
+          },
+          {
+            "id": "main-north-south",
+            "type": "road",
+            "points": [
+              {
+                "x": 480,
+                "y": 25
+              },
+              {
+                "x": 480,
+                "y": 515
+              }
+            ],
+            "color": "#e2cfa8",
+            "width": 30
+          },
+          {
+            "id": "lane-0",
+            "type": "road",
+            "points": [
+              {
+                "x": 210,
+                "y": 166
+              },
+              {
+                "x": 750,
+                "y": 166
+              }
+            ],
+            "color": "#dfcba8",
+            "width": 14
+          },
+          {
+            "id": "lane-1",
+            "type": "road",
+            "points": [
+              {
+                "x": 210,
+                "y": 374
+              },
+              {
+                "x": 750,
+                "y": 374
+              }
+            ],
+            "color": "#dfcba8",
+            "width": 14
+          },
+          {
+            "id": "river-bridge",
+            "type": "road",
+            "points": [
+              {
+                "x": 805,
+                "y": 270
+              },
+              {
+                "x": 940,
+                "y": 270
+              }
+            ],
+            "color": "#c6ab81",
+            "width": 32,
+            "crossing": true
+          },
+          {
+            "id": "wall-0",
+            "type": "wall",
+            "points": [
+              {
+                "x": 180,
+                "y": 244
+              },
+              {
+                "x": 180,
+                "y": 75
+              },
+              {
+                "x": 454,
+                "y": 75
+              }
+            ],
+            "color": "#807969",
+            "width": 14
+          },
+          {
+            "id": "wall-1",
+            "type": "wall",
+            "points": [
+              {
+                "x": 506,
+                "y": 75
+              },
+              {
+                "x": 780,
+                "y": 75
+              },
+              {
+                "x": 780,
+                "y": 244
+              }
+            ],
+            "color": "#807969",
+            "width": 14
+          },
+          {
+            "id": "wall-2",
+            "type": "wall",
+            "points": [
+              {
+                "x": 780,
+                "y": 296
+              },
+              {
+                "x": 780,
+                "y": 457
+              },
+              {
+                "x": 506,
+                "y": 457
+              }
+            ],
+            "color": "#807969",
+            "width": 14
+          },
+          {
+            "id": "wall-3",
+            "type": "wall",
+            "points": [
+              {
+                "x": 454,
+                "y": 457
+              },
+              {
+                "x": 180,
+                "y": 457
+              },
+              {
+                "x": 180,
+                "y": 296
+              }
+            ],
+            "color": "#807969",
+            "width": 14
+          }
+        ],
+        "baseColor": "#9db18a"
+      }
+    },
+    {
+      "id": "evolution-demo-industry-world",
+      "name": "Ciudad industrial · 1850 d. C.",
+      "background": "culture-medieval",
+      "terrain": {
+        "features": [
+          {
+            "id": "river",
+            "type": "river",
+            "points": [
+              {
+                "x": 865,
+                "y": 0
+              },
+              {
+                "x": 870,
+                "y": 130
+              },
+              {
+                "x": 857,
+                "y": 270
+              },
+              {
+                "x": 876,
+                "y": 410
+              },
+              {
+                "x": 865,
+                "y": 540
+              }
+            ],
+            "color": "#71a5b1",
+            "width": 78
+          },
+          {
+            "id": "farm-0",
+            "type": "field",
+            "points": [
+              {
+                "x": 25,
+                "y": 46
+              },
+              {
+                "x": 85,
+                "y": 46
+              },
+              {
+                "x": 85,
+                "y": 171
+              },
+              {
+                "x": 25,
+                "y": 171
+              }
+            ],
+            "color": "#b3b476",
+            "width": 1
+          },
+          {
+            "id": "farm-1",
+            "type": "field",
+            "points": [
+              {
+                "x": 97,
+                "y": 46
+              },
+              {
+                "x": 157,
+                "y": 46
+              },
+              {
+                "x": 157,
+                "y": 171
+              },
+              {
+                "x": 97,
+                "y": 171
+              }
+            ],
+            "color": "#b3b476",
+            "width": 1
+          },
+          {
+            "id": "farm-2",
+            "type": "field",
+            "points": [
+              {
+                "x": 25,
+                "y": 366
+              },
+              {
+                "x": 85,
+                "y": 366
+              },
+              {
+                "x": 85,
+                "y": 491
+              },
+              {
+                "x": 25,
+                "y": 491
+              }
+            ],
+            "color": "#b3b476",
+            "width": 1
+          },
+          {
+            "id": "homes",
+            "type": "urban",
+            "points": [
+              {
+                "x": 198,
+                "y": 83
+              },
+              {
+                "x": 462,
+                "y": 83
+              },
+              {
+                "x": 462,
+                "y": 249
+              },
+              {
+                "x": 198,
+                "y": 249
+              }
+            ],
+            "color": "#b7ad95",
+            "width": 1
+          },
+          {
+            "id": "sacred",
+            "type": "urban",
+            "points": [
+              {
+                "x": 498,
+                "y": 83
+              },
+              {
+                "x": 762,
+                "y": 83
+              },
+              {
+                "x": 762,
+                "y": 249
+              },
+              {
+                "x": 498,
+                "y": 249
+              }
+            ],
+            "color": "#c7b692",
+            "width": 1
+          },
+          {
+            "id": "market",
+            "type": "urban",
+            "points": [
+              {
+                "x": 198,
+                "y": 291
+              },
+              {
+                "x": 462,
+                "y": 291
+              },
+              {
+                "x": 462,
+                "y": 457
+              },
+              {
+                "x": 198,
+                "y": 457
+              }
+            ],
+            "color": "#bca58a",
+            "width": 1
+          },
+          {
+            "id": "civic",
+            "type": "urban",
+            "points": [
+              {
+                "x": 498,
+                "y": 291
+              },
+              {
+                "x": 762,
+                "y": 291
+              },
+              {
+                "x": 762,
+                "y": 457
+              },
+              {
+                "x": 498,
+                "y": 457
+              }
+            ],
+            "color": "#b4b19a",
+            "width": 1
+          },
+          {
+            "id": "central-plaza",
+            "type": "plaza",
+            "points": [
+              {
+                "x": 425,
+                "y": 220
+              },
+              {
+                "x": 535,
+                "y": 220
+              },
+              {
+                "x": 535,
+                "y": 320
+              },
+              {
+                "x": 425,
+                "y": 320
+              }
+            ],
+            "color": "#d9ccad",
+            "width": 1
+          },
+          {
+            "id": "main-east-west",
+            "type": "road",
+            "points": [
+              {
+                "x": 25,
+                "y": 270
+              },
+              {
+                "x": 805,
+                "y": 270
+              }
+            ],
+            "color": "#e2cfa8",
+            "width": 38
+          },
+          {
+            "id": "main-north-south",
+            "type": "road",
+            "points": [
+              {
+                "x": 480,
+                "y": 25
+              },
+              {
+                "x": 480,
+                "y": 515
+              }
+            ],
+            "color": "#e2cfa8",
+            "width": 30
+          },
+          {
+            "id": "lane-0",
+            "type": "road",
+            "points": [
+              {
+                "x": 210,
+                "y": 166
+              },
+              {
+                "x": 750,
+                "y": 166
+              }
+            ],
+            "color": "#dfcba8",
+            "width": 14
+          },
+          {
+            "id": "lane-1",
+            "type": "road",
+            "points": [
+              {
+                "x": 210,
+                "y": 374
+              },
+              {
+                "x": 750,
+                "y": 374
+              }
+            ],
+            "color": "#dfcba8",
+            "width": 14
+          },
+          {
+            "id": "river-bridge",
+            "type": "road",
+            "points": [
+              {
+                "x": 805,
+                "y": 270
+              },
+              {
+                "x": 940,
+                "y": 270
+              }
+            ],
+            "color": "#c6ab81",
+            "width": 32,
+            "crossing": true
+          },
+          {
+            "id": "industrial-zone",
+            "type": "urban",
+            "points": [
+              {
+                "x": 505,
+                "y": 300
+              },
+              {
+                "x": 750,
+                "y": 300
+              },
+              {
+                "x": 750,
+                "y": 445
+              },
+              {
+                "x": 505,
+                "y": 445
+              }
+            ],
+            "color": "#b49c86",
+            "width": 1
+          },
+          {
+            "id": "rail-main",
+            "type": "rail",
+            "points": [
+              {
+                "x": 180,
+                "y": 505
+              },
+              {
+                "x": 805,
+                "y": 505
+              }
+            ],
+            "color": "#a99a85",
+            "width": 26
+          }
+        ],
+        "baseColor": "#9db18a"
+      }
+    }
+  ]
+}
