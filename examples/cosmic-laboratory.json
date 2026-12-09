@@ -1,0 +1,223 @@
+{
+  "version": 2,
+  "title": "Laboratorio cósmico",
+  "scenes": [
+    {
+      "sceneId": "stars",
+      "narration": "",
+      "name": "Evolución estelar y HR",
+      "duration": 6,
+      "background": "academic-studio",
+      "animals": [],
+      "cosmicViews": [
+        {
+          "id": "evolution",
+          "mode": "evolution",
+          "title": "Secuencia de una estrella solar",
+          "params": {
+            "branch": 0
+          },
+          "x": 15,
+          "y": 15,
+          "width": 460,
+          "height": 510,
+          "start": 0,
+          "length": 6,
+          "color": "#83cdb2"
+        },
+        {
+          "id": "hr",
+          "mode": "hr",
+          "title": "Diagrama H-R sintético",
+          "params": {
+            "temperature": 5772,
+            "radius": 1
+          },
+          "x": 485,
+          "y": 15,
+          "width": 460,
+          "height": 510,
+          "start": 0,
+          "length": 6,
+          "color": "#8fb9dc"
+        }
+      ],
+      "academic": {
+        "discipline": "astronomy",
+        "mode": "illustration",
+        "objective": "Explorar propiedades cósmicas y distinguir esquemas cualitativos de cálculos de modelos.",
+        "provenance": "Cálculos originales y referencias educativas; datos sintéticos.",
+        "topic": "Evolución estelar y HR",
+        "limits": "Modelos idealizados; evolución estelar y galaxias ilustrativas, HR sintético; FLRW sin radiación.",
+        "sources": [
+          {
+            "kind": "reference",
+            "title": "NASA: The Life Cycles of Stars",
+            "locator": "https://imagine.gsfc.nasa.gov/educators/lifecycles/LC_main3.html"
+          },
+          {
+            "kind": "reference",
+            "title": "NASA: Black Holes Anatomy",
+            "locator": "https://science.nasa.gov/universe/black-holes/anatomy/"
+          },
+          {
+            "kind": "reference",
+            "title": "Ned Wright: Cosmology Tutorial",
+            "locator": "https://www.astro.ucla.edu/~wright/cosmo_02"
+          },
+          {
+            "kind": "synthetic",
+            "title": "Modelos y puntos guía originales",
+            "locator": "Cosmic Laboratory"
+          }
+        ]
+      }
+    },
+    {
+      "sceneId": "compact-galaxy",
+      "narration": "",
+      "name": "Agujeros negros y galaxias",
+      "duration": 6,
+      "background": "academic-studio",
+      "animals": [],
+      "cosmicViews": [
+        {
+          "id": "blackhole",
+          "mode": "blackhole",
+          "title": "Agujero negro de 10 masas solares",
+          "params": {
+            "mass": 10
+          },
+          "x": 15,
+          "y": 15,
+          "width": 460,
+          "height": 510,
+          "start": 0,
+          "length": 6,
+          "color": "#83cdb2"
+        },
+        {
+          "id": "galaxy",
+          "mode": "galaxy",
+          "title": "Espiral de tres brazos",
+          "params": {
+            "arms": 3,
+            "seed": 55,
+            "radius": 15,
+            "turns": 0.2
+          },
+          "x": 485,
+          "y": 15,
+          "width": 460,
+          "height": 510,
+          "start": 0,
+          "length": 6,
+          "color": "#8fb9dc"
+        }
+      ],
+      "academic": {
+        "discipline": "astronomy",
+        "mode": "illustration",
+        "objective": "Explorar propiedades cósmicas y distinguir esquemas cualitativos de cálculos de modelos.",
+        "provenance": "Cálculos originales y referencias educativas; datos sintéticos.",
+        "topic": "Agujeros negros y galaxias",
+        "limits": "Modelos idealizados; evolución estelar y galaxias ilustrativas, HR sintético; FLRW sin radiación.",
+        "sources": [
+          {
+            "kind": "reference",
+            "title": "NASA: The Life Cycles of Stars",
+            "locator": "https://imagine.gsfc.nasa.gov/educators/lifecycles/LC_main3.html"
+          },
+          {
+            "kind": "reference",
+            "title": "NASA: Black Holes Anatomy",
+            "locator": "https://science.nasa.gov/universe/black-holes/anatomy/"
+          },
+          {
+            "kind": "reference",
+            "title": "Ned Wright: Cosmology Tutorial",
+            "locator": "https://www.astro.ucla.edu/~wright/cosmo_02"
+          },
+          {
+            "kind": "synthetic",
+            "title": "Modelos y puntos guía originales",
+            "locator": "Cosmic Laboratory"
+          }
+        ]
+      }
+    },
+    {
+      "sceneId": "cosmology",
+      "narration": "",
+      "name": "Expansión y escalas cósmicas",
+      "duration": 6,
+      "background": "academic-studio",
+      "animals": [],
+      "cosmicViews": [
+        {
+          "id": "expansion",
+          "mode": "expansion",
+          "title": "Universo plano: materia y Lambda",
+          "params": {
+            "hubble": 70,
+            "matter": 0.3,
+            "distance": 100
+          },
+          "x": 15,
+          "y": 15,
+          "width": 460,
+          "height": 510,
+          "start": 0,
+          "length": 6,
+          "color": "#83cdb2"
+        },
+        {
+          "id": "scales",
+          "mode": "scales",
+          "title": "Escalas de referencia",
+          "params": {
+            "minLog": 6,
+            "maxLog": 26
+          },
+          "x": 485,
+          "y": 15,
+          "width": 460,
+          "height": 510,
+          "start": 0,
+          "length": 6,
+          "color": "#8fb9dc"
+        }
+      ],
+      "academic": {
+        "discipline": "astronomy",
+        "mode": "illustration",
+        "objective": "Explorar propiedades cósmicas y distinguir esquemas cualitativos de cálculos de modelos.",
+        "provenance": "Cálculos originales y referencias educativas; datos sintéticos.",
+        "topic": "Expansión y escalas cósmicas",
+        "limits": "Modelos idealizados; evolución estelar y galaxias ilustrativas, HR sintético; FLRW sin radiación.",
+        "sources": [
+          {
+            "kind": "reference",
+            "title": "NASA: The Life Cycles of Stars",
+            "locator": "https://imagine.gsfc.nasa.gov/educators/lifecycles/LC_main3.html"
+          },
+          {
+            "kind": "reference",
+            "title": "NASA: Black Holes Anatomy",
+            "locator": "https://science.nasa.gov/universe/black-holes/anatomy/"
+          },
+          {
+            "kind": "reference",
+            "title": "Ned Wright: Cosmology Tutorial",
+            "locator": "https://www.astro.ucla.edu/~wright/cosmo_02"
+          },
+          {
+            "kind": "synthetic",
+            "title": "Modelos y puntos guía originales",
+            "locator": "Cosmic Laboratory"
+          }
+        ]
+      }
+    }
+  ]
+}

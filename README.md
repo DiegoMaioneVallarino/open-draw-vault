@@ -609,3 +609,7 @@ En **Propiedades → Escena → Sistemas orbitales**, selecciona uno de los cuat
 ## v0.54.0 — Astronomical Phenomena
 
 Six idealized astronomical models: lunar phases, solar and lunar eclipses, seasons, transits and equilibrium tidal potential. Screen-space panels, deterministic time, 101-row Data Core snapshots, and three academic demo scenes. See [the model assumptions](docs/academic/astronomical-phenomena.md). These are not ephemerides or coastal tide predictions.
+
+## v0.55.0 — Cosmic Laboratory
+
+Six modes: schematic stellar sequences, synthetic H–R diagram with calculated luminosity, Schwarzschild radii, seeded spiral galaxy graphics, flat matter–Lambda FLRW expansion and logarithmic cosmic scales. Data Core exports, three demo scenes, and a contextual inspector panel. See [model assumptions](docs/academic/cosmic-laboratory.md). Astronomy Expansion complete; v0.50 and v0.51 remain deferred.
