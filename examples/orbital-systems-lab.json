@@ -1,0 +1,246 @@
+{
+  "version": 2,
+  "title": "Laboratorio de sistemas orbitales",
+  "scenes": [
+    {
+      "sceneId": "kepler",
+      "narration": "",
+      "name": "Órbitas y áreas iguales",
+      "duration": 6,
+      "background": "academic-studio",
+      "animals": [],
+      "orbitalViews": [
+        {
+          "id": "ellipse",
+          "mode": "orbit",
+          "title": "Elipse excéntrica",
+          "params": {
+            "primaryMass": 1.9884e+30,
+            "secondaryMass": 5.9722e+24,
+            "a": 149597870.7,
+            "e": 0.65,
+            "phase": 0,
+            "angle": 0
+          },
+          "x": 15,
+          "y": 15,
+          "width": 460,
+          "height": 510,
+          "start": 0,
+          "length": 6,
+          "days": 365,
+          "color": "#83cdb2"
+        },
+        {
+          "id": "lunar",
+          "mode": "orbit",
+          "title": "Tierra y Luna · referencia",
+          "params": {
+            "primaryMass": 5.9722e+24,
+            "secondaryMass": 7.3e+22,
+            "a": 384400,
+            "e": 0.0549,
+            "phase": 0,
+            "angle": 0
+          },
+          "x": 485,
+          "y": 15,
+          "width": 460,
+          "height": 510,
+          "start": 0,
+          "length": 6,
+          "days": 27.3,
+          "color": "#8fb9dc"
+        }
+      ],
+      "academic": {
+        "discipline": "astronomy",
+        "mode": "illustration",
+        "objective": "Explorar la relación entre masa, excentricidad, periodo y movimiento orbital.",
+        "provenance": "Modelos matemáticos originales, parámetros ficticios o redondeados de referencia.",
+        "topic": "Órbitas keplerianas",
+        "limits": "Modelo plano de dos cuerpos. Sistemas múltiples aproximados por elipses independientes, sin perturbaciones, colisiones ni efemérides. Marcadores ampliados.",
+        "sources": [
+          {
+            "kind": "original",
+            "title": "Solución de la ecuación de Kepler y gravitación newtoniana",
+            "locator": "Orbital Systems"
+          },
+          {
+            "kind": "synthetic",
+            "title": "Condiciones iniciales ilustrativas",
+            "locator": "Orbital Systems"
+          }
+        ]
+      }
+    },
+    {
+      "sceneId": "binary",
+      "narration": "",
+      "name": "Estrellas binarias",
+      "duration": 6,
+      "background": "academic-studio",
+      "animals": [],
+      "orbitalViews": [
+        {
+          "id": "binary",
+          "mode": "binary",
+          "title": "Dos estrellas · baricentro",
+          "params": {
+            "primaryMass": 1.9884e+30,
+            "secondaryMass": 1.19304e+30,
+            "a": 149597870.7,
+            "e": 0.35,
+            "phase": 30,
+            "angle": 0
+          },
+          "x": 15,
+          "y": 15,
+          "width": 930,
+          "height": 510,
+          "start": 0,
+          "length": 6,
+          "days": 300,
+          "color": "#83cdb2"
+        }
+      ],
+      "academic": {
+        "discipline": "astronomy",
+        "mode": "illustration",
+        "objective": "Explorar la relación entre masa, excentricidad, periodo y movimiento orbital.",
+        "provenance": "Modelos matemáticos originales, parámetros ficticios o redondeados de referencia.",
+        "topic": "Órbitas keplerianas",
+        "limits": "Modelo plano de dos cuerpos. Sistemas múltiples aproximados por elipses independientes, sin perturbaciones, colisiones ni efemérides. Marcadores ampliados.",
+        "sources": [
+          {
+            "kind": "original",
+            "title": "Solución de la ecuación de Kepler y gravitación newtoniana",
+            "locator": "Orbital Systems"
+          },
+          {
+            "kind": "synthetic",
+            "title": "Condiciones iniciales ilustrativas",
+            "locator": "Orbital Systems"
+          }
+        ]
+      }
+    },
+    {
+      "sceneId": "planetary",
+      "narration": "",
+      "name": "Sistema planetario ficticio",
+      "duration": 6,
+      "background": "academic-studio",
+      "animals": [],
+      "orbitalViews": [
+        {
+          "id": "planetary",
+          "mode": "planetary",
+          "title": "Tres planetas · órbitas independientes",
+          "params": {
+            "primaryMass": 1.9884e+30,
+            "secondaryMass": 5.9722e+24,
+            "a": 59839148.28,
+            "e": 0.2,
+            "phase": 20,
+            "angle": 0,
+            "thirdMass": 1.19444e+25,
+            "a2": 149597870.7,
+            "e2": 0.05,
+            "phase2": 140,
+            "angle2": 40,
+            "fourthMass": 1.79166e+26,
+            "a3": 254316380.18999997,
+            "e3": 0.12,
+            "phase3": 250,
+            "angle3": -20
+          },
+          "x": 15,
+          "y": 15,
+          "width": 930,
+          "height": 510,
+          "start": 0,
+          "length": 6,
+          "days": 365,
+          "color": "#83cdb2"
+        }
+      ],
+      "academic": {
+        "discipline": "astronomy",
+        "mode": "illustration",
+        "objective": "Explorar la relación entre masa, excentricidad, periodo y movimiento orbital.",
+        "provenance": "Modelos matemáticos originales, parámetros ficticios o redondeados de referencia.",
+        "topic": "Órbitas keplerianas",
+        "limits": "Modelo plano de dos cuerpos. Sistemas múltiples aproximados por elipses independientes, sin perturbaciones, colisiones ni efemérides. Marcadores ampliados.",
+        "sources": [
+          {
+            "kind": "original",
+            "title": "Solución de la ecuación de Kepler y gravitación newtoniana",
+            "locator": "Orbital Systems"
+          },
+          {
+            "kind": "synthetic",
+            "title": "Condiciones iniciales ilustrativas",
+            "locator": "Orbital Systems"
+          }
+        ]
+      }
+    },
+    {
+      "sceneId": "hierarchy",
+      "narration": "",
+      "name": "Planeta y satélite ficticios",
+      "duration": 6,
+      "background": "academic-studio",
+      "animals": [],
+      "orbitalViews": [
+        {
+          "id": "hierarchy",
+          "mode": "hierarchy",
+          "title": "Sistema jerárquico",
+          "params": {
+            "primaryMass": 1.9884e+30,
+            "secondaryMass": 5.9722e+24,
+            "a": 149597870.7,
+            "e": 0.05,
+            "phase": 20,
+            "angle": 0,
+            "thirdMass": 7.3e+22,
+            "a2": 384400,
+            "e2": 0.055,
+            "phase2": 120,
+            "angle2": 20
+          },
+          "x": 15,
+          "y": 15,
+          "width": 930,
+          "height": 510,
+          "start": 0,
+          "length": 6,
+          "days": 365,
+          "color": "#83cdb2"
+        }
+      ],
+      "academic": {
+        "discipline": "astronomy",
+        "mode": "illustration",
+        "objective": "Explorar la relación entre masa, excentricidad, periodo y movimiento orbital.",
+        "provenance": "Modelos matemáticos originales, parámetros ficticios o redondeados de referencia.",
+        "topic": "Órbitas keplerianas",
+        "limits": "Modelo plano de dos cuerpos. Sistemas múltiples aproximados por elipses independientes, sin perturbaciones, colisiones ni efemérides. Marcadores ampliados.",
+        "sources": [
+          {
+            "kind": "original",
+            "title": "Solución de la ecuación de Kepler y gravitación newtoniana",
+            "locator": "Orbital Systems"
+          },
+          {
+            "kind": "synthetic",
+            "title": "Condiciones iniciales ilustrativas",
+            "locator": "Orbital Systems"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -601,3 +601,7 @@ Seis modelos idealizados: onda transversal, longitudinal, superposición, onda e
 ## v0.52.0 — Celestial Builder
 
 Expansión de Astronomía desde v0.49.0; v0.50 y v0.51 quedan pendientes. Ocho familias, once referencias editables, comparador de radios y exportación a Data Core. Véase [documentación](docs/academic/celestial-builder.md).
+
+## v0.53.0 — Orbital Systems
+
+En **Propiedades → Escena → Sistemas orbitales**, selecciona uno de los cuatro modelos o un ejemplo inicial, ajusta masas, semiejes (km), excentricidad, anomalía media inicial y orientación del periastro, y confirma. La duración en días es independiente de la duración cinematográfica. Las órbitas relativas se resuelven analíticamente mediante la ecuación de Kepler; los sectores tienen igual área y cubren P/12. Las binarias conservan el baricentro. En sistemas múltiples las elipses son independientes y no se calculan perturbaciones. El detalle de satélite de las vistas anchas tiene escala local ampliada; los marcadores no representan radios físicos. Exporta 101 muestras al Data Core. Prueba **Laboratorio de sistemas orbitales** o importa `examples/orbital-systems-lab.json`. Termodinámica (0.50) y campos (0.51) siguen pendientes.
