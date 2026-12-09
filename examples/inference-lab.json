@@ -1,0 +1,211 @@
+{
+  "version": 2,
+  "title": "Laboratorio de inferencia estadística",
+  "scenes": [
+    {
+      "sceneId": "estimation",
+      "narration": "",
+      "name": "Estimación y contraste",
+      "duration": 6,
+      "background": "academic-studio",
+      "animals": [],
+      "datasets": [
+        {
+          "id": "measurements",
+          "name": "Mediciones sintéticas",
+          "columns": [
+            {
+              "name": "Resultado",
+              "type": "number"
+            }
+          ],
+          "rows": [
+            [
+              12
+            ],
+            [
+              15
+            ],
+            [
+              16
+            ],
+            [
+              17
+            ],
+            [
+              18
+            ],
+            [
+              18
+            ],
+            [
+              19
+            ],
+            [
+              20
+            ],
+            [
+              20
+            ],
+            [
+              21
+            ],
+            [
+              21
+            ],
+            [
+              22
+            ],
+            [
+              23
+            ],
+            [
+              24
+            ],
+            [
+              25
+            ],
+            [
+              27
+            ],
+            [
+              null
+            ]
+          ]
+        }
+      ],
+      "inferenceViews": [
+        {
+          "id": "ci",
+          "mode": "confidence",
+          "title": "Intervalo de confianza · media",
+          "width": 460,
+          "height": 250,
+          "x": 15,
+          "y": 15,
+          "start": 0,
+          "length": 6,
+          "color": "#83cdb2",
+          "datasetId": "measurements",
+          "column": "Resultado",
+          "confidence": 0.95,
+          "nullMean": 18
+        },
+        {
+          "id": "test",
+          "mode": "hypothesis",
+          "title": "Contraste bilateral · H0: media = 18",
+          "width": 460,
+          "height": 250,
+          "x": 485,
+          "y": 15,
+          "start": 0,
+          "length": 6,
+          "color": "#8fb9dc",
+          "datasetId": "measurements",
+          "column": "Resultado",
+          "confidence": 0.95,
+          "nullMean": 18
+        },
+        {
+          "id": "boot",
+          "mode": "bootstrap",
+          "title": "Bootstrap · intervalo percentil",
+          "width": 930,
+          "height": 250,
+          "x": 15,
+          "y": 275,
+          "start": 0,
+          "length": 6,
+          "color": "#83cdb2",
+          "datasetId": "measurements",
+          "column": "Resultado",
+          "confidence": 0.95,
+          "seed": 46,
+          "repetitions": 512,
+          "bins": 20
+        }
+      ],
+      "academic": {
+        "discipline": "statistics",
+        "mode": "illustration",
+        "objective": "Explorar estimación, incertidumbre y distribuciones de medias.",
+        "provenance": "Datos y simulaciones sintéticos.",
+        "topic": "Inferencia estadística",
+        "limits": "Datos sintéticos; los contrastes t requieren independencia y normalidad o una aproximación adecuada. Bootstrap percentil aproximado.",
+        "sources": [
+          {
+            "kind": "synthetic",
+            "title": "Mediciones y modelos didácticos",
+            "locator": "Statistical Inference Engine"
+          }
+        ]
+      }
+    },
+    {
+      "sceneId": "sampling",
+      "narration": "",
+      "name": "Distribución de medias · tamaño muestral",
+      "duration": 6,
+      "background": "academic-studio",
+      "animals": [],
+      "inferenceViews": [
+        {
+          "id": "small",
+          "mode": "sampling",
+          "title": "Exponencial · muestras de tamaño 2",
+          "width": 460,
+          "height": 510,
+          "x": 15,
+          "y": 15,
+          "start": 0,
+          "length": 6,
+          "color": "#83cdb2",
+          "seed": 46,
+          "repetitions": 512,
+          "bins": 18,
+          "distribution": {
+            "kind": "exponential",
+            "a": 1
+          },
+          "sampleSize": 2
+        },
+        {
+          "id": "large",
+          "mode": "sampling",
+          "title": "Exponencial · muestras de tamaño 32",
+          "width": 460,
+          "height": 510,
+          "x": 485,
+          "y": 15,
+          "start": 0,
+          "length": 6,
+          "color": "#8fb9dc",
+          "seed": 46,
+          "repetitions": 512,
+          "bins": 18,
+          "distribution": {
+            "kind": "exponential",
+            "a": 1
+          },
+          "sampleSize": 32
+        }
+      ],
+      "academic": {
+        "discipline": "statistics",
+        "mode": "illustration",
+        "objective": "Explorar estimación, incertidumbre y distribuciones de medias.",
+        "provenance": "Datos y simulaciones sintéticos.",
+        "topic": "Inferencia estadística",
+        "limits": "Datos sintéticos; los contrastes t requieren independencia y normalidad o una aproximación adecuada. Bootstrap percentil aproximado.",
+        "sources": [
+          {
+            "kind": "synthetic",
+            "title": "Mediciones y modelos didácticos",
+            "locator": "Statistical Inference Engine"
+          }
+        ]
+      }
+    }
+  ]
+}

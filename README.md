@@ -578,3 +578,10 @@ Five new linked data views: histogram, Tukey box plot, descriptive summary, two-
 - Exportación de muestras simuladas a Data Core (primeras 256 observaciones), persistencia, revelado temporal y exportación MP4.
 - Panel de probabilidad integrado en propiedades de escena y demostración de tres escenas.
 - Documentación: [Probability Engine](docs/academic/probability-engine.md).
+
+## v0.46.0 — Statistical Inference
+
+- Intervalos t de la media y contraste bilateral de una muestra, con error estándar, grados de libertad, valor p y decisiones explícitas.
+- Bootstrap percentil y distribución de medias de modelos teóricos reproducibles, hasta 512 réplicas.
+- Vistas vinculadas a Data Core, límites científicos explícitos, ejes estables, dos escenas de demostración.
+- Documentación: [Statistical Inference](docs/academic/statistical-inference.md).
