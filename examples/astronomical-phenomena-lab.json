@@ -1,0 +1,204 @@
+{
+  "version": 2,
+  "title": "Laboratorio de fenómenos astronómicos",
+  "scenes": [
+    {
+      "sceneId": "illumination",
+      "narration": "",
+      "name": "Fases y estaciones",
+      "duration": 6,
+      "background": "academic-studio",
+      "animals": [],
+      "phenomenaViews": [
+        {
+          "id": "phase",
+          "mode": "phases",
+          "title": "Ciclo sinódico lunar",
+          "params": {
+            "period": 29.53059,
+            "phase": 0
+          },
+          "x": 15,
+          "y": 15,
+          "width": 460,
+          "height": 510,
+          "start": 0,
+          "length": 6,
+          "days": 29.53059,
+          "color": "#83cdb2"
+        },
+        {
+          "id": "seasons",
+          "mode": "seasons",
+          "title": "Estaciones a 45° N",
+          "params": {
+            "tilt": 23.44,
+            "latitude": 45,
+            "period": 365.25,
+            "phase": 0
+          },
+          "x": 485,
+          "y": 15,
+          "width": 460,
+          "height": 510,
+          "start": 0,
+          "length": 6,
+          "days": 365.25,
+          "color": "#8fb9dc"
+        }
+      ],
+      "academic": {
+        "discipline": "astronomy",
+        "mode": "illustration",
+        "objective": "Explorar la geometría y magnitudes del fenómeno al variar sus condiciones.",
+        "provenance": "Cálculos originales y condiciones iniciales ilustrativas.",
+        "topic": "Fases y estaciones",
+        "limits": "Modelos idealizados; no efemérides, intensidades reales ni predicciones de mareas.",
+        "sources": [
+          {
+            "kind": "original",
+            "title": "Geometría de discos, iluminación y potencial de marea",
+            "locator": "Astronomical Phenomena"
+          },
+          {
+            "kind": "synthetic",
+            "title": "Condiciones iniciales ilustrativas",
+            "locator": "Astronomical Phenomena"
+          }
+        ]
+      }
+    },
+    {
+      "sceneId": "eclipses",
+      "narration": "",
+      "name": "Eclipses solar y lunar",
+      "duration": 6,
+      "background": "academic-studio",
+      "animals": [],
+      "phenomenaViews": [
+        {
+          "id": "solar",
+          "mode": "solar",
+          "title": "Eclipse solar central",
+          "params": {
+            "sunDistance": 149597870.7,
+            "moonDistance": 360000,
+            "impact": 0
+          },
+          "x": 15,
+          "y": 15,
+          "width": 460,
+          "height": 510,
+          "start": 0,
+          "length": 6,
+          "days": 1,
+          "color": "#83cdb2"
+        },
+        {
+          "id": "lunar",
+          "mode": "lunar",
+          "title": "Eclipse lunar central",
+          "params": {
+            "sunDistance": 149597870.7,
+            "moonDistance": 384400,
+            "impact": 0
+          },
+          "x": 485,
+          "y": 15,
+          "width": 460,
+          "height": 510,
+          "start": 0,
+          "length": 6,
+          "days": 1,
+          "color": "#8fb9dc"
+        }
+      ],
+      "academic": {
+        "discipline": "astronomy",
+        "mode": "illustration",
+        "objective": "Explorar la geometría y magnitudes del fenómeno al variar sus condiciones.",
+        "provenance": "Cálculos originales y condiciones iniciales ilustrativas.",
+        "topic": "Eclipses solar y lunar",
+        "limits": "Modelos idealizados; no efemérides, intensidades reales ni predicciones de mareas.",
+        "sources": [
+          {
+            "kind": "original",
+            "title": "Geometría de discos, iluminación y potencial de marea",
+            "locator": "Astronomical Phenomena"
+          },
+          {
+            "kind": "synthetic",
+            "title": "Condiciones iniciales ilustrativas",
+            "locator": "Astronomical Phenomena"
+          }
+        ]
+      }
+    },
+    {
+      "sceneId": "transit-tides",
+      "narration": "",
+      "name": "Tránsitos y mareas",
+      "duration": 6,
+      "background": "academic-studio",
+      "animals": [],
+      "phenomenaViews": [
+        {
+          "id": "transit",
+          "mode": "transit",
+          "title": "Tránsito de planeta ficticio",
+          "params": {
+            "ratio": 0.16,
+            "impact": 0.35
+          },
+          "x": 15,
+          "y": 15,
+          "width": 460,
+          "height": 510,
+          "start": 0,
+          "length": 6,
+          "days": 1,
+          "color": "#83cdb2"
+        },
+        {
+          "id": "tides",
+          "mode": "tides",
+          "title": "Potencial de marea combinado",
+          "params": {
+            "moonDistance": 384400,
+            "sunDistance": 149597870.7,
+            "period": 29.53059,
+            "phase": 0
+          },
+          "x": 485,
+          "y": 15,
+          "width": 460,
+          "height": 510,
+          "start": 0,
+          "length": 6,
+          "days": 29.53059,
+          "color": "#8fb9dc"
+        }
+      ],
+      "academic": {
+        "discipline": "astronomy",
+        "mode": "illustration",
+        "objective": "Explorar la geometría y magnitudes del fenómeno al variar sus condiciones.",
+        "provenance": "Cálculos originales y condiciones iniciales ilustrativas.",
+        "topic": "Tránsitos y mareas",
+        "limits": "Modelos idealizados; no efemérides, intensidades reales ni predicciones de mareas.",
+        "sources": [
+          {
+            "kind": "original",
+            "title": "Geometría de discos, iluminación y potencial de marea",
+            "locator": "Astronomical Phenomena"
+          },
+          {
+            "kind": "synthetic",
+            "title": "Condiciones iniciales ilustrativas",
+            "locator": "Astronomical Phenomena"
+          }
+        ]
+      }
+    }
+  ]
+}
