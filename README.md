@@ -646,3 +646,7 @@ Three seeded industrial layouts, ten new resources, rail terrain, train and wago
 ### v0.58.1 — Trade & Migration
 
 Dated directed networks, three flow categories, optional rates, accumulated totals, route sources, layer filters, Data Core snapshots and three fictional demo scenes. See `docs/academic/trade-migration.md`.
+
+### v0.58.2 — Historical Institutions
+
+Six institutional categories and six qualitative directed relations, dated node and link lifetimes, optional scene overlays, filters, provenance, Data Core and three fictional demonstration scenes. See `docs/academic/historical-institutions.md`.

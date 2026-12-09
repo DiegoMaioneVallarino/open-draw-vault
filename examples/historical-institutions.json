@@ -1,0 +1,858 @@
+{
+  "version": 2,
+  "title": "Organización de una sociedad ficticia",
+  "scenes": [
+    {
+      "sceneId": "institution-all",
+      "narration": "",
+      "name": "Organización institucional",
+      "duration": 4,
+      "background": "academic-studio",
+      "animals": [],
+      "institutionViews": [
+        {
+          "id": "institutions",
+          "title": "Organización institucional",
+          "x": 15,
+          "y": 15,
+          "width": 930,
+          "height": 510,
+          "start": 0,
+          "length": 4,
+          "filter": "all",
+          "model": {
+            "kind": "synthetic",
+            "source": "Ejemplo ficticio original · instituciones, vínculos y fechas inventados.",
+            "from": {
+              "year": 20,
+              "era": "BCE"
+            },
+            "to": {
+              "year": 120,
+              "era": "CE"
+            },
+            "nodes": [
+              {
+                "id": "council",
+                "name": "Consejo",
+                "kind": "government",
+                "point": [
+                  500,
+                  85
+                ],
+                "from": {
+                  "year": 20,
+                  "era": "BCE"
+                },
+                "to": {
+                  "year": 120,
+                  "era": "CE"
+                },
+                "source": "Ejemplo ficticio original · instituciones, vínculos y fechas inventados.",
+                "certainty": "synthetic"
+              },
+              {
+                "id": "temple",
+                "name": "Santuario",
+                "kind": "religion",
+                "point": [
+                  140,
+                  270
+                ],
+                "from": {
+                  "year": 20,
+                  "era": "BCE"
+                },
+                "to": {
+                  "year": 120,
+                  "era": "CE"
+                },
+                "source": "Ejemplo ficticio original · instituciones, vínculos y fechas inventados.",
+                "certainty": "synthetic"
+              },
+              {
+                "id": "school",
+                "name": "Escuela",
+                "kind": "education",
+                "point": [
+                  860,
+                  270
+                ],
+                "from": {
+                  "year": 15,
+                  "era": "CE"
+                },
+                "to": {
+                  "year": 120,
+                  "era": "CE"
+                },
+                "source": "Ejemplo ficticio original · instituciones, vínculos y fechas inventados.",
+                "certainty": "synthetic"
+              },
+              {
+                "id": "market",
+                "name": "Mercado",
+                "kind": "economy",
+                "point": [
+                  140,
+                  490
+                ],
+                "from": {
+                  "year": 20,
+                  "era": "BCE"
+                },
+                "to": {
+                  "year": 120,
+                  "era": "CE"
+                },
+                "source": "Ejemplo ficticio original · instituciones, vínculos y fechas inventados.",
+                "certainty": "synthetic"
+              },
+              {
+                "id": "court",
+                "name": "Tribunal",
+                "kind": "justice",
+                "point": [
+                  860,
+                  490
+                ],
+                "from": {
+                  "year": 30,
+                  "era": "CE"
+                },
+                "to": {
+                  "year": 120,
+                  "era": "CE"
+                },
+                "source": "Ejemplo ficticio original · instituciones, vínculos y fechas inventados.",
+                "certainty": "synthetic"
+              },
+              {
+                "id": "community",
+                "name": "Habitantes",
+                "kind": "community",
+                "point": [
+                  500,
+                  300
+                ],
+                "from": {
+                  "year": 20,
+                  "era": "BCE"
+                },
+                "to": {
+                  "year": 120,
+                  "era": "CE"
+                },
+                "source": "Ejemplo ficticio original · instituciones, vínculos y fechas inventados.",
+                "certainty": "synthetic"
+              }
+            ],
+            "links": [
+              {
+                "id": "mandate",
+                "name": "Mandato del consejo",
+                "kind": "authority",
+                "origin": "council",
+                "destination": "market",
+                "from": {
+                  "year": 20,
+                  "era": "BCE"
+                },
+                "to": {
+                  "year": 65,
+                  "era": "CE"
+                },
+                "source": "Ejemplo ficticio original · instituciones, vínculos y fechas inventados.",
+                "certainty": "synthetic"
+              },
+              {
+                "id": "voice",
+                "name": "Participación comunitaria",
+                "kind": "participation",
+                "origin": "community",
+                "destination": "council",
+                "from": {
+                  "year": 5,
+                  "era": "CE"
+                },
+                "to": {
+                  "year": 120,
+                  "era": "CE"
+                },
+                "source": "Ejemplo ficticio original · instituciones, vínculos y fechas inventados.",
+                "certainty": "synthetic"
+              },
+              {
+                "id": "ritual",
+                "name": "Servicios comunitarios",
+                "kind": "service",
+                "origin": "temple",
+                "destination": "community",
+                "from": {
+                  "year": 20,
+                  "era": "BCE"
+                },
+                "to": {
+                  "year": 120,
+                  "era": "CE"
+                },
+                "source": "Ejemplo ficticio original · instituciones, vínculos y fechas inventados.",
+                "certainty": "synthetic"
+              },
+              {
+                "id": "teach",
+                "name": "Aprendizaje",
+                "kind": "learning",
+                "origin": "school",
+                "destination": "community",
+                "from": {
+                  "year": 15,
+                  "era": "CE"
+                },
+                "to": {
+                  "year": 120,
+                  "era": "CE"
+                },
+                "source": "Ejemplo ficticio original · instituciones, vínculos y fechas inventados.",
+                "certainty": "synthetic"
+              },
+              {
+                "id": "produce",
+                "name": "Distribución de bienes",
+                "kind": "resource",
+                "origin": "market",
+                "destination": "community",
+                "from": {
+                  "year": 20,
+                  "era": "BCE"
+                },
+                "to": {
+                  "year": 120,
+                  "era": "CE"
+                },
+                "source": "Ejemplo ficticio original · instituciones, vínculos y fechas inventados.",
+                "certainty": "synthetic"
+              },
+              {
+                "id": "law",
+                "name": "Resolución de disputas",
+                "kind": "adjudication",
+                "origin": "court",
+                "destination": "community",
+                "from": {
+                  "year": 30,
+                  "era": "CE"
+                },
+                "to": {
+                  "year": 120,
+                  "era": "CE"
+                },
+                "source": "Ejemplo ficticio original · instituciones, vínculos y fechas inventados.",
+                "certainty": "synthetic"
+              },
+              {
+                "id": "new-law",
+                "name": "Delegación de autoridad",
+                "kind": "authority",
+                "origin": "council",
+                "destination": "court",
+                "from": {
+                  "year": 65,
+                  "era": "CE"
+                },
+                "to": {
+                  "year": 120,
+                  "era": "CE"
+                },
+                "source": "Ejemplo ficticio original · instituciones, vínculos y fechas inventados.",
+                "certainty": "synthetic"
+              }
+            ]
+          }
+        }
+      ],
+      "academic": {
+        "discipline": "history",
+        "mode": "illustration",
+        "objective": "Distinguir instituciones y sus relaciones en una sociedad ficticia.",
+        "provenance": "Ejemplo ficticio original · instituciones, vínculos y fechas inventados.",
+        "topic": "Organización institucional",
+        "limits": "Diagrama cualitativo. Las instituciones y fechas son inventadas; no representa una civilización real ni una jerarquía universal.",
+        "sources": [
+          {
+            "kind": "synthetic",
+            "title": "Ejemplo ficticio original · instituciones, vínculos y fechas inventados."
+          }
+        ]
+      }
+    },
+    {
+      "sceneId": "institution-authority",
+      "narration": "",
+      "name": "Transformaciones de autoridad",
+      "duration": 4,
+      "background": "academic-studio",
+      "animals": [],
+      "institutionViews": [
+        {
+          "id": "institutions",
+          "title": "Transformaciones de autoridad",
+          "x": 15,
+          "y": 15,
+          "width": 930,
+          "height": 510,
+          "start": 0,
+          "length": 4,
+          "filter": "authority",
+          "model": {
+            "kind": "synthetic",
+            "source": "Ejemplo ficticio original · instituciones, vínculos y fechas inventados.",
+            "from": {
+              "year": 20,
+              "era": "BCE"
+            },
+            "to": {
+              "year": 120,
+              "era": "CE"
+            },
+            "nodes": [
+              {
+                "id": "council",
+                "name": "Consejo",
+                "kind": "government",
+                "point": [
+                  500,
+                  85
+                ],
+                "from": {
+                  "year": 20,
+                  "era": "BCE"
+                },
+                "to": {
+                  "year": 120,
+                  "era": "CE"
+                },
+                "source": "Ejemplo ficticio original · instituciones, vínculos y fechas inventados.",
+                "certainty": "synthetic"
+              },
+              {
+                "id": "temple",
+                "name": "Santuario",
+                "kind": "religion",
+                "point": [
+                  140,
+                  270
+                ],
+                "from": {
+                  "year": 20,
+                  "era": "BCE"
+                },
+                "to": {
+                  "year": 120,
+                  "era": "CE"
+                },
+                "source": "Ejemplo ficticio original · instituciones, vínculos y fechas inventados.",
+                "certainty": "synthetic"
+              },
+              {
+                "id": "school",
+                "name": "Escuela",
+                "kind": "education",
+                "point": [
+                  860,
+                  270
+                ],
+                "from": {
+                  "year": 15,
+                  "era": "CE"
+                },
+                "to": {
+                  "year": 120,
+                  "era": "CE"
+                },
+                "source": "Ejemplo ficticio original · instituciones, vínculos y fechas inventados.",
+                "certainty": "synthetic"
+              },
+              {
+                "id": "market",
+                "name": "Mercado",
+                "kind": "economy",
+                "point": [
+                  140,
+                  490
+                ],
+                "from": {
+                  "year": 20,
+                  "era": "BCE"
+                },
+                "to": {
+                  "year": 120,
+                  "era": "CE"
+                },
+                "source": "Ejemplo ficticio original · instituciones, vínculos y fechas inventados.",
+                "certainty": "synthetic"
+              },
+              {
+                "id": "court",
+                "name": "Tribunal",
+                "kind": "justice",
+                "point": [
+                  860,
+                  490
+                ],
+                "from": {
+                  "year": 30,
+                  "era": "CE"
+                },
+                "to": {
+                  "year": 120,
+                  "era": "CE"
+                },
+                "source": "Ejemplo ficticio original · instituciones, vínculos y fechas inventados.",
+                "certainty": "synthetic"
+              },
+              {
+                "id": "community",
+                "name": "Habitantes",
+                "kind": "community",
+                "point": [
+                  500,
+                  300
+                ],
+                "from": {
+                  "year": 20,
+                  "era": "BCE"
+                },
+                "to": {
+                  "year": 120,
+                  "era": "CE"
+                },
+                "source": "Ejemplo ficticio original · instituciones, vínculos y fechas inventados.",
+                "certainty": "synthetic"
+              }
+            ],
+            "links": [
+              {
+                "id": "mandate",
+                "name": "Mandato del consejo",
+                "kind": "authority",
+                "origin": "council",
+                "destination": "market",
+                "from": {
+                  "year": 20,
+                  "era": "BCE"
+                },
+                "to": {
+                  "year": 65,
+                  "era": "CE"
+                },
+                "source": "Ejemplo ficticio original · instituciones, vínculos y fechas inventados.",
+                "certainty": "synthetic"
+              },
+              {
+                "id": "voice",
+                "name": "Participación comunitaria",
+                "kind": "participation",
+                "origin": "community",
+                "destination": "council",
+                "from": {
+                  "year": 5,
+                  "era": "CE"
+                },
+                "to": {
+                  "year": 120,
+                  "era": "CE"
+                },
+                "source": "Ejemplo ficticio original · instituciones, vínculos y fechas inventados.",
+                "certainty": "synthetic"
+              },
+              {
+                "id": "ritual",
+                "name": "Servicios comunitarios",
+                "kind": "service",
+                "origin": "temple",
+                "destination": "community",
+                "from": {
+                  "year": 20,
+                  "era": "BCE"
+                },
+                "to": {
+                  "year": 120,
+                  "era": "CE"
+                },
+                "source": "Ejemplo ficticio original · instituciones, vínculos y fechas inventados.",
+                "certainty": "synthetic"
+              },
+              {
+                "id": "teach",
+                "name": "Aprendizaje",
+                "kind": "learning",
+                "origin": "school",
+                "destination": "community",
+                "from": {
+                  "year": 15,
+                  "era": "CE"
+                },
+                "to": {
+                  "year": 120,
+                  "era": "CE"
+                },
+                "source": "Ejemplo ficticio original · instituciones, vínculos y fechas inventados.",
+                "certainty": "synthetic"
+              },
+              {
+                "id": "produce",
+                "name": "Distribución de bienes",
+                "kind": "resource",
+                "origin": "market",
+                "destination": "community",
+                "from": {
+                  "year": 20,
+                  "era": "BCE"
+                },
+                "to": {
+                  "year": 120,
+                  "era": "CE"
+                },
+                "source": "Ejemplo ficticio original · instituciones, vínculos y fechas inventados.",
+                "certainty": "synthetic"
+              },
+              {
+                "id": "law",
+                "name": "Resolución de disputas",
+                "kind": "adjudication",
+                "origin": "court",
+                "destination": "community",
+                "from": {
+                  "year": 30,
+                  "era": "CE"
+                },
+                "to": {
+                  "year": 120,
+                  "era": "CE"
+                },
+                "source": "Ejemplo ficticio original · instituciones, vínculos y fechas inventados.",
+                "certainty": "synthetic"
+              },
+              {
+                "id": "new-law",
+                "name": "Delegación de autoridad",
+                "kind": "authority",
+                "origin": "council",
+                "destination": "court",
+                "from": {
+                  "year": 65,
+                  "era": "CE"
+                },
+                "to": {
+                  "year": 120,
+                  "era": "CE"
+                },
+                "source": "Ejemplo ficticio original · instituciones, vínculos y fechas inventados.",
+                "certainty": "synthetic"
+              }
+            ]
+          }
+        }
+      ],
+      "academic": {
+        "discipline": "history",
+        "mode": "illustration",
+        "objective": "Distinguir instituciones y sus relaciones en una sociedad ficticia.",
+        "provenance": "Ejemplo ficticio original · instituciones, vínculos y fechas inventados.",
+        "topic": "Transformaciones de autoridad",
+        "limits": "Diagrama cualitativo. Las instituciones y fechas son inventadas; no representa una civilización real ni una jerarquía universal.",
+        "sources": [
+          {
+            "kind": "synthetic",
+            "title": "Ejemplo ficticio original · instituciones, vínculos y fechas inventados."
+          }
+        ]
+      }
+    },
+    {
+      "sceneId": "institution-knowledge",
+      "narration": "",
+      "name": "Transmisión de conocimiento",
+      "duration": 4,
+      "background": "academic-studio",
+      "animals": [],
+      "institutionViews": [
+        {
+          "id": "institutions",
+          "title": "Transmisión de conocimiento",
+          "x": 15,
+          "y": 15,
+          "width": 930,
+          "height": 510,
+          "start": 0,
+          "length": 4,
+          "filter": "learning",
+          "model": {
+            "kind": "synthetic",
+            "source": "Ejemplo ficticio original · instituciones, vínculos y fechas inventados.",
+            "from": {
+              "year": 20,
+              "era": "BCE"
+            },
+            "to": {
+              "year": 120,
+              "era": "CE"
+            },
+            "nodes": [
+              {
+                "id": "council",
+                "name": "Consejo",
+                "kind": "government",
+                "point": [
+                  500,
+                  85
+                ],
+                "from": {
+                  "year": 20,
+                  "era": "BCE"
+                },
+                "to": {
+                  "year": 120,
+                  "era": "CE"
+                },
+                "source": "Ejemplo ficticio original · instituciones, vínculos y fechas inventados.",
+                "certainty": "synthetic"
+              },
+              {
+                "id": "temple",
+                "name": "Santuario",
+                "kind": "religion",
+                "point": [
+                  140,
+                  270
+                ],
+                "from": {
+                  "year": 20,
+                  "era": "BCE"
+                },
+                "to": {
+                  "year": 120,
+                  "era": "CE"
+                },
+                "source": "Ejemplo ficticio original · instituciones, vínculos y fechas inventados.",
+                "certainty": "synthetic"
+              },
+              {
+                "id": "school",
+                "name": "Escuela",
+                "kind": "education",
+                "point": [
+                  860,
+                  270
+                ],
+                "from": {
+                  "year": 15,
+                  "era": "CE"
+                },
+                "to": {
+                  "year": 120,
+                  "era": "CE"
+                },
+                "source": "Ejemplo ficticio original · instituciones, vínculos y fechas inventados.",
+                "certainty": "synthetic"
+              },
+              {
+                "id": "market",
+                "name": "Mercado",
+                "kind": "economy",
+                "point": [
+                  140,
+                  490
+                ],
+                "from": {
+                  "year": 20,
+                  "era": "BCE"
+                },
+                "to": {
+                  "year": 120,
+                  "era": "CE"
+                },
+                "source": "Ejemplo ficticio original · instituciones, vínculos y fechas inventados.",
+                "certainty": "synthetic"
+              },
+              {
+                "id": "court",
+                "name": "Tribunal",
+                "kind": "justice",
+                "point": [
+                  860,
+                  490
+                ],
+                "from": {
+                  "year": 30,
+                  "era": "CE"
+                },
+                "to": {
+                  "year": 120,
+                  "era": "CE"
+                },
+                "source": "Ejemplo ficticio original · instituciones, vínculos y fechas inventados.",
+                "certainty": "synthetic"
+              },
+              {
+                "id": "community",
+                "name": "Habitantes",
+                "kind": "community",
+                "point": [
+                  500,
+                  300
+                ],
+                "from": {
+                  "year": 20,
+                  "era": "BCE"
+                },
+                "to": {
+                  "year": 120,
+                  "era": "CE"
+                },
+                "source": "Ejemplo ficticio original · instituciones, vínculos y fechas inventados.",
+                "certainty": "synthetic"
+              }
+            ],
+            "links": [
+              {
+                "id": "mandate",
+                "name": "Mandato del consejo",
+                "kind": "authority",
+                "origin": "council",
+                "destination": "market",
+                "from": {
+                  "year": 20,
+                  "era": "BCE"
+                },
+                "to": {
+                  "year": 65,
+                  "era": "CE"
+                },
+                "source": "Ejemplo ficticio original · instituciones, vínculos y fechas inventados.",
+                "certainty": "synthetic"
+              },
+              {
+                "id": "voice",
+                "name": "Participación comunitaria",
+                "kind": "participation",
+                "origin": "community",
+                "destination": "council",
+                "from": {
+                  "year": 5,
+                  "era": "CE"
+                },
+                "to": {
+                  "year": 120,
+                  "era": "CE"
+                },
+                "source": "Ejemplo ficticio original · instituciones, vínculos y fechas inventados.",
+                "certainty": "synthetic"
+              },
+              {
+                "id": "ritual",
+                "name": "Servicios comunitarios",
+                "kind": "service",
+                "origin": "temple",
+                "destination": "community",
+                "from": {
+                  "year": 20,
+                  "era": "BCE"
+                },
+                "to": {
+                  "year": 120,
+                  "era": "CE"
+                },
+                "source": "Ejemplo ficticio original · instituciones, vínculos y fechas inventados.",
+                "certainty": "synthetic"
+              },
+              {
+                "id": "teach",
+                "name": "Aprendizaje",
+                "kind": "learning",
+                "origin": "school",
+                "destination": "community",
+                "from": {
+                  "year": 15,
+                  "era": "CE"
+                },
+                "to": {
+                  "year": 120,
+                  "era": "CE"
+                },
+                "source": "Ejemplo ficticio original · instituciones, vínculos y fechas inventados.",
+                "certainty": "synthetic"
+              },
+              {
+                "id": "produce",
+                "name": "Distribución de bienes",
+                "kind": "resource",
+                "origin": "market",
+                "destination": "community",
+                "from": {
+                  "year": 20,
+                  "era": "BCE"
+                },
+                "to": {
+                  "year": 120,
+                  "era": "CE"
+                },
+                "source": "Ejemplo ficticio original · instituciones, vínculos y fechas inventados.",
+                "certainty": "synthetic"
+              },
+              {
+                "id": "law",
+                "name": "Resolución de disputas",
+                "kind": "adjudication",
+                "origin": "court",
+                "destination": "community",
+                "from": {
+                  "year": 30,
+                  "era": "CE"
+                },
+                "to": {
+                  "year": 120,
+                  "era": "CE"
+                },
+                "source": "Ejemplo ficticio original · instituciones, vínculos y fechas inventados.",
+                "certainty": "synthetic"
+              },
+              {
+                "id": "new-law",
+                "name": "Delegación de autoridad",
+                "kind": "authority",
+                "origin": "council",
+                "destination": "court",
+                "from": {
+                  "year": 65,
+                  "era": "CE"
+                },
+                "to": {
+                  "year": 120,
+                  "era": "CE"
+                },
+                "source": "Ejemplo ficticio original · instituciones, vínculos y fechas inventados.",
+                "certainty": "synthetic"
+              }
+            ]
+          }
+        }
+      ],
+      "academic": {
+        "discipline": "history",
+        "mode": "illustration",
+        "objective": "Distinguir instituciones y sus relaciones en una sociedad ficticia.",
+        "provenance": "Ejemplo ficticio original · instituciones, vínculos y fechas inventados.",
+        "topic": "Transmisión de conocimiento",
+        "limits": "Diagrama cualitativo. Las instituciones y fechas son inventadas; no representa una civilización real ni una jerarquía universal.",
+        "sources": [
+          {
+            "kind": "synthetic",
+            "title": "Ejemplo ficticio original · instituciones, vínculos y fechas inventados."
+          }
+        ]
+      }
+    }
+  ]
+}
