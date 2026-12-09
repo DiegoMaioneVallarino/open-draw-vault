@@ -634,3 +634,7 @@ Six illustrative daily-life activities across nine cultures and 27 optional peri
 
 ### v0.57.4 — Clothing, Objects & Technology
 Nine illustrated material-culture kits, 36 new assets, four new garment silhouettes, portable objects and optional wardrobe/prop selection in Daily Life. See [documentation](docs/academic/material-culture.md).
+
+### v0.57.5 — Ancient & Medieval City Builder
+
+Generate compact or riverside synthetic towns from nine cultural contexts and 27 optional period profiles. The inspector previews and inserts three editable shots sharing one persistent terrain and initial cast. Four districts, roads, fields, optional walls with four openings, water and a bridge are ordinary terrain features; buildings and inhabitants remain editable actors. See [city builder](docs/academic/city-builder.md).

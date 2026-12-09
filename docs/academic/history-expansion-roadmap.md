@@ -1,6 +1,6 @@
 # History Expansion — extended roadmap (16 builds)
 
-The four original versions remain in place. Twelve incremental minor-release patches expand the phase without renumbering Geopolitics (v0.60+) or other disciplines. The global plan changes from 60 to 72 stages; at v0.57.4, 26 are complete, including 6 of 16 History stages. Physics v0.50–0.51 remains deferred. All future stages are proposals, not implemented functionality.
+The four original versions remain in place. Twelve incremental minor-release patches expand the phase without renumbering Geopolitics (v0.60+) or other disciplines. The global plan changes from 60 to 72 stages; at v0.57.5, 27 are complete, including 7 of 16 History stages. Physics v0.50–0.51 remains deferred. All future stages are proposals, not implemented functionality.
 
 | Version | Name | Deliverable / acceptance criterion |
 |---|---|---|
@@ -10,7 +10,7 @@ The four original versions remain in place. Twelve incremental minor-release pat
 | 0.57.2 | Civilizations & Periods | Done: 27 approximate period profiles, regional metadata, optional scene context, culture-only and eight editorial style rules, live advisory audit, report JSON and six dated scene examples. Period-specific new asset artwork remains planned. |
 | 0.57.3 | Daily Life & Social Structures | Done: six illustrative activity layouts across nine cultural contexts, 12 generic workstation/portable assets, occupation-aware cast selection, optional period and role labels, seekable prop use and market transfer, six editable demo scenes. Historically specific costumes, social institutions and attested workflows remain planned. |
 | 0.57.4 | Clothing, Objects & Technology | Done: 36 illustrative resources (nine clothing figures, 27 portable objects), four new garment forms, optional daily-life kits, one additional editorial date rule and nine gallery scenes. New transportation mechanisms and detailed chronological costume verification remain deferred. |
-| 0.57.5 | Ancient & Medieval City Builder | Districts, gates, water, farms, roads; layered layouts, reproducible seed and editable actors. |
+| 0.57.5 | Ancient & Medieval City Builder | Done: two synthetic layouts, four districts, 8–16 district buildings, optional wall geometry with four gaps, fields, river bridge or reservoir, 0–12 inhabitants, checked pedestrian segments, three views sharing a persistent terrain and actor IDs. |
 | 0.58.0 | Modern & Industrial Worlds | Factories, rail, urbanization and modern scenes. |
 | 0.58.1 | Trade & Migration | Networks, goods, flows, routes and uncertainty; dated quantities only with declared sources. |
 | 0.58.2 | Historical Institutions | Governance, religion, education and economies; institutional diagrams without flattening cultural diversity. |
