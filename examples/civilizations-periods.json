@@ -1,0 +1,1338 @@
+{
+  "version": 2,
+  "title": "Civilizaciones y periodos",
+  "scenes": [
+    {
+      "sceneId": "period-egypt",
+      "narration": "",
+      "name": "Reino Nuevo · 1310 a. C.",
+      "duration": 3,
+      "background": "culture-nile",
+      "animals": [
+        {
+          "id": "history-architecture-egypt-river-quay",
+          "actorId": "period-egypt-a1",
+          "assetId": "history-architecture-egypt-river-quay",
+          "x": 120,
+          "y": 385,
+          "scale": 1.008,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 1007957884
+          }
+        },
+        {
+          "id": "history-architecture-egypt-mudbrick-house",
+          "actorId": "period-egypt-a2",
+          "assetId": "history-architecture-egypt-mudbrick-house",
+          "x": 360,
+          "y": 395,
+          "scale": 1.008,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 736990637
+          }
+        },
+        {
+          "id": "history-architecture-egypt-pylon-temple",
+          "actorId": "period-egypt-a3",
+          "assetId": "history-architecture-egypt-pylon-temple",
+          "x": 600,
+          "y": 385,
+          "scale": 1.1592,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 1149667950
+          }
+        },
+        {
+          "id": "history-architecture-egypt-mudbrick-house",
+          "actorId": "period-egypt-a4",
+          "assetId": "history-architecture-egypt-mudbrick-house",
+          "x": 840,
+          "y": 395,
+          "scale": 1.008,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 48514856
+          }
+        },
+        {
+          "id": "culture-egypt-prop-jar",
+          "actorId": "period-egypt-a5",
+          "assetId": "culture-egypt-prop-jar",
+          "x": 282.5,
+          "y": 446,
+          "scale": 0.43127571381162855,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "culture-egypt-prop-basket",
+          "actorId": "period-egypt-a6",
+          "assetId": "culture-egypt-prop-basket",
+          "x": 677.5,
+          "y": 459,
+          "scale": 0.38466938817407936,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "culture-egypt-person-farmer",
+          "actorId": "period-egypt-a7",
+          "assetId": "culture-egypt-person-farmer",
+          "x": 200,
+          "y": 478,
+          "scale": 0.6487106205546297,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "motionPhase": 261,
+            "motionClip": "walk"
+          },
+          "actions": [
+            {
+              "type": "move",
+              "start": 0,
+              "length": 3,
+              "x": 260,
+              "y": 478
+            }
+          ]
+        },
+        {
+          "id": "culture-egypt-person-scribe",
+          "actorId": "period-egypt-a8",
+          "assetId": "culture-egypt-person-scribe",
+          "x": 480,
+          "y": 499,
+          "scale": 0.6902752435533329,
+          "animation": "idle",
+          "flip": true,
+          "parameters": {
+            "motionPhase": 214,
+            "motionClip": "still"
+          }
+        },
+        {
+          "id": "culture-egypt-person-farmer",
+          "actorId": "period-egypt-a9",
+          "assetId": "culture-egypt-person-farmer",
+          "x": 760,
+          "y": 478,
+          "scale": 0.6982526245177724,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "motionPhase": 29,
+            "motionClip": "still"
+          }
+        }
+      ],
+      "typography": [
+        {
+          "id": "history-title",
+          "type": "label",
+          "text": "Reino Nuevo · 1310 a. C.",
+          "space": "screen",
+          "x": 480,
+          "y": 34,
+          "dx": 0,
+          "dy": -80,
+          "size": 21,
+          "rotation": 0,
+          "color": "#f3ead5",
+          "background": "#24383b",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 3,
+          "fade": 0
+        },
+        {
+          "id": "history-disclaimer",
+          "type": "label",
+          "text": "Ilustración estilizada · no reconstrucción arqueológica",
+          "space": "screen",
+          "x": 480,
+          "y": 524,
+          "dx": 0,
+          "dy": -80,
+          "size": 11,
+          "rotation": 0,
+          "color": "#f3ead5",
+          "background": "#24383b",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 3,
+          "fade": 0
+        },
+        {
+          "id": "period-audit",
+          "type": "label",
+          "text": "Contexto cultural general · autenticidad no verificada",
+          "space": "screen",
+          "x": 480,
+          "y": 66,
+          "dx": 0,
+          "dy": -80,
+          "size": 15,
+          "rotation": 0,
+          "color": "#f3ead5",
+          "background": "#24383b",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 3,
+          "fade": 0
+        }
+      ],
+      "academic": {
+        "discipline": "history",
+        "mode": "illustration",
+        "objective": "Mostrar una composición didáctica de arquitectura, habitantes y cultura material.",
+        "provenance": "Composición generada a partir de recursos vectoriales de Open Draw Vault.",
+        "topic": "Reino Nuevo · 1310 a. C.",
+        "limits": "Escena sintética inspirada en un contexto cultural amplio. No corresponde a un lugar, una fecha, una población ni una reconstrucción arqueológica documentada. Vestimenta, arquitectura y proporciones son aproximaciones gráficas.",
+        "sources": [
+          {
+            "kind": "synthetic",
+            "title": "Recursos culturales originales de Open Draw Vault"
+          },
+          {
+            "kind": "reference",
+            "title": "Guía cronológica del Metropolitan Museum of Art (referencia general)",
+            "locator": "https://artistproject.metmuseum.org/toah/ht/03/afe.html"
+          }
+        ]
+      },
+      "historicalContext": {
+        "periodId": "egypt-new-kingdom",
+        "date": {
+          "year": 1310,
+          "era": "BCE"
+        }
+      },
+      "atmosphere": false,
+      "lighting": 0
+    },
+    {
+      "sceneId": "period-greece",
+      "narration": "",
+      "name": "Grecia clásica · 402 a. C.",
+      "duration": 3,
+      "background": "culture-rome",
+      "animals": [
+        {
+          "id": "history-architecture-greece-fountain",
+          "actorId": "period-greece-a1",
+          "assetId": "history-architecture-greece-fountain",
+          "x": 120,
+          "y": 385,
+          "scale": 1.008,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 613571190
+          }
+        },
+        {
+          "id": "history-architecture-greece-courtyard-house",
+          "actorId": "period-greece-a2",
+          "assetId": "history-architecture-greece-courtyard-house",
+          "x": 360,
+          "y": 395,
+          "scale": 1.008,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 1010648370
+          }
+        },
+        {
+          "id": "history-architecture-greece-temple",
+          "actorId": "period-greece-a3",
+          "assetId": "history-architecture-greece-temple",
+          "x": 600,
+          "y": 385,
+          "scale": 1.1592,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 2029953901
+          }
+        },
+        {
+          "id": "history-architecture-greece-courtyard-house",
+          "actorId": "period-greece-a4",
+          "assetId": "history-architecture-greece-courtyard-house",
+          "x": 840,
+          "y": 395,
+          "scale": 1.008,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 1220247896
+          }
+        },
+        {
+          "id": "history-greece-amphora",
+          "actorId": "period-greece-a5",
+          "assetId": "history-greece-amphora",
+          "x": 282.5,
+          "y": 446,
+          "scale": 0.45566024344414474,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "history-greece-amphora",
+          "actorId": "period-greece-a6",
+          "assetId": "history-greece-amphora",
+          "x": 677.5,
+          "y": 459,
+          "scale": 0.3988204835401848,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "history-greece-merchant",
+          "actorId": "period-greece-a7",
+          "assetId": "history-greece-merchant",
+          "x": 200,
+          "y": 478,
+          "scale": 0.7241079971543513,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "motionPhase": 30,
+            "motionClip": "walk"
+          },
+          "actions": [
+            {
+              "type": "move",
+              "start": 0,
+              "length": 3,
+              "x": 260,
+              "y": 478
+            }
+          ]
+        },
+        {
+          "id": "history-greece-merchant",
+          "actorId": "period-greece-a8",
+          "assetId": "history-greece-merchant",
+          "x": 480,
+          "y": 499,
+          "scale": 0.6118632095167413,
+          "animation": "idle",
+          "flip": true,
+          "parameters": {
+            "motionPhase": 138,
+            "motionClip": "still"
+          }
+        },
+        {
+          "id": "history-greece-artisan",
+          "actorId": "period-greece-a9",
+          "assetId": "history-greece-artisan",
+          "x": 760,
+          "y": 478,
+          "scale": 0.6322495671221986,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "motionPhase": 336,
+            "motionClip": "still"
+          }
+        }
+      ],
+      "typography": [
+        {
+          "id": "history-title",
+          "type": "label",
+          "text": "Grecia clásica · 402 a. C.",
+          "space": "screen",
+          "x": 480,
+          "y": 34,
+          "dx": 0,
+          "dy": -80,
+          "size": 21,
+          "rotation": 0,
+          "color": "#f3ead5",
+          "background": "#24383b",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 3,
+          "fade": 0
+        },
+        {
+          "id": "history-disclaimer",
+          "type": "label",
+          "text": "Ilustración estilizada · no reconstrucción arqueológica",
+          "space": "screen",
+          "x": 480,
+          "y": 524,
+          "dx": 0,
+          "dy": -80,
+          "size": 11,
+          "rotation": 0,
+          "color": "#f3ead5",
+          "background": "#24383b",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 3,
+          "fade": 0
+        },
+        {
+          "id": "period-audit",
+          "type": "label",
+          "text": "Contexto cultural general · autenticidad no verificada",
+          "space": "screen",
+          "x": 480,
+          "y": 66,
+          "dx": 0,
+          "dy": -80,
+          "size": 15,
+          "rotation": 0,
+          "color": "#f3ead5",
+          "background": "#24383b",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 3,
+          "fade": 0
+        }
+      ],
+      "academic": {
+        "discipline": "history",
+        "mode": "illustration",
+        "objective": "Mostrar una composición didáctica de arquitectura, habitantes y cultura material.",
+        "provenance": "Composición generada a partir de recursos vectoriales de Open Draw Vault.",
+        "topic": "Grecia clásica · 402 a. C.",
+        "limits": "Escena sintética inspirada en un contexto cultural amplio. No corresponde a un lugar, una fecha, una población ni una reconstrucción arqueológica documentada. Vestimenta, arquitectura y proporciones son aproximaciones gráficas.",
+        "sources": [
+          {
+            "kind": "synthetic",
+            "title": "Recursos culturales originales de Open Draw Vault"
+          },
+          {
+            "kind": "reference",
+            "title": "Guía cronológica del Metropolitan Museum of Art (referencia general)",
+            "locator": "https://www.metmuseum.org/pt/toah/ht/04/eusb"
+          }
+        ]
+      },
+      "historicalContext": {
+        "periodId": "greece-classical",
+        "date": {
+          "year": 402,
+          "era": "BCE"
+        }
+      },
+      "atmosphere": false,
+      "lighting": 0
+    },
+    {
+      "sceneId": "period-rome",
+      "narration": "",
+      "name": "República romana · 400 a. C.",
+      "duration": 3,
+      "background": "culture-rome",
+      "animals": [
+        {
+          "id": "history-architecture-rome-aqueduct",
+          "actorId": "period-rome-a1",
+          "assetId": "history-architecture-rome-aqueduct",
+          "x": 120,
+          "y": 385,
+          "scale": 1.008,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 1786591406
+          }
+        },
+        {
+          "id": "history-architecture-rome-insula",
+          "actorId": "period-rome-a2",
+          "assetId": "history-architecture-rome-insula",
+          "x": 360,
+          "y": 395,
+          "scale": 1.008,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 1454878736
+          }
+        },
+        {
+          "id": "history-architecture-rome-round-temple",
+          "actorId": "period-rome-a3",
+          "assetId": "history-architecture-rome-round-temple",
+          "x": 600,
+          "y": 385,
+          "scale": 1.1592,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 58777027
+          }
+        },
+        {
+          "id": "history-architecture-rome-insula",
+          "actorId": "period-rome-a4",
+          "assetId": "history-architecture-rome-insula",
+          "x": 840,
+          "y": 395,
+          "scale": 1.008,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 1835114012
+          }
+        },
+        {
+          "id": "culture-rome-prop-tablet",
+          "actorId": "period-rome-a5",
+          "assetId": "culture-rome-prop-tablet",
+          "x": 282.5,
+          "y": 446,
+          "scale": 0.39137389142531903,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "culture-rome-prop-tablet",
+          "actorId": "period-rome-a6",
+          "assetId": "culture-rome-prop-tablet",
+          "x": 677.5,
+          "y": 459,
+          "scale": 0.4389123097015545,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "culture-rome-person-merchant",
+          "actorId": "period-rome-a7",
+          "assetId": "culture-rome-person-merchant",
+          "x": 200,
+          "y": 478,
+          "scale": 0.6258774022688157,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "motionPhase": 95,
+            "motionClip": "walk"
+          },
+          "actions": [
+            {
+              "type": "move",
+              "start": 0,
+              "length": 3,
+              "x": 260,
+              "y": 478
+            }
+          ]
+        },
+        {
+          "id": "culture-rome-person-senator",
+          "actorId": "period-rome-a8",
+          "assetId": "culture-rome-person-senator",
+          "x": 480,
+          "y": 499,
+          "scale": 0.6692361310590058,
+          "animation": "idle",
+          "flip": true,
+          "parameters": {
+            "motionPhase": 181,
+            "motionClip": "still"
+          }
+        },
+        {
+          "id": "culture-rome-person-citizen",
+          "actorId": "period-rome-a9",
+          "assetId": "culture-rome-person-citizen",
+          "x": 760,
+          "y": 478,
+          "scale": 0.6041922974749468,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "motionPhase": 97,
+            "motionClip": "still"
+          }
+        }
+      ],
+      "typography": [
+        {
+          "id": "history-title",
+          "type": "label",
+          "text": "República romana · 400 a. C.",
+          "space": "screen",
+          "x": 480,
+          "y": 34,
+          "dx": 0,
+          "dy": -80,
+          "size": 21,
+          "rotation": 0,
+          "color": "#f3ead5",
+          "background": "#24383b",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 3,
+          "fade": 0
+        },
+        {
+          "id": "history-disclaimer",
+          "type": "label",
+          "text": "Ilustración estilizada · no reconstrucción arqueológica",
+          "space": "screen",
+          "x": 480,
+          "y": 524,
+          "dx": 0,
+          "dy": -80,
+          "size": 11,
+          "rotation": 0,
+          "color": "#f3ead5",
+          "background": "#24383b",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 3,
+          "fade": 0
+        },
+        {
+          "id": "period-audit",
+          "type": "label",
+          "text": "Ejemplo de revisión · forma arquitectónica tardía",
+          "space": "screen",
+          "x": 480,
+          "y": 66,
+          "dx": 0,
+          "dy": -80,
+          "size": 15,
+          "rotation": 0,
+          "color": "#f3ead5",
+          "background": "#754d38",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 3,
+          "fade": 0
+        }
+      ],
+      "academic": {
+        "discipline": "history",
+        "mode": "illustration",
+        "objective": "Mostrar una composición didáctica de arquitectura, habitantes y cultura material.",
+        "provenance": "Composición generada a partir de recursos vectoriales de Open Draw Vault.",
+        "topic": "República romana · 400 a. C.",
+        "limits": "Escena sintética inspirada en un contexto cultural amplio. No corresponde a un lugar, una fecha, una población ni una reconstrucción arqueológica documentada. Vestimenta, arquitectura y proporciones son aproximaciones gráficas.",
+        "sources": [
+          {
+            "kind": "synthetic",
+            "title": "Recursos culturales originales de Open Draw Vault"
+          },
+          {
+            "kind": "reference",
+            "title": "Guía cronológica del Metropolitan Museum of Art (referencia general)",
+            "locator": "https://artistproject.metmuseum.org/toah/ht/04/eust.html"
+          }
+        ]
+      },
+      "historicalContext": {
+        "periodId": "rome-republic",
+        "date": {
+          "year": 400,
+          "era": "BCE"
+        }
+      },
+      "atmosphere": false,
+      "lighting": 0
+    },
+    {
+      "sceneId": "period-japan",
+      "narration": "",
+      "name": "Heian · 989 d. C.",
+      "duration": 3,
+      "background": "cherry-garden",
+      "animals": [
+        {
+          "id": "history-architecture-japan-castle",
+          "actorId": "period-japan-a1",
+          "assetId": "history-architecture-japan-castle",
+          "x": 120,
+          "y": 385,
+          "scale": 1.008,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 375980629
+          }
+        },
+        {
+          "id": "history-architecture-japan-wood-house",
+          "actorId": "period-japan-a2",
+          "assetId": "history-architecture-japan-wood-house",
+          "x": 360,
+          "y": 395,
+          "scale": 1.008,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 333951494
+          }
+        },
+        {
+          "id": "history-architecture-japan-shrine",
+          "actorId": "period-japan-a3",
+          "assetId": "history-architecture-japan-shrine",
+          "x": 600,
+          "y": 385,
+          "scale": 1.1592,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 1666902529
+          }
+        },
+        {
+          "id": "history-architecture-japan-wood-house",
+          "actorId": "period-japan-a4",
+          "assetId": "history-architecture-japan-wood-house",
+          "x": 840,
+          "y": 395,
+          "scale": 1.008,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 535389389
+          }
+        },
+        {
+          "id": "lib-basket-1v5htbk",
+          "actorId": "period-japan-a5",
+          "assetId": "lib-basket-1v5htbk",
+          "x": 282.5,
+          "y": 446,
+          "scale": 0.41016884468961506,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "lib-table-1f3j78g",
+          "actorId": "period-japan-a6",
+          "assetId": "lib-table-1f3j78g",
+          "x": 677.5,
+          "y": 459,
+          "scale": 0.42740925424266607,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "lib-japan-person-artesano",
+          "actorId": "period-japan-a7",
+          "assetId": "lib-japan-person-artesano",
+          "x": 200,
+          "y": 478,
+          "scale": 0.6631714447634295,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "motionPhase": 16,
+            "motionClip": "walk"
+          },
+          "actions": [
+            {
+              "type": "move",
+              "start": 0,
+              "length": 3,
+              "x": 260,
+              "y": 478
+            }
+          ]
+        },
+        {
+          "id": "lib-japan-person-viajero",
+          "actorId": "period-japan-a8",
+          "assetId": "lib-japan-person-viajero",
+          "x": 480,
+          "y": 499,
+          "scale": 0.650767554435879,
+          "animation": "idle",
+          "flip": true,
+          "parameters": {
+            "motionPhase": 291,
+            "motionClip": "still"
+          }
+        },
+        {
+          "id": "lib-japan-person-mercader",
+          "actorId": "period-japan-a9",
+          "assetId": "lib-japan-person-mercader",
+          "x": 760,
+          "y": 478,
+          "scale": 0.7492946922197006,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "motionPhase": 46,
+            "motionClip": "still"
+          }
+        }
+      ],
+      "typography": [
+        {
+          "id": "history-title",
+          "type": "label",
+          "text": "Heian · 989 d. C.",
+          "space": "screen",
+          "x": 480,
+          "y": 34,
+          "dx": 0,
+          "dy": -80,
+          "size": 21,
+          "rotation": 0,
+          "color": "#f3ead5",
+          "background": "#24383b",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 3,
+          "fade": 0
+        },
+        {
+          "id": "history-disclaimer",
+          "type": "label",
+          "text": "Ilustración estilizada · no reconstrucción arqueológica",
+          "space": "screen",
+          "x": 480,
+          "y": 524,
+          "dx": 0,
+          "dy": -80,
+          "size": 11,
+          "rotation": 0,
+          "color": "#f3ead5",
+          "background": "#24383b",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 3,
+          "fade": 0
+        },
+        {
+          "id": "period-audit",
+          "type": "label",
+          "text": "Ejemplo de revisión · forma arquitectónica tardía",
+          "space": "screen",
+          "x": 480,
+          "y": 66,
+          "dx": 0,
+          "dy": -80,
+          "size": 15,
+          "rotation": 0,
+          "color": "#f3ead5",
+          "background": "#754d38",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 3,
+          "fade": 0
+        }
+      ],
+      "academic": {
+        "discipline": "history",
+        "mode": "illustration",
+        "objective": "Mostrar una composición didáctica de arquitectura, habitantes y cultura material.",
+        "provenance": "Composición generada a partir de recursos vectoriales de Open Draw Vault.",
+        "topic": "Heian · 989 d. C.",
+        "limits": "Escena sintética inspirada en un contexto cultural amplio. No corresponde a un lugar, una fecha, una población ni una reconstrucción arqueológica documentada. Vestimenta, arquitectura y proporciones son aproximaciones gráficas.",
+        "sources": [
+          {
+            "kind": "synthetic",
+            "title": "Recursos culturales originales de Open Draw Vault"
+          },
+          {
+            "kind": "reference",
+            "title": "Guía cronológica del Metropolitan Museum of Art (referencia general)",
+            "locator": "https://artistproject.metmuseum.org/toah/ht/07/eaj.html"
+          }
+        ]
+      },
+      "historicalContext": {
+        "periodId": "japan-heian",
+        "date": {
+          "year": 989,
+          "era": "CE"
+        }
+      },
+      "atmosphere": false,
+      "lighting": 0
+    },
+    {
+      "sceneId": "period-china",
+      "narration": "",
+      "name": "Song · 1119 d. C.",
+      "duration": 3,
+      "background": "rice-terraces",
+      "animals": [
+        {
+          "id": "history-architecture-china-bridge",
+          "actorId": "period-china-a1",
+          "assetId": "history-architecture-china-bridge",
+          "x": 120,
+          "y": 385,
+          "scale": 1.008,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 1883104360
+          }
+        },
+        {
+          "id": "history-architecture-china-courtyard-house",
+          "actorId": "period-china-a2",
+          "assetId": "history-architecture-china-courtyard-house",
+          "x": 360,
+          "y": 395,
+          "scale": 1.008,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 1321961785
+          }
+        },
+        {
+          "id": "history-architecture-china-pagoda",
+          "actorId": "period-china-a3",
+          "assetId": "history-architecture-china-pagoda",
+          "x": 600,
+          "y": 385,
+          "scale": 1.1592,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 486815660
+          }
+        },
+        {
+          "id": "history-architecture-china-courtyard-house",
+          "actorId": "period-china-a4",
+          "assetId": "history-architecture-china-courtyard-house",
+          "x": 840,
+          "y": 395,
+          "scale": 1.008,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 245860627
+          }
+        },
+        {
+          "id": "lib-book-4v20wp",
+          "actorId": "period-china-a5",
+          "assetId": "lib-book-4v20wp",
+          "x": 282.5,
+          "y": 446,
+          "scale": 0.46479925743304196,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "lib-vessel-zopuhd",
+          "actorId": "period-china-a6",
+          "assetId": "lib-vessel-zopuhd",
+          "x": 677.5,
+          "y": 459,
+          "scale": 0.446138470149599,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "lib-china-person-mercader",
+          "actorId": "period-china-a7",
+          "assetId": "lib-china-person-mercader",
+          "x": 200,
+          "y": 478,
+          "scale": 0.6170463424874469,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "motionPhase": 212,
+            "motionClip": "walk"
+          },
+          "actions": [
+            {
+              "type": "move",
+              "start": 0,
+              "length": 3,
+              "x": 260,
+              "y": 478
+            }
+          ]
+        },
+        {
+          "id": "lib-china-person-artesano",
+          "actorId": "period-china-a8",
+          "assetId": "lib-china-person-artesano",
+          "x": 480,
+          "y": 499,
+          "scale": 0.6533226739615202,
+          "animation": "idle",
+          "flip": true,
+          "parameters": {
+            "motionPhase": 130,
+            "motionClip": "still"
+          }
+        },
+        {
+          "id": "lib-china-person-dignatario",
+          "actorId": "period-china-a9",
+          "assetId": "lib-china-person-dignatario",
+          "x": 760,
+          "y": 478,
+          "scale": 0.6933233812451363,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "motionPhase": 251,
+            "motionClip": "still"
+          }
+        }
+      ],
+      "typography": [
+        {
+          "id": "history-title",
+          "type": "label",
+          "text": "Song · 1119 d. C.",
+          "space": "screen",
+          "x": 480,
+          "y": 34,
+          "dx": 0,
+          "dy": -80,
+          "size": 21,
+          "rotation": 0,
+          "color": "#f3ead5",
+          "background": "#24383b",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 3,
+          "fade": 0
+        },
+        {
+          "id": "history-disclaimer",
+          "type": "label",
+          "text": "Ilustración estilizada · no reconstrucción arqueológica",
+          "space": "screen",
+          "x": 480,
+          "y": 524,
+          "dx": 0,
+          "dy": -80,
+          "size": 11,
+          "rotation": 0,
+          "color": "#f3ead5",
+          "background": "#24383b",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 3,
+          "fade": 0
+        },
+        {
+          "id": "period-audit",
+          "type": "label",
+          "text": "Contexto cultural general · autenticidad no verificada",
+          "space": "screen",
+          "x": 480,
+          "y": 66,
+          "dx": 0,
+          "dy": -80,
+          "size": 15,
+          "rotation": 0,
+          "color": "#f3ead5",
+          "background": "#24383b",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 3,
+          "fade": 0
+        }
+      ],
+      "academic": {
+        "discipline": "history",
+        "mode": "illustration",
+        "objective": "Mostrar una composición didáctica de arquitectura, habitantes y cultura material.",
+        "provenance": "Composición generada a partir de recursos vectoriales de Open Draw Vault.",
+        "topic": "Song · 1119 d. C.",
+        "limits": "Escena sintética inspirada en un contexto cultural amplio. No corresponde a un lugar, una fecha, una población ni una reconstrucción arqueológica documentada. Vestimenta, arquitectura y proporciones son aproximaciones gráficas.",
+        "sources": [
+          {
+            "kind": "synthetic",
+            "title": "Recursos culturales originales de Open Draw Vault"
+          },
+          {
+            "kind": "reference",
+            "title": "Guía cronológica del Metropolitan Museum of Art (referencia general)",
+            "locator": "https://www.metmuseum.org/toah/chronology"
+          }
+        ]
+      },
+      "historicalContext": {
+        "periodId": "china-song",
+        "date": {
+          "year": 1119,
+          "era": "CE"
+        }
+      },
+      "atmosphere": false,
+      "lighting": 0
+    },
+    {
+      "sceneId": "period-andes",
+      "narration": "",
+      "name": "Horizonte Tardío · 1466 d. C.",
+      "duration": 3,
+      "background": "alpine",
+      "animals": [
+        {
+          "id": "history-architecture-andes-terraces",
+          "actorId": "period-andes-a1",
+          "assetId": "history-architecture-andes-terraces",
+          "x": 120,
+          "y": 385,
+          "scale": 1.008,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 2067982775
+          }
+        },
+        {
+          "id": "history-architecture-andes-stone-house",
+          "actorId": "period-andes-a2",
+          "assetId": "history-architecture-andes-stone-house",
+          "x": 360,
+          "y": 395,
+          "scale": 1.008,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 1120597952
+          }
+        },
+        {
+          "id": "history-architecture-andes-sun-temple",
+          "actorId": "period-andes-a3",
+          "assetId": "history-architecture-andes-sun-temple",
+          "x": 600,
+          "y": 385,
+          "scale": 1.1592,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 1947916450
+          }
+        },
+        {
+          "id": "history-architecture-andes-stone-house",
+          "actorId": "period-andes-a4",
+          "assetId": "history-architecture-andes-stone-house",
+          "x": 840,
+          "y": 395,
+          "scale": 1.008,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 434855438
+          }
+        },
+        {
+          "id": "lib-bag-6h9uyf",
+          "actorId": "period-andes-a5",
+          "assetId": "lib-bag-6h9uyf",
+          "x": 282.5,
+          "y": 446,
+          "scale": 0.3850327592296526,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "lib-bag-6h9uyf",
+          "actorId": "period-andes-a6",
+          "assetId": "lib-bag-6h9uyf",
+          "x": 677.5,
+          "y": 459,
+          "scale": 0.42787073731422426,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "lib-andes-person-mercader",
+          "actorId": "period-andes-a7",
+          "assetId": "lib-andes-person-mercader",
+          "x": 200,
+          "y": 478,
+          "scale": 0.7387870971579105,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "motionPhase": 80,
+            "motionClip": "walk"
+          },
+          "actions": [
+            {
+              "type": "move",
+              "start": 0,
+              "length": 3,
+              "x": 260,
+              "y": 478
+            }
+          ]
+        },
+        {
+          "id": "lib-andes-person-dignatario",
+          "actorId": "period-andes-a8",
+          "assetId": "lib-andes-person-dignatario",
+          "x": 480,
+          "y": 499,
+          "scale": 0.6543988455436193,
+          "animation": "idle",
+          "flip": true,
+          "parameters": {
+            "motionPhase": 313,
+            "motionClip": "still"
+          }
+        },
+        {
+          "id": "lib-andes-person-artesano",
+          "actorId": "period-andes-a9",
+          "assetId": "lib-andes-person-artesano",
+          "x": 760,
+          "y": 478,
+          "scale": 0.7402358620427548,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "motionPhase": 297,
+            "motionClip": "still"
+          }
+        }
+      ],
+      "typography": [
+        {
+          "id": "history-title",
+          "type": "label",
+          "text": "Horizonte Tardío · 1466 d. C.",
+          "space": "screen",
+          "x": 480,
+          "y": 34,
+          "dx": 0,
+          "dy": -80,
+          "size": 21,
+          "rotation": 0,
+          "color": "#f3ead5",
+          "background": "#24383b",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 3,
+          "fade": 0
+        },
+        {
+          "id": "history-disclaimer",
+          "type": "label",
+          "text": "Ilustración estilizada · no reconstrucción arqueológica",
+          "space": "screen",
+          "x": 480,
+          "y": 524,
+          "dx": 0,
+          "dy": -80,
+          "size": 11,
+          "rotation": 0,
+          "color": "#f3ead5",
+          "background": "#24383b",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 3,
+          "fade": 0
+        },
+        {
+          "id": "period-audit",
+          "type": "label",
+          "text": "Contexto cultural general · autenticidad no verificada",
+          "space": "screen",
+          "x": 480,
+          "y": 66,
+          "dx": 0,
+          "dy": -80,
+          "size": 15,
+          "rotation": 0,
+          "color": "#f3ead5",
+          "background": "#24383b",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 3,
+          "fade": 0
+        }
+      ],
+      "academic": {
+        "discipline": "history",
+        "mode": "illustration",
+        "objective": "Mostrar una composición didáctica de arquitectura, habitantes y cultura material.",
+        "provenance": "Composición generada a partir de recursos vectoriales de Open Draw Vault.",
+        "topic": "Horizonte Tardío · 1466 d. C.",
+        "limits": "Escena sintética inspirada en un contexto cultural amplio. No corresponde a un lugar, una fecha, una población ni una reconstrucción arqueológica documentada. Vestimenta, arquitectura y proporciones son aproximaciones gráficas.",
+        "sources": [
+          {
+            "kind": "synthetic",
+            "title": "Recursos culturales originales de Open Draw Vault"
+          },
+          {
+            "kind": "reference",
+            "title": "Guía cronológica del Metropolitan Museum of Art (referencia general)",
+            "locator": "https://www.metmuseum.org/toah/chronology"
+          }
+        ]
+      },
+      "historicalContext": {
+        "periodId": "andes-late-horizon",
+        "date": {
+          "year": 1466,
+          "era": "CE"
+        }
+      },
+      "atmosphere": false,
+      "lighting": 0
+    }
+  ]
+}

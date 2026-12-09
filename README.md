@@ -625,3 +625,6 @@ Nine cultural contexts (eight reused plus a new nine-asset Greek pack), three se
 ## v0.57.1 — Historical Architecture
 
 36 original historical architecture profiles, nine cultural contexts and four functional categories. Individual editable building assets, parametric finishes, optional integration with historical scene composition, and an architecture gallery of nine scenes. See [documentation](docs/academic/historical-architecture.md) and [History roadmap](docs/academic/history-expansion-roadmap.md). All archetypes are stylized illustrations, not verified archaeological reconstructions.
+
+### v0.57.2 — Civilizations & Periods
+Optional dated cultural context, 27 approximate profiles, advisory per-actor audit, eight editorial style rules and JSON report. See [documentation](docs/academic/civilizations-periods.md).
