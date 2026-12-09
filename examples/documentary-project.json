@@ -1,0 +1,6685 @@
+{
+  "version": 2,
+  "title": "Cómo contar la historia de una ciudad",
+  "scenes": [
+    {
+      "sceneId": "doc-1-title",
+      "narration": "",
+      "name": "Un asentamiento a través del tiempo",
+      "duration": 2,
+      "background": "academic-studio",
+      "animals": [],
+      "documentary": {
+        "kind": "title",
+        "chapterId": "landscape",
+        "chapter": "Un asentamiento a través del tiempo",
+        "shotId": "title"
+      },
+      "typography": [
+        {
+          "id": "chapter-number",
+          "type": "title",
+          "text": "CAPÍTULO 01 / 03",
+          "space": "screen",
+          "x": 480,
+          "y": 132,
+          "dx": 0,
+          "dy": -80,
+          "size": 20,
+          "rotation": 0,
+          "color": "#83cdb2",
+          "background": "#24444a",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 2,
+          "fade": 0
+        },
+        {
+          "id": "chapter-title",
+          "type": "title",
+          "text": "Un asentamiento a través del\ntiempo",
+          "space": "screen",
+          "x": 480,
+          "y": 267,
+          "dx": 0,
+          "dy": -80,
+          "size": 36,
+          "rotation": 0,
+          "color": "#f2eee0",
+          "background": "#24444a",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 2,
+          "fade": 0
+        },
+        {
+          "id": "chapter-notice",
+          "type": "title",
+          "text": "EJERCICIO FICTICIO · NO ES UNA RECONSTRUCCIÓN",
+          "space": "screen",
+          "x": 480,
+          "y": 433,
+          "dx": 0,
+          "dy": -80,
+          "size": 16,
+          "rotation": 0,
+          "color": "#a8c1c6",
+          "background": "#24444a",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 2,
+          "fade": 0
+        }
+      ],
+      "academic": {
+        "discipline": "history",
+        "mode": "illustration",
+        "topic": "Un asentamiento a través del tiempo",
+        "limits": "Título de capítulo; no afirma hechos históricos."
+      },
+      "transition": {
+        "type": "cut",
+        "duration": 0.25
+      }
+    },
+    {
+      "sceneId": "doc-1-shot-1",
+      "narration": "Observamos una aldea ficticia junto a un río.",
+      "name": "El paisaje inicial",
+      "duration": 5,
+      "background": "culture-medieval",
+      "animals": [
+        {
+          "id": "history-architecture-medieval-timber-house",
+          "actorId": "evolution-demo-a1",
+          "assetId": "history-architecture-medieval-timber-house",
+          "x": 262,
+          "y": 119,
+          "scale": 0.6930049531394616,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 424640239
+          }
+        },
+        {
+          "id": "history-architecture-medieval-timber-house",
+          "actorId": "evolution-demo-a2",
+          "assetId": "history-architecture-medieval-timber-house",
+          "x": 391,
+          "y": 119,
+          "scale": 0.7470783847849817,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 1401641396
+          }
+        },
+        {
+          "id": "prop-well",
+          "actorId": "evolution-demo-a18",
+          "assetId": "prop-well",
+          "x": 552,
+          "y": 242,
+          "scale": 0.35,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "culture-medieval-person-peasant",
+          "actorId": "evolution-demo-village-person-0",
+          "assetId": "culture-medieval-person-peasant",
+          "x": 230,
+          "y": 265,
+          "scale": 0.32,
+          "animation": "idle",
+          "flip": false,
+          "actions": [
+            {
+              "type": "move",
+              "start": 0,
+              "length": 5,
+              "x": 252,
+              "y": 265
+            }
+          ]
+        },
+        {
+          "id": "culture-medieval-person-peasant",
+          "actorId": "evolution-demo-village-person-1",
+          "assetId": "culture-medieval-person-peasant",
+          "x": 284,
+          "y": 275,
+          "scale": 0.32,
+          "animation": "idle",
+          "flip": false,
+          "actions": [
+            {
+              "type": "move",
+              "start": 0,
+              "length": 5,
+              "x": 306,
+              "y": 275
+            }
+          ]
+        },
+        {
+          "id": "culture-medieval-person-peasant",
+          "actorId": "evolution-demo-village-person-2",
+          "assetId": "culture-medieval-person-peasant",
+          "x": 338,
+          "y": 265,
+          "scale": 0.32,
+          "animation": "idle",
+          "flip": false,
+          "actions": [
+            {
+              "type": "move",
+              "start": 0,
+              "length": 5,
+              "x": 360,
+              "y": 265
+            }
+          ]
+        }
+      ],
+      "captions": [
+        {
+          "start": 0,
+          "stop": 5,
+          "text": "Observamos una aldea ficticia junto a un río."
+        }
+      ],
+      "documentary": {
+        "kind": "shot",
+        "chapterId": "landscape",
+        "chapter": "Un asentamiento a través del tiempo",
+        "shotId": "village",
+        "template": "historical-evolution",
+        "templateScene": "Aldea agrícola · 1100 d. C.",
+        "claimIds": [
+          "village"
+        ],
+        "evidence": {
+          "kind": "synthetic",
+          "title": "Archivo de Puerto Claro",
+          "limits": "Ejercicio ficticio. Documentos, fechas y afirmaciones inventados. No constituye evidencia histórica.",
+          "sources": [
+            {
+              "id": "register",
+              "title": "Registro del mercado",
+              "kind": "primary",
+              "author": "Escribanía ficticia",
+              "date": {
+                "year": 1450,
+                "era": "CE"
+              },
+              "locator": "Archivo ficticio / registro 12",
+              "license": "Ejemplo original ficticio · uso con el proyecto",
+              "note": ""
+            },
+            {
+              "id": "survey",
+              "title": "Inventario de estructuras",
+              "kind": "material",
+              "author": "Equipo ficticio de excavación",
+              "date": null,
+              "locator": "Archivo ficticio / plano 3",
+              "license": "Ejemplo original ficticio · uso con el proyecto",
+              "note": ""
+            },
+            {
+              "id": "study",
+              "title": "Estudio de cronología urbana",
+              "kind": "secondary",
+              "author": "Investigación ficticia",
+              "date": null,
+              "locator": "Archivo ficticio / estudio 2",
+              "license": "Ejemplo original ficticio · uso con el proyecto",
+              "note": ""
+            },
+            {
+              "id": "drawing",
+              "title": "Ilustración del asentamiento",
+              "kind": "reconstruction",
+              "author": "Open Draw Vault",
+              "date": null,
+              "locator": "Escena ilustrativa original",
+              "license": "Ejemplo original ficticio · uso con el proyecto",
+              "note": ""
+            }
+          ],
+          "claims": [
+            {
+              "id": "market",
+              "statement": "El registro de 1450 menciona un mercado en el asentamiento.",
+              "kind": "fact",
+              "certainty": "declared",
+              "from": {
+                "year": 1450,
+                "era": "CE"
+              },
+              "to": null,
+              "note": ""
+            },
+            {
+              "id": "bridge",
+              "statement": "El puente se habría construido antes de 1450.",
+              "kind": "interpretation",
+              "certainty": "uncertain",
+              "from": {
+                "year": 1400,
+                "era": "CE"
+              },
+              "to": {
+                "year": 1450,
+                "era": "CE"
+              },
+              "note": ""
+            },
+            {
+              "id": "population",
+              "statement": "El asentamiento habría alcanzado cinco mil habitantes.",
+              "kind": "estimate",
+              "certainty": "hypothesis",
+              "from": {
+                "year": 1450,
+                "era": "CE"
+              },
+              "to": null,
+              "note": ""
+            },
+            {
+              "id": "appearance",
+              "statement": "La imagen del mercado representa una posible composición visual del asentamiento.",
+              "kind": "illustration",
+              "certainty": "uncertain",
+              "from": null,
+              "to": null,
+              "note": ""
+            },
+            {
+              "id": "village",
+              "statement": "La aldea ilustrada utiliza una geografía ficticia.",
+              "kind": "illustration",
+              "certainty": "declared",
+              "from": null,
+              "to": null,
+              "note": ""
+            },
+            {
+              "id": "town",
+              "statement": "El escenario preindustrial incorpora mercado y barrios.",
+              "kind": "illustration",
+              "certainty": "declared",
+              "from": null,
+              "to": null,
+              "note": ""
+            },
+            {
+              "id": "industry",
+              "statement": "El escenario industrial conserva el río y cambia los usos del suelo.",
+              "kind": "illustration",
+              "certainty": "declared",
+              "from": null,
+              "to": null,
+              "note": ""
+            },
+            {
+              "id": "network",
+              "statement": "La red ficticia ilustra conexiones entre asentamientos.",
+              "kind": "illustration",
+              "certainty": "declared",
+              "from": null,
+              "to": null,
+              "note": ""
+            },
+            {
+              "id": "institution",
+              "statement": "El diagrama independiente representa vínculos institucionales.",
+              "kind": "illustration",
+              "certainty": "declared",
+              "from": null,
+              "to": null,
+              "note": ""
+            },
+            {
+              "id": "machine",
+              "statement": "El esquema cinemático ilustra transmisión de movimiento.",
+              "kind": "illustration",
+              "certainty": "declared",
+              "from": null,
+              "to": null,
+              "note": ""
+            }
+          ],
+          "links": [
+            {
+              "id": "market-register",
+              "source": "register",
+              "claim": "market",
+              "stance": "support",
+              "locator": "Folio ficticio 12, línea 4",
+              "note": "El registro menciona el mercado; no describe su forma."
+            },
+            {
+              "id": "market-drawing",
+              "source": "drawing",
+              "claim": "market",
+              "stance": "context",
+              "locator": "Escena ilustrativa",
+              "note": "Ayuda a imaginar el espacio. No acredita el hecho."
+            },
+            {
+              "id": "bridge-survey",
+              "source": "survey",
+              "claim": "bridge",
+              "stance": "support",
+              "locator": "Plano ficticio 3, sector B",
+              "note": "La interpretación propuesta sitúa el puente antes de 1450."
+            },
+            {
+              "id": "bridge-study",
+              "source": "study",
+              "claim": "bridge",
+              "stance": "challenge",
+              "locator": "Capítulo ficticio 2, sección 4",
+              "note": "Propone una datación posterior y cuestiona la atribución."
+            },
+            {
+              "id": "appearance-drawing",
+              "source": "drawing",
+              "claim": "appearance",
+              "stance": "context",
+              "locator": "Escena ilustrativa",
+              "note": "Composición gráfica original, sin valor probatorio."
+            }
+          ]
+        }
+      },
+      "worldId": "evolution-demo-village-world",
+      "typography": [
+        {
+          "id": "evolution-title",
+          "type": "label",
+          "text": "Aldea agrícola · 1100 d. C.",
+          "space": "screen",
+          "x": 480,
+          "y": 23,
+          "dx": 0,
+          "dy": -80,
+          "size": 20,
+          "rotation": 0,
+          "color": "#f5e9d0",
+          "background": "#263b40",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 5,
+          "fade": 0
+        },
+        {
+          "id": "evolution-limit",
+          "type": "label",
+          "text": "Asentamiento ficticio · fechas ilustrativas · 6 capas",
+          "space": "screen",
+          "x": 480,
+          "y": 525,
+          "dx": 0,
+          "dy": -80,
+          "size": 12,
+          "rotation": 0,
+          "color": "#f5e9d0",
+          "background": "#263b40",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 5,
+          "fade": 0
+        },
+        {
+          "id": "evolution-river",
+          "type": "label",
+          "text": "Río permanente",
+          "space": "screen",
+          "x": 869,
+          "y": 190,
+          "dx": 0,
+          "dy": -80,
+          "size": 13,
+          "rotation": 0,
+          "color": "#f5e9d0",
+          "background": "#263b40",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 5,
+          "fade": 0
+        },
+        {
+          "id": "evolution-stage",
+          "type": "label",
+          "text": "Agricultura y viviendas",
+          "space": "screen",
+          "x": 480,
+          "y": 310,
+          "dx": 0,
+          "dy": -80,
+          "size": 14,
+          "rotation": 0,
+          "color": "#f5e9d0",
+          "background": "#263b40",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 5,
+          "fade": 0
+        }
+      ],
+      "academic": {
+        "discipline": "history",
+        "mode": "illustration",
+        "objective": "Comparar permanencias, nuevas construcciones y cambios de uso del suelo entre tres estados narrativos.",
+        "provenance": "Recursos originales y composición sintética de Open Draw Vault.",
+        "topic": "Evolución de un asentamiento ficticio",
+        "limits": "Fechas, crecimiento y asentamiento inventados; no es una reconstrucción histórica ni un modelo de población. Los cambios son decisiones editoriales, no una simulación causal. Coordenadas y tamaños ilustrativos.",
+        "sources": [
+          {
+            "kind": "synthetic",
+            "title": "Secuencia urbana ficticia"
+          }
+        ]
+      },
+      "evolutionContext": {
+        "settlementId": "evolution-demo",
+        "stage": "village",
+        "date": {
+          "year": 1100,
+          "era": "CE"
+        },
+        "mode": "synthetic"
+      },
+      "spatial": {
+        "view": "top",
+        "yaw": 0,
+        "terrain": {
+          "features": [
+            {
+              "id": "river",
+              "type": "river",
+              "points": [
+                {
+                  "x": 865,
+                  "y": 0
+                },
+                {
+                  "x": 870,
+                  "y": 130
+                },
+                {
+                  "x": 857,
+                  "y": 270
+                },
+                {
+                  "x": 876,
+                  "y": 410
+                },
+                {
+                  "x": 865,
+                  "y": 540
+                }
+              ],
+              "color": "#71a5b1",
+              "width": 78
+            },
+            {
+              "id": "farm-0",
+              "type": "field",
+              "points": [
+                {
+                  "x": 25,
+                  "y": 46
+                },
+                {
+                  "x": 85,
+                  "y": 46
+                },
+                {
+                  "x": 85,
+                  "y": 171
+                },
+                {
+                  "x": 25,
+                  "y": 171
+                }
+              ],
+              "color": "#b3b476",
+              "width": 1
+            },
+            {
+              "id": "farm-1",
+              "type": "field",
+              "points": [
+                {
+                  "x": 97,
+                  "y": 46
+                },
+                {
+                  "x": 157,
+                  "y": 46
+                },
+                {
+                  "x": 157,
+                  "y": 171
+                },
+                {
+                  "x": 97,
+                  "y": 171
+                }
+              ],
+              "color": "#b3b476",
+              "width": 1
+            },
+            {
+              "id": "farm-2",
+              "type": "field",
+              "points": [
+                {
+                  "x": 25,
+                  "y": 366
+                },
+                {
+                  "x": 85,
+                  "y": 366
+                },
+                {
+                  "x": 85,
+                  "y": 491
+                },
+                {
+                  "x": 25,
+                  "y": 491
+                }
+              ],
+              "color": "#b3b476",
+              "width": 1
+            },
+            {
+              "id": "farm-3",
+              "type": "field",
+              "points": [
+                {
+                  "x": 97,
+                  "y": 366
+                },
+                {
+                  "x": 157,
+                  "y": 366
+                },
+                {
+                  "x": 157,
+                  "y": 491
+                },
+                {
+                  "x": 97,
+                  "y": 491
+                }
+              ],
+              "color": "#b3b476",
+              "width": 1
+            },
+            {
+              "id": "homes",
+              "type": "urban",
+              "points": [
+                {
+                  "x": 198,
+                  "y": 83
+                },
+                {
+                  "x": 462,
+                  "y": 83
+                },
+                {
+                  "x": 462,
+                  "y": 249
+                },
+                {
+                  "x": 198,
+                  "y": 249
+                }
+              ],
+              "color": "#b7ad95",
+              "width": 1
+            },
+            {
+              "id": "main-east-west",
+              "type": "road",
+              "points": [
+                {
+                  "x": 25,
+                  "y": 270
+                },
+                {
+                  "x": 805,
+                  "y": 270
+                }
+              ],
+              "color": "#e2cfa8",
+              "width": 14
+            },
+            {
+              "id": "village-field",
+              "type": "field",
+              "points": [
+                {
+                  "x": 535,
+                  "y": 95
+                },
+                {
+                  "x": 745,
+                  "y": 95
+                },
+                {
+                  "x": 745,
+                  "y": 220
+                },
+                {
+                  "x": 535,
+                  "y": 220
+                }
+              ],
+              "color": "#aab477",
+              "width": 1
+            }
+          ],
+          "baseColor": "#9db18a"
+        }
+      },
+      "atmosphere": false,
+      "lighting": 0,
+      "transition": {
+        "type": "cut",
+        "duration": 0.25
+      }
+    },
+    {
+      "sceneId": "doc-1-shot-2",
+      "narration": "La ciudad ilustrada incorpora un mercado y nuevos barrios.",
+      "name": "La ciudad preindustrial",
+      "duration": 5,
+      "background": "culture-medieval",
+      "animals": [
+        {
+          "id": "history-architecture-medieval-timber-house",
+          "actorId": "evolution-demo-a1",
+          "assetId": "history-architecture-medieval-timber-house",
+          "x": 262,
+          "y": 119,
+          "scale": 0.6930049531394616,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 424640239
+          }
+        },
+        {
+          "id": "history-architecture-medieval-timber-house",
+          "actorId": "evolution-demo-a2",
+          "assetId": "history-architecture-medieval-timber-house",
+          "x": 391,
+          "y": 119,
+          "scale": 0.7470783847849817,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 1401641396
+          }
+        },
+        {
+          "id": "history-architecture-medieval-timber-house",
+          "actorId": "evolution-demo-a3",
+          "assetId": "history-architecture-medieval-timber-house",
+          "x": 264,
+          "y": 213,
+          "scale": 0.7106244358466939,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 1792953678
+          }
+        },
+        {
+          "id": "history-architecture-medieval-timber-house",
+          "actorId": "evolution-demo-a4",
+          "assetId": "history-architecture-medieval-timber-house",
+          "x": 399,
+          "y": 213,
+          "scale": 0.6865683667827398,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 819609615
+          }
+        },
+        {
+          "id": "history-architecture-medieval-church",
+          "actorId": "evolution-demo-a5",
+          "assetId": "history-architecture-medieval-church",
+          "x": 560,
+          "y": 119,
+          "scale": 0.92,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 1493325219
+          }
+        },
+        {
+          "id": "history-architecture-medieval-timber-house",
+          "actorId": "evolution-demo-a6",
+          "assetId": "history-architecture-medieval-timber-house",
+          "x": 699,
+          "y": 119,
+          "scale": 0.7313450193498284,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 1306129654
+          }
+        },
+        {
+          "id": "history-architecture-medieval-timber-house",
+          "actorId": "evolution-demo-a7",
+          "assetId": "history-architecture-medieval-timber-house",
+          "x": 560,
+          "y": 213,
+          "scale": 0.6890921898419038,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 505408074
+          }
+        },
+        {
+          "id": "history-architecture-medieval-timber-house",
+          "actorId": "evolution-demo-a8",
+          "assetId": "history-architecture-medieval-timber-house",
+          "x": 690,
+          "y": 213,
+          "scale": 0.679164931178093,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 243906549
+          }
+        },
+        {
+          "id": "history-architecture-medieval-market-hall",
+          "actorId": "evolution-demo-a9",
+          "assetId": "history-architecture-medieval-market-hall",
+          "x": 260,
+          "y": 327,
+          "scale": 0.92,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 1244211483
+          }
+        },
+        {
+          "id": "history-architecture-medieval-timber-house",
+          "actorId": "evolution-demo-a10",
+          "assetId": "history-architecture-medieval-timber-house",
+          "x": 397,
+          "y": 327,
+          "scale": 0.7182126906700432,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 1128646942
+          }
+        },
+        {
+          "id": "history-architecture-medieval-timber-house",
+          "actorId": "evolution-demo-a11",
+          "assetId": "history-architecture-medieval-timber-house",
+          "x": 261,
+          "y": 421,
+          "scale": 0.7464006416965276,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 1778026647
+          }
+        },
+        {
+          "id": "history-architecture-medieval-timber-house",
+          "actorId": "evolution-demo-a12",
+          "assetId": "history-architecture-medieval-timber-house",
+          "x": 400,
+          "y": 421,
+          "scale": 0.6884879148099572,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 52355243
+          }
+        },
+        {
+          "id": "history-architecture-medieval-market-hall",
+          "actorId": "evolution-demo-a13",
+          "assetId": "history-architecture-medieval-market-hall",
+          "x": 566,
+          "y": 327,
+          "scale": 0.92,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 1057583572
+          }
+        },
+        {
+          "id": "history-architecture-medieval-timber-house",
+          "actorId": "evolution-demo-a14",
+          "assetId": "history-architecture-medieval-timber-house",
+          "x": 697,
+          "y": 327,
+          "scale": 0.7182951955357567,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 557229595
+          }
+        },
+        {
+          "id": "history-architecture-medieval-timber-house",
+          "actorId": "evolution-demo-a15",
+          "assetId": "history-architecture-medieval-timber-house",
+          "x": 565,
+          "y": 421,
+          "scale": 0.6832333815284074,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 40463780
+          }
+        },
+        {
+          "id": "history-architecture-medieval-timber-house",
+          "actorId": "evolution-demo-a16",
+          "assetId": "history-architecture-medieval-timber-house",
+          "x": 699,
+          "y": 421,
+          "scale": 0.6780703134136274,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 1012020399
+          }
+        },
+        {
+          "id": "history-architecture-medieval-stone-gate",
+          "actorId": "evolution-demo-a17",
+          "assetId": "history-architecture-medieval-stone-gate",
+          "x": 700,
+          "y": 500,
+          "scale": 0.48,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "prop-well",
+          "actorId": "evolution-demo-a18",
+          "assetId": "prop-well",
+          "x": 552,
+          "y": 242,
+          "scale": 0.35,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "history-life-stall",
+          "actorId": "evolution-demo-a19",
+          "assetId": "history-life-stall",
+          "x": 295,
+          "y": 359,
+          "scale": 0.43,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "history-life-pottery",
+          "actorId": "evolution-demo-a20",
+          "assetId": "history-life-pottery",
+          "x": 365,
+          "y": 389,
+          "scale": 0.42,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "culture-medieval-person-peasant",
+          "actorId": "evolution-demo-town-person-0",
+          "assetId": "culture-medieval-person-peasant",
+          "x": 230,
+          "y": 265,
+          "scale": 0.32,
+          "animation": "idle",
+          "flip": false,
+          "actions": [
+            {
+              "type": "move",
+              "start": 0,
+              "length": 5,
+              "x": 252,
+              "y": 265
+            }
+          ]
+        },
+        {
+          "id": "culture-medieval-person-peasant",
+          "actorId": "evolution-demo-town-person-1",
+          "assetId": "culture-medieval-person-peasant",
+          "x": 284,
+          "y": 275,
+          "scale": 0.32,
+          "animation": "idle",
+          "flip": false,
+          "actions": [
+            {
+              "type": "move",
+              "start": 0,
+              "length": 5,
+              "x": 306,
+              "y": 275
+            }
+          ]
+        },
+        {
+          "id": "culture-medieval-person-peasant",
+          "actorId": "evolution-demo-town-person-2",
+          "assetId": "culture-medieval-person-peasant",
+          "x": 338,
+          "y": 265,
+          "scale": 0.32,
+          "animation": "idle",
+          "flip": false,
+          "actions": [
+            {
+              "type": "move",
+              "start": 0,
+              "length": 5,
+              "x": 360,
+              "y": 265
+            }
+          ]
+        },
+        {
+          "id": "culture-medieval-person-peasant",
+          "actorId": "evolution-demo-town-person-3",
+          "assetId": "culture-medieval-person-peasant",
+          "x": 392,
+          "y": 275,
+          "scale": 0.32,
+          "animation": "idle",
+          "flip": false,
+          "actions": [
+            {
+              "type": "move",
+              "start": 0,
+              "length": 5,
+              "x": 414,
+              "y": 275
+            }
+          ]
+        },
+        {
+          "id": "culture-medieval-person-peasant",
+          "actorId": "evolution-demo-town-person-4",
+          "assetId": "culture-medieval-person-peasant",
+          "x": 446,
+          "y": 265,
+          "scale": 0.32,
+          "animation": "idle",
+          "flip": false,
+          "actions": [
+            {
+              "type": "move",
+              "start": 0,
+              "length": 5,
+              "x": 468,
+              "y": 265
+            }
+          ]
+        },
+        {
+          "id": "culture-medieval-person-peasant",
+          "actorId": "evolution-demo-town-person-5",
+          "assetId": "culture-medieval-person-peasant",
+          "x": 500,
+          "y": 275,
+          "scale": 0.32,
+          "animation": "idle",
+          "flip": false,
+          "actions": [
+            {
+              "type": "move",
+              "start": 0,
+              "length": 5,
+              "x": 522,
+              "y": 275
+            }
+          ]
+        }
+      ],
+      "captions": [
+        {
+          "start": 0,
+          "stop": 5,
+          "text": "La ciudad ilustrada incorpora un mercado y nuevos barrios."
+        }
+      ],
+      "documentary": {
+        "kind": "shot",
+        "chapterId": "landscape",
+        "chapter": "Un asentamiento a través del tiempo",
+        "shotId": "town",
+        "template": "historical-evolution",
+        "templateScene": "Ciudad preindustrial · 1450 d. C.",
+        "claimIds": [
+          "town"
+        ],
+        "evidence": {
+          "kind": "synthetic",
+          "title": "Archivo de Puerto Claro",
+          "limits": "Ejercicio ficticio. Documentos, fechas y afirmaciones inventados. No constituye evidencia histórica.",
+          "sources": [
+            {
+              "id": "register",
+              "title": "Registro del mercado",
+              "kind": "primary",
+              "author": "Escribanía ficticia",
+              "date": {
+                "year": 1450,
+                "era": "CE"
+              },
+              "locator": "Archivo ficticio / registro 12",
+              "license": "Ejemplo original ficticio · uso con el proyecto",
+              "note": ""
+            },
+            {
+              "id": "survey",
+              "title": "Inventario de estructuras",
+              "kind": "material",
+              "author": "Equipo ficticio de excavación",
+              "date": null,
+              "locator": "Archivo ficticio / plano 3",
+              "license": "Ejemplo original ficticio · uso con el proyecto",
+              "note": ""
+            },
+            {
+              "id": "study",
+              "title": "Estudio de cronología urbana",
+              "kind": "secondary",
+              "author": "Investigación ficticia",
+              "date": null,
+              "locator": "Archivo ficticio / estudio 2",
+              "license": "Ejemplo original ficticio · uso con el proyecto",
+              "note": ""
+            },
+            {
+              "id": "drawing",
+              "title": "Ilustración del asentamiento",
+              "kind": "reconstruction",
+              "author": "Open Draw Vault",
+              "date": null,
+              "locator": "Escena ilustrativa original",
+              "license": "Ejemplo original ficticio · uso con el proyecto",
+              "note": ""
+            }
+          ],
+          "claims": [
+            {
+              "id": "market",
+              "statement": "El registro de 1450 menciona un mercado en el asentamiento.",
+              "kind": "fact",
+              "certainty": "declared",
+              "from": {
+                "year": 1450,
+                "era": "CE"
+              },
+              "to": null,
+              "note": ""
+            },
+            {
+              "id": "bridge",
+              "statement": "El puente se habría construido antes de 1450.",
+              "kind": "interpretation",
+              "certainty": "uncertain",
+              "from": {
+                "year": 1400,
+                "era": "CE"
+              },
+              "to": {
+                "year": 1450,
+                "era": "CE"
+              },
+              "note": ""
+            },
+            {
+              "id": "population",
+              "statement": "El asentamiento habría alcanzado cinco mil habitantes.",
+              "kind": "estimate",
+              "certainty": "hypothesis",
+              "from": {
+                "year": 1450,
+                "era": "CE"
+              },
+              "to": null,
+              "note": ""
+            },
+            {
+              "id": "appearance",
+              "statement": "La imagen del mercado representa una posible composición visual del asentamiento.",
+              "kind": "illustration",
+              "certainty": "uncertain",
+              "from": null,
+              "to": null,
+              "note": ""
+            },
+            {
+              "id": "village",
+              "statement": "La aldea ilustrada utiliza una geografía ficticia.",
+              "kind": "illustration",
+              "certainty": "declared",
+              "from": null,
+              "to": null,
+              "note": ""
+            },
+            {
+              "id": "town",
+              "statement": "El escenario preindustrial incorpora mercado y barrios.",
+              "kind": "illustration",
+              "certainty": "declared",
+              "from": null,
+              "to": null,
+              "note": ""
+            },
+            {
+              "id": "industry",
+              "statement": "El escenario industrial conserva el río y cambia los usos del suelo.",
+              "kind": "illustration",
+              "certainty": "declared",
+              "from": null,
+              "to": null,
+              "note": ""
+            },
+            {
+              "id": "network",
+              "statement": "La red ficticia ilustra conexiones entre asentamientos.",
+              "kind": "illustration",
+              "certainty": "declared",
+              "from": null,
+              "to": null,
+              "note": ""
+            },
+            {
+              "id": "institution",
+              "statement": "El diagrama independiente representa vínculos institucionales.",
+              "kind": "illustration",
+              "certainty": "declared",
+              "from": null,
+              "to": null,
+              "note": ""
+            },
+            {
+              "id": "machine",
+              "statement": "El esquema cinemático ilustra transmisión de movimiento.",
+              "kind": "illustration",
+              "certainty": "declared",
+              "from": null,
+              "to": null,
+              "note": ""
+            }
+          ],
+          "links": [
+            {
+              "id": "market-register",
+              "source": "register",
+              "claim": "market",
+              "stance": "support",
+              "locator": "Folio ficticio 12, línea 4",
+              "note": "El registro menciona el mercado; no describe su forma."
+            },
+            {
+              "id": "market-drawing",
+              "source": "drawing",
+              "claim": "market",
+              "stance": "context",
+              "locator": "Escena ilustrativa",
+              "note": "Ayuda a imaginar el espacio. No acredita el hecho."
+            },
+            {
+              "id": "bridge-survey",
+              "source": "survey",
+              "claim": "bridge",
+              "stance": "support",
+              "locator": "Plano ficticio 3, sector B",
+              "note": "La interpretación propuesta sitúa el puente antes de 1450."
+            },
+            {
+              "id": "bridge-study",
+              "source": "study",
+              "claim": "bridge",
+              "stance": "challenge",
+              "locator": "Capítulo ficticio 2, sección 4",
+              "note": "Propone una datación posterior y cuestiona la atribución."
+            },
+            {
+              "id": "appearance-drawing",
+              "source": "drawing",
+              "claim": "appearance",
+              "stance": "context",
+              "locator": "Escena ilustrativa",
+              "note": "Composición gráfica original, sin valor probatorio."
+            }
+          ]
+        }
+      },
+      "worldId": "evolution-demo-town-world",
+      "typography": [
+        {
+          "id": "evolution-title",
+          "type": "label",
+          "text": "Ciudad preindustrial · 1450 d. C.",
+          "space": "screen",
+          "x": 480,
+          "y": 23,
+          "dx": 0,
+          "dy": -80,
+          "size": 20,
+          "rotation": 0,
+          "color": "#f5e9d0",
+          "background": "#263b40",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 5,
+          "fade": 0
+        },
+        {
+          "id": "evolution-limit",
+          "type": "label",
+          "text": "Asentamiento ficticio · fechas ilustrativas · 26 capas",
+          "space": "screen",
+          "x": 480,
+          "y": 525,
+          "dx": 0,
+          "dy": -80,
+          "size": 12,
+          "rotation": 0,
+          "color": "#f5e9d0",
+          "background": "#263b40",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 5,
+          "fade": 0
+        },
+        {
+          "id": "evolution-river",
+          "type": "label",
+          "text": "Río permanente",
+          "space": "screen",
+          "x": 869,
+          "y": 190,
+          "dx": 0,
+          "dy": -80,
+          "size": 13,
+          "rotation": 0,
+          "color": "#f5e9d0",
+          "background": "#263b40",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 5,
+          "fade": 0
+        },
+        {
+          "id": "evolution-stage",
+          "type": "label",
+          "text": "Distritos, plaza y murallas",
+          "space": "screen",
+          "x": 480,
+          "y": 310,
+          "dx": 0,
+          "dy": -80,
+          "size": 14,
+          "rotation": 0,
+          "color": "#f5e9d0",
+          "background": "#263b40",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 5,
+          "fade": 0
+        }
+      ],
+      "academic": {
+        "discipline": "history",
+        "mode": "illustration",
+        "objective": "Comparar permanencias, nuevas construcciones y cambios de uso del suelo entre tres estados narrativos.",
+        "provenance": "Recursos originales y composición sintética de Open Draw Vault.",
+        "topic": "Evolución de un asentamiento ficticio",
+        "limits": "Fechas, crecimiento y asentamiento inventados; no es una reconstrucción histórica ni un modelo de población. Los cambios son decisiones editoriales, no una simulación causal. Coordenadas y tamaños ilustrativos.",
+        "sources": [
+          {
+            "kind": "synthetic",
+            "title": "Secuencia urbana ficticia"
+          }
+        ]
+      },
+      "evolutionContext": {
+        "settlementId": "evolution-demo",
+        "stage": "town",
+        "date": {
+          "year": 1450,
+          "era": "CE"
+        },
+        "mode": "synthetic"
+      },
+      "spatial": {
+        "view": "top",
+        "yaw": 0,
+        "terrain": {
+          "features": [
+            {
+              "id": "river",
+              "type": "river",
+              "points": [
+                {
+                  "x": 865,
+                  "y": 0
+                },
+                {
+                  "x": 870,
+                  "y": 130
+                },
+                {
+                  "x": 857,
+                  "y": 270
+                },
+                {
+                  "x": 876,
+                  "y": 410
+                },
+                {
+                  "x": 865,
+                  "y": 540
+                }
+              ],
+              "color": "#71a5b1",
+              "width": 78
+            },
+            {
+              "id": "farm-0",
+              "type": "field",
+              "points": [
+                {
+                  "x": 25,
+                  "y": 46
+                },
+                {
+                  "x": 85,
+                  "y": 46
+                },
+                {
+                  "x": 85,
+                  "y": 171
+                },
+                {
+                  "x": 25,
+                  "y": 171
+                }
+              ],
+              "color": "#b3b476",
+              "width": 1
+            },
+            {
+              "id": "farm-1",
+              "type": "field",
+              "points": [
+                {
+                  "x": 97,
+                  "y": 46
+                },
+                {
+                  "x": 157,
+                  "y": 46
+                },
+                {
+                  "x": 157,
+                  "y": 171
+                },
+                {
+                  "x": 97,
+                  "y": 171
+                }
+              ],
+              "color": "#b3b476",
+              "width": 1
+            },
+            {
+              "id": "farm-2",
+              "type": "field",
+              "points": [
+                {
+                  "x": 25,
+                  "y": 366
+                },
+                {
+                  "x": 85,
+                  "y": 366
+                },
+                {
+                  "x": 85,
+                  "y": 491
+                },
+                {
+                  "x": 25,
+                  "y": 491
+                }
+              ],
+              "color": "#b3b476",
+              "width": 1
+            },
+            {
+              "id": "farm-3",
+              "type": "field",
+              "points": [
+                {
+                  "x": 97,
+                  "y": 366
+                },
+                {
+                  "x": 157,
+                  "y": 366
+                },
+                {
+                  "x": 157,
+                  "y": 491
+                },
+                {
+                  "x": 97,
+                  "y": 491
+                }
+              ],
+              "color": "#b3b476",
+              "width": 1
+            },
+            {
+              "id": "homes",
+              "type": "urban",
+              "points": [
+                {
+                  "x": 198,
+                  "y": 83
+                },
+                {
+                  "x": 462,
+                  "y": 83
+                },
+                {
+                  "x": 462,
+                  "y": 249
+                },
+                {
+                  "x": 198,
+                  "y": 249
+                }
+              ],
+              "color": "#b7ad95",
+              "width": 1
+            },
+            {
+              "id": "sacred",
+              "type": "urban",
+              "points": [
+                {
+                  "x": 498,
+                  "y": 83
+                },
+                {
+                  "x": 762,
+                  "y": 83
+                },
+                {
+                  "x": 762,
+                  "y": 249
+                },
+                {
+                  "x": 498,
+                  "y": 249
+                }
+              ],
+              "color": "#c7b692",
+              "width": 1
+            },
+            {
+              "id": "market",
+              "type": "urban",
+              "points": [
+                {
+                  "x": 198,
+                  "y": 291
+                },
+                {
+                  "x": 462,
+                  "y": 291
+                },
+                {
+                  "x": 462,
+                  "y": 457
+                },
+                {
+                  "x": 198,
+                  "y": 457
+                }
+              ],
+              "color": "#bca58a",
+              "width": 1
+            },
+            {
+              "id": "civic",
+              "type": "urban",
+              "points": [
+                {
+                  "x": 498,
+                  "y": 291
+                },
+                {
+                  "x": 762,
+                  "y": 291
+                },
+                {
+                  "x": 762,
+                  "y": 457
+                },
+                {
+                  "x": 498,
+                  "y": 457
+                }
+              ],
+              "color": "#b4b19a",
+              "width": 1
+            },
+            {
+              "id": "central-plaza",
+              "type": "plaza",
+              "points": [
+                {
+                  "x": 425,
+                  "y": 220
+                },
+                {
+                  "x": 535,
+                  "y": 220
+                },
+                {
+                  "x": 535,
+                  "y": 320
+                },
+                {
+                  "x": 425,
+                  "y": 320
+                }
+              ],
+              "color": "#d9ccad",
+              "width": 1
+            },
+            {
+              "id": "main-east-west",
+              "type": "road",
+              "points": [
+                {
+                  "x": 25,
+                  "y": 270
+                },
+                {
+                  "x": 805,
+                  "y": 270
+                }
+              ],
+              "color": "#e2cfa8",
+              "width": 30
+            },
+            {
+              "id": "main-north-south",
+              "type": "road",
+              "points": [
+                {
+                  "x": 480,
+                  "y": 25
+                },
+                {
+                  "x": 480,
+                  "y": 515
+                }
+              ],
+              "color": "#e2cfa8",
+              "width": 30
+            },
+            {
+              "id": "lane-0",
+              "type": "road",
+              "points": [
+                {
+                  "x": 210,
+                  "y": 166
+                },
+                {
+                  "x": 750,
+                  "y": 166
+                }
+              ],
+              "color": "#dfcba8",
+              "width": 14
+            },
+            {
+              "id": "lane-1",
+              "type": "road",
+              "points": [
+                {
+                  "x": 210,
+                  "y": 374
+                },
+                {
+                  "x": 750,
+                  "y": 374
+                }
+              ],
+              "color": "#dfcba8",
+              "width": 14
+            },
+            {
+              "id": "river-bridge",
+              "type": "road",
+              "points": [
+                {
+                  "x": 805,
+                  "y": 270
+                },
+                {
+                  "x": 940,
+                  "y": 270
+                }
+              ],
+              "color": "#c6ab81",
+              "width": 32,
+              "crossing": true
+            },
+            {
+              "id": "wall-0",
+              "type": "wall",
+              "points": [
+                {
+                  "x": 180,
+                  "y": 244
+                },
+                {
+                  "x": 180,
+                  "y": 75
+                },
+                {
+                  "x": 454,
+                  "y": 75
+                }
+              ],
+              "color": "#807969",
+              "width": 14
+            },
+            {
+              "id": "wall-1",
+              "type": "wall",
+              "points": [
+                {
+                  "x": 506,
+                  "y": 75
+                },
+                {
+                  "x": 780,
+                  "y": 75
+                },
+                {
+                  "x": 780,
+                  "y": 244
+                }
+              ],
+              "color": "#807969",
+              "width": 14
+            },
+            {
+              "id": "wall-2",
+              "type": "wall",
+              "points": [
+                {
+                  "x": 780,
+                  "y": 296
+                },
+                {
+                  "x": 780,
+                  "y": 457
+                },
+                {
+                  "x": 506,
+                  "y": 457
+                }
+              ],
+              "color": "#807969",
+              "width": 14
+            },
+            {
+              "id": "wall-3",
+              "type": "wall",
+              "points": [
+                {
+                  "x": 454,
+                  "y": 457
+                },
+                {
+                  "x": 180,
+                  "y": 457
+                },
+                {
+                  "x": 180,
+                  "y": 296
+                }
+              ],
+              "color": "#807969",
+              "width": 14
+            }
+          ],
+          "baseColor": "#9db18a"
+        }
+      },
+      "atmosphere": false,
+      "lighting": 0,
+      "transition": {
+        "type": "cut",
+        "duration": 0.25
+      }
+    },
+    {
+      "sceneId": "doc-1-shot-3",
+      "narration": "El mismo paisaje sirve para representar nuevos usos del suelo.",
+      "name": "Transformación industrial",
+      "duration": 5,
+      "background": "culture-medieval",
+      "animals": [
+        {
+          "id": "history-architecture-medieval-timber-house",
+          "actorId": "evolution-demo-a1",
+          "assetId": "history-architecture-medieval-timber-house",
+          "x": 262,
+          "y": 119,
+          "scale": 0.6930049531394616,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 424640239
+          }
+        },
+        {
+          "id": "history-architecture-medieval-timber-house",
+          "actorId": "evolution-demo-a2",
+          "assetId": "history-architecture-medieval-timber-house",
+          "x": 391,
+          "y": 119,
+          "scale": 0.7470783847849817,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 1401641396
+          }
+        },
+        {
+          "id": "history-architecture-medieval-timber-house",
+          "actorId": "evolution-demo-a3",
+          "assetId": "history-architecture-medieval-timber-house",
+          "x": 264,
+          "y": 213,
+          "scale": 0.7106244358466939,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 1792953678
+          }
+        },
+        {
+          "id": "history-architecture-medieval-timber-house",
+          "actorId": "evolution-demo-a4",
+          "assetId": "history-architecture-medieval-timber-house",
+          "x": 399,
+          "y": 213,
+          "scale": 0.6865683667827398,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 819609615
+          }
+        },
+        {
+          "id": "history-architecture-medieval-church",
+          "actorId": "evolution-demo-a5",
+          "assetId": "history-architecture-medieval-church",
+          "x": 560,
+          "y": 119,
+          "scale": 0.92,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 1493325219
+          }
+        },
+        {
+          "id": "history-architecture-medieval-market-hall",
+          "actorId": "evolution-demo-a9",
+          "assetId": "history-architecture-medieval-market-hall",
+          "x": 260,
+          "y": 327,
+          "scale": 0.92,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 1244211483
+          }
+        },
+        {
+          "id": "prop-well",
+          "actorId": "evolution-demo-a18",
+          "assetId": "prop-well",
+          "x": 552,
+          "y": 242,
+          "scale": 0.35,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "history-industrial-mill",
+          "actorId": "evolution-demo-industrial-mill",
+          "assetId": "history-industrial-mill",
+          "x": 570,
+          "y": 335,
+          "scale": 0.9,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "history-industrial-mill",
+          "actorId": "evolution-demo-industrial-mill2",
+          "assetId": "history-industrial-mill",
+          "x": 700,
+          "y": 335,
+          "scale": 0.85,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "history-industrial-housing",
+          "actorId": "evolution-demo-industrial-housing",
+          "assetId": "history-industrial-housing",
+          "x": 265,
+          "y": 425,
+          "scale": 0.73,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "history-industrial-housing",
+          "actorId": "evolution-demo-industrial-housing2",
+          "assetId": "history-industrial-housing",
+          "x": 395,
+          "y": 425,
+          "scale": 0.73,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "history-industrial-station",
+          "actorId": "evolution-demo-industrial-station",
+          "assetId": "history-industrial-station",
+          "x": 570,
+          "y": 445,
+          "scale": 0.72,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "history-industrial-warehouse",
+          "actorId": "evolution-demo-industrial-warehouse",
+          "assetId": "history-industrial-warehouse",
+          "x": 700,
+          "y": 445,
+          "scale": 0.7,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "history-industrial-locomotive",
+          "actorId": "evolution-demo-train-0",
+          "assetId": "history-industrial-locomotive",
+          "x": 340,
+          "y": 505,
+          "scale": 0.72,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "heading": "east"
+          },
+          "actions": [
+            {
+              "type": "move",
+              "start": 0,
+              "length": 5,
+              "x": 680,
+              "y": 505
+            }
+          ]
+        },
+        {
+          "id": "history-industrial-wagon",
+          "actorId": "evolution-demo-train-1",
+          "assetId": "history-industrial-wagon",
+          "x": 230,
+          "y": 505,
+          "scale": 0.72,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "heading": "east"
+          },
+          "actions": [
+            {
+              "type": "move",
+              "start": 0,
+              "length": 5,
+              "x": 570,
+              "y": 505
+            }
+          ]
+        },
+        {
+          "id": "person-custom-worker",
+          "actorId": "evolution-demo-industry-person-0",
+          "assetId": "person-custom-worker",
+          "x": 230,
+          "y": 265,
+          "scale": 0.32,
+          "animation": "idle",
+          "flip": false,
+          "actions": [
+            {
+              "type": "move",
+              "start": 0,
+              "length": 5,
+              "x": 252,
+              "y": 265
+            }
+          ]
+        },
+        {
+          "id": "person-custom-worker",
+          "actorId": "evolution-demo-industry-person-1",
+          "assetId": "person-custom-worker",
+          "x": 284,
+          "y": 275,
+          "scale": 0.32,
+          "animation": "idle",
+          "flip": false,
+          "actions": [
+            {
+              "type": "move",
+              "start": 0,
+              "length": 5,
+              "x": 306,
+              "y": 275
+            }
+          ]
+        },
+        {
+          "id": "person-custom-worker",
+          "actorId": "evolution-demo-industry-person-2",
+          "assetId": "person-custom-worker",
+          "x": 338,
+          "y": 265,
+          "scale": 0.32,
+          "animation": "idle",
+          "flip": false,
+          "actions": [
+            {
+              "type": "move",
+              "start": 0,
+              "length": 5,
+              "x": 360,
+              "y": 265
+            }
+          ]
+        },
+        {
+          "id": "person-custom-worker",
+          "actorId": "evolution-demo-industry-person-3",
+          "assetId": "person-custom-worker",
+          "x": 392,
+          "y": 275,
+          "scale": 0.32,
+          "animation": "idle",
+          "flip": false,
+          "actions": [
+            {
+              "type": "move",
+              "start": 0,
+              "length": 5,
+              "x": 414,
+              "y": 275
+            }
+          ]
+        },
+        {
+          "id": "person-custom-worker",
+          "actorId": "evolution-demo-industry-person-4",
+          "assetId": "person-custom-worker",
+          "x": 446,
+          "y": 265,
+          "scale": 0.32,
+          "animation": "idle",
+          "flip": false,
+          "actions": [
+            {
+              "type": "move",
+              "start": 0,
+              "length": 5,
+              "x": 468,
+              "y": 265
+            }
+          ]
+        },
+        {
+          "id": "person-custom-worker",
+          "actorId": "evolution-demo-industry-person-5",
+          "assetId": "person-custom-worker",
+          "x": 500,
+          "y": 275,
+          "scale": 0.32,
+          "animation": "idle",
+          "flip": false,
+          "actions": [
+            {
+              "type": "move",
+              "start": 0,
+              "length": 5,
+              "x": 522,
+              "y": 275
+            }
+          ]
+        },
+        {
+          "id": "person-custom-worker",
+          "actorId": "evolution-demo-industry-person-6",
+          "assetId": "person-custom-worker",
+          "x": 554,
+          "y": 265,
+          "scale": 0.32,
+          "animation": "idle",
+          "flip": false,
+          "actions": [
+            {
+              "type": "move",
+              "start": 0,
+              "length": 5,
+              "x": 576,
+              "y": 265
+            }
+          ]
+        },
+        {
+          "id": "person-custom-worker",
+          "actorId": "evolution-demo-industry-person-7",
+          "assetId": "person-custom-worker",
+          "x": 608,
+          "y": 275,
+          "scale": 0.32,
+          "animation": "idle",
+          "flip": false,
+          "actions": [
+            {
+              "type": "move",
+              "start": 0,
+              "length": 5,
+              "x": 630,
+              "y": 275
+            }
+          ]
+        }
+      ],
+      "captions": [
+        {
+          "start": 0,
+          "stop": 4.508196721311475,
+          "text": "El mismo paisaje sirve para representar nuevos usos del"
+        },
+        {
+          "start": 4.508196721311475,
+          "stop": 5,
+          "text": "suelo."
+        }
+      ],
+      "documentary": {
+        "kind": "shot",
+        "chapterId": "landscape",
+        "chapter": "Un asentamiento a través del tiempo",
+        "shotId": "industry",
+        "template": "historical-evolution",
+        "templateScene": "Ciudad industrial · 1850 d. C.",
+        "claimIds": [
+          "industry"
+        ],
+        "evidence": {
+          "kind": "synthetic",
+          "title": "Archivo de Puerto Claro",
+          "limits": "Ejercicio ficticio. Documentos, fechas y afirmaciones inventados. No constituye evidencia histórica.",
+          "sources": [
+            {
+              "id": "register",
+              "title": "Registro del mercado",
+              "kind": "primary",
+              "author": "Escribanía ficticia",
+              "date": {
+                "year": 1450,
+                "era": "CE"
+              },
+              "locator": "Archivo ficticio / registro 12",
+              "license": "Ejemplo original ficticio · uso con el proyecto",
+              "note": ""
+            },
+            {
+              "id": "survey",
+              "title": "Inventario de estructuras",
+              "kind": "material",
+              "author": "Equipo ficticio de excavación",
+              "date": null,
+              "locator": "Archivo ficticio / plano 3",
+              "license": "Ejemplo original ficticio · uso con el proyecto",
+              "note": ""
+            },
+            {
+              "id": "study",
+              "title": "Estudio de cronología urbana",
+              "kind": "secondary",
+              "author": "Investigación ficticia",
+              "date": null,
+              "locator": "Archivo ficticio / estudio 2",
+              "license": "Ejemplo original ficticio · uso con el proyecto",
+              "note": ""
+            },
+            {
+              "id": "drawing",
+              "title": "Ilustración del asentamiento",
+              "kind": "reconstruction",
+              "author": "Open Draw Vault",
+              "date": null,
+              "locator": "Escena ilustrativa original",
+              "license": "Ejemplo original ficticio · uso con el proyecto",
+              "note": ""
+            }
+          ],
+          "claims": [
+            {
+              "id": "market",
+              "statement": "El registro de 1450 menciona un mercado en el asentamiento.",
+              "kind": "fact",
+              "certainty": "declared",
+              "from": {
+                "year": 1450,
+                "era": "CE"
+              },
+              "to": null,
+              "note": ""
+            },
+            {
+              "id": "bridge",
+              "statement": "El puente se habría construido antes de 1450.",
+              "kind": "interpretation",
+              "certainty": "uncertain",
+              "from": {
+                "year": 1400,
+                "era": "CE"
+              },
+              "to": {
+                "year": 1450,
+                "era": "CE"
+              },
+              "note": ""
+            },
+            {
+              "id": "population",
+              "statement": "El asentamiento habría alcanzado cinco mil habitantes.",
+              "kind": "estimate",
+              "certainty": "hypothesis",
+              "from": {
+                "year": 1450,
+                "era": "CE"
+              },
+              "to": null,
+              "note": ""
+            },
+            {
+              "id": "appearance",
+              "statement": "La imagen del mercado representa una posible composición visual del asentamiento.",
+              "kind": "illustration",
+              "certainty": "uncertain",
+              "from": null,
+              "to": null,
+              "note": ""
+            },
+            {
+              "id": "village",
+              "statement": "La aldea ilustrada utiliza una geografía ficticia.",
+              "kind": "illustration",
+              "certainty": "declared",
+              "from": null,
+              "to": null,
+              "note": ""
+            },
+            {
+              "id": "town",
+              "statement": "El escenario preindustrial incorpora mercado y barrios.",
+              "kind": "illustration",
+              "certainty": "declared",
+              "from": null,
+              "to": null,
+              "note": ""
+            },
+            {
+              "id": "industry",
+              "statement": "El escenario industrial conserva el río y cambia los usos del suelo.",
+              "kind": "illustration",
+              "certainty": "declared",
+              "from": null,
+              "to": null,
+              "note": ""
+            },
+            {
+              "id": "network",
+              "statement": "La red ficticia ilustra conexiones entre asentamientos.",
+              "kind": "illustration",
+              "certainty": "declared",
+              "from": null,
+              "to": null,
+              "note": ""
+            },
+            {
+              "id": "institution",
+              "statement": "El diagrama independiente representa vínculos institucionales.",
+              "kind": "illustration",
+              "certainty": "declared",
+              "from": null,
+              "to": null,
+              "note": ""
+            },
+            {
+              "id": "machine",
+              "statement": "El esquema cinemático ilustra transmisión de movimiento.",
+              "kind": "illustration",
+              "certainty": "declared",
+              "from": null,
+              "to": null,
+              "note": ""
+            }
+          ],
+          "links": [
+            {
+              "id": "market-register",
+              "source": "register",
+              "claim": "market",
+              "stance": "support",
+              "locator": "Folio ficticio 12, línea 4",
+              "note": "El registro menciona el mercado; no describe su forma."
+            },
+            {
+              "id": "market-drawing",
+              "source": "drawing",
+              "claim": "market",
+              "stance": "context",
+              "locator": "Escena ilustrativa",
+              "note": "Ayuda a imaginar el espacio. No acredita el hecho."
+            },
+            {
+              "id": "bridge-survey",
+              "source": "survey",
+              "claim": "bridge",
+              "stance": "support",
+              "locator": "Plano ficticio 3, sector B",
+              "note": "La interpretación propuesta sitúa el puente antes de 1450."
+            },
+            {
+              "id": "bridge-study",
+              "source": "study",
+              "claim": "bridge",
+              "stance": "challenge",
+              "locator": "Capítulo ficticio 2, sección 4",
+              "note": "Propone una datación posterior y cuestiona la atribución."
+            },
+            {
+              "id": "appearance-drawing",
+              "source": "drawing",
+              "claim": "appearance",
+              "stance": "context",
+              "locator": "Escena ilustrativa",
+              "note": "Composición gráfica original, sin valor probatorio."
+            }
+          ]
+        }
+      },
+      "worldId": "evolution-demo-industry-world",
+      "typography": [
+        {
+          "id": "evolution-title",
+          "type": "label",
+          "text": "Ciudad industrial · 1850 d. C.",
+          "space": "screen",
+          "x": 480,
+          "y": 23,
+          "dx": 0,
+          "dy": -80,
+          "size": 20,
+          "rotation": 0,
+          "color": "#f5e9d0",
+          "background": "#263b40",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 5,
+          "fade": 0
+        },
+        {
+          "id": "evolution-limit",
+          "type": "label",
+          "text": "Asentamiento ficticio · fechas ilustrativas · 23 capas",
+          "space": "screen",
+          "x": 480,
+          "y": 525,
+          "dx": 0,
+          "dy": -80,
+          "size": 12,
+          "rotation": 0,
+          "color": "#f5e9d0",
+          "background": "#263b40",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 5,
+          "fade": 0
+        },
+        {
+          "id": "evolution-river",
+          "type": "label",
+          "text": "Río permanente",
+          "space": "screen",
+          "x": 869,
+          "y": 190,
+          "dx": 0,
+          "dy": -80,
+          "size": 13,
+          "rotation": 0,
+          "color": "#f5e9d0",
+          "background": "#263b40",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 5,
+          "fade": 0
+        },
+        {
+          "id": "evolution-stage",
+          "type": "label",
+          "text": "Producción y ferrocarril",
+          "space": "screen",
+          "x": 480,
+          "y": 310,
+          "dx": 0,
+          "dy": -80,
+          "size": 14,
+          "rotation": 0,
+          "color": "#f5e9d0",
+          "background": "#263b40",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 5,
+          "fade": 0
+        }
+      ],
+      "academic": {
+        "discipline": "history",
+        "mode": "illustration",
+        "objective": "Comparar permanencias, nuevas construcciones y cambios de uso del suelo entre tres estados narrativos.",
+        "provenance": "Recursos originales y composición sintética de Open Draw Vault.",
+        "topic": "Evolución de un asentamiento ficticio",
+        "limits": "Fechas, crecimiento y asentamiento inventados; no es una reconstrucción histórica ni un modelo de población. Los cambios son decisiones editoriales, no una simulación causal. Coordenadas y tamaños ilustrativos.",
+        "sources": [
+          {
+            "kind": "synthetic",
+            "title": "Secuencia urbana ficticia"
+          }
+        ]
+      },
+      "evolutionContext": {
+        "settlementId": "evolution-demo",
+        "stage": "industry",
+        "date": {
+          "year": 1850,
+          "era": "CE"
+        },
+        "mode": "synthetic"
+      },
+      "spatial": {
+        "view": "top",
+        "yaw": 0,
+        "terrain": {
+          "features": [
+            {
+              "id": "river",
+              "type": "river",
+              "points": [
+                {
+                  "x": 865,
+                  "y": 0
+                },
+                {
+                  "x": 870,
+                  "y": 130
+                },
+                {
+                  "x": 857,
+                  "y": 270
+                },
+                {
+                  "x": 876,
+                  "y": 410
+                },
+                {
+                  "x": 865,
+                  "y": 540
+                }
+              ],
+              "color": "#71a5b1",
+              "width": 78
+            },
+            {
+              "id": "farm-0",
+              "type": "field",
+              "points": [
+                {
+                  "x": 25,
+                  "y": 46
+                },
+                {
+                  "x": 85,
+                  "y": 46
+                },
+                {
+                  "x": 85,
+                  "y": 171
+                },
+                {
+                  "x": 25,
+                  "y": 171
+                }
+              ],
+              "color": "#b3b476",
+              "width": 1
+            },
+            {
+              "id": "farm-1",
+              "type": "field",
+              "points": [
+                {
+                  "x": 97,
+                  "y": 46
+                },
+                {
+                  "x": 157,
+                  "y": 46
+                },
+                {
+                  "x": 157,
+                  "y": 171
+                },
+                {
+                  "x": 97,
+                  "y": 171
+                }
+              ],
+              "color": "#b3b476",
+              "width": 1
+            },
+            {
+              "id": "farm-2",
+              "type": "field",
+              "points": [
+                {
+                  "x": 25,
+                  "y": 366
+                },
+                {
+                  "x": 85,
+                  "y": 366
+                },
+                {
+                  "x": 85,
+                  "y": 491
+                },
+                {
+                  "x": 25,
+                  "y": 491
+                }
+              ],
+              "color": "#b3b476",
+              "width": 1
+            },
+            {
+              "id": "homes",
+              "type": "urban",
+              "points": [
+                {
+                  "x": 198,
+                  "y": 83
+                },
+                {
+                  "x": 462,
+                  "y": 83
+                },
+                {
+                  "x": 462,
+                  "y": 249
+                },
+                {
+                  "x": 198,
+                  "y": 249
+                }
+              ],
+              "color": "#b7ad95",
+              "width": 1
+            },
+            {
+              "id": "sacred",
+              "type": "urban",
+              "points": [
+                {
+                  "x": 498,
+                  "y": 83
+                },
+                {
+                  "x": 762,
+                  "y": 83
+                },
+                {
+                  "x": 762,
+                  "y": 249
+                },
+                {
+                  "x": 498,
+                  "y": 249
+                }
+              ],
+              "color": "#c7b692",
+              "width": 1
+            },
+            {
+              "id": "market",
+              "type": "urban",
+              "points": [
+                {
+                  "x": 198,
+                  "y": 291
+                },
+                {
+                  "x": 462,
+                  "y": 291
+                },
+                {
+                  "x": 462,
+                  "y": 457
+                },
+                {
+                  "x": 198,
+                  "y": 457
+                }
+              ],
+              "color": "#bca58a",
+              "width": 1
+            },
+            {
+              "id": "civic",
+              "type": "urban",
+              "points": [
+                {
+                  "x": 498,
+                  "y": 291
+                },
+                {
+                  "x": 762,
+                  "y": 291
+                },
+                {
+                  "x": 762,
+                  "y": 457
+                },
+                {
+                  "x": 498,
+                  "y": 457
+                }
+              ],
+              "color": "#b4b19a",
+              "width": 1
+            },
+            {
+              "id": "central-plaza",
+              "type": "plaza",
+              "points": [
+                {
+                  "x": 425,
+                  "y": 220
+                },
+                {
+                  "x": 535,
+                  "y": 220
+                },
+                {
+                  "x": 535,
+                  "y": 320
+                },
+                {
+                  "x": 425,
+                  "y": 320
+                }
+              ],
+              "color": "#d9ccad",
+              "width": 1
+            },
+            {
+              "id": "main-east-west",
+              "type": "road",
+              "points": [
+                {
+                  "x": 25,
+                  "y": 270
+                },
+                {
+                  "x": 805,
+                  "y": 270
+                }
+              ],
+              "color": "#e2cfa8",
+              "width": 38
+            },
+            {
+              "id": "main-north-south",
+              "type": "road",
+              "points": [
+                {
+                  "x": 480,
+                  "y": 25
+                },
+                {
+                  "x": 480,
+                  "y": 515
+                }
+              ],
+              "color": "#e2cfa8",
+              "width": 30
+            },
+            {
+              "id": "lane-0",
+              "type": "road",
+              "points": [
+                {
+                  "x": 210,
+                  "y": 166
+                },
+                {
+                  "x": 750,
+                  "y": 166
+                }
+              ],
+              "color": "#dfcba8",
+              "width": 14
+            },
+            {
+              "id": "lane-1",
+              "type": "road",
+              "points": [
+                {
+                  "x": 210,
+                  "y": 374
+                },
+                {
+                  "x": 750,
+                  "y": 374
+                }
+              ],
+              "color": "#dfcba8",
+              "width": 14
+            },
+            {
+              "id": "river-bridge",
+              "type": "road",
+              "points": [
+                {
+                  "x": 805,
+                  "y": 270
+                },
+                {
+                  "x": 940,
+                  "y": 270
+                }
+              ],
+              "color": "#c6ab81",
+              "width": 32,
+              "crossing": true
+            },
+            {
+              "id": "industrial-zone",
+              "type": "urban",
+              "points": [
+                {
+                  "x": 505,
+                  "y": 300
+                },
+                {
+                  "x": 750,
+                  "y": 300
+                },
+                {
+                  "x": 750,
+                  "y": 445
+                },
+                {
+                  "x": 505,
+                  "y": 445
+                }
+              ],
+              "color": "#b49c86",
+              "width": 1
+            },
+            {
+              "id": "rail-main",
+              "type": "rail",
+              "points": [
+                {
+                  "x": 180,
+                  "y": 505
+                },
+                {
+                  "x": 805,
+                  "y": 505
+                }
+              ],
+              "color": "#a99a85",
+              "width": 26
+            }
+          ],
+          "baseColor": "#9db18a"
+        }
+      },
+      "atmosphere": false,
+      "lighting": 0,
+      "transition": {
+        "type": "cut",
+        "duration": 0.25
+      }
+    },
+    {
+      "sceneId": "doc-2-title",
+      "narration": "",
+      "name": "Cómo se organiza una sociedad",
+      "duration": 2,
+      "background": "academic-studio",
+      "animals": [],
+      "documentary": {
+        "kind": "title",
+        "chapterId": "systems",
+        "chapter": "Cómo se organiza una sociedad",
+        "shotId": "title"
+      },
+      "typography": [
+        {
+          "id": "chapter-number",
+          "type": "title",
+          "text": "CAPÍTULO 02 / 03",
+          "space": "screen",
+          "x": 480,
+          "y": 132,
+          "dx": 0,
+          "dy": -80,
+          "size": 20,
+          "rotation": 0,
+          "color": "#83cdb2",
+          "background": "#24444a",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 2,
+          "fade": 0
+        },
+        {
+          "id": "chapter-title",
+          "type": "title",
+          "text": "Cómo se organiza una sociedad",
+          "space": "screen",
+          "x": 480,
+          "y": 267,
+          "dx": 0,
+          "dy": -80,
+          "size": 36,
+          "rotation": 0,
+          "color": "#f2eee0",
+          "background": "#24444a",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 2,
+          "fade": 0
+        },
+        {
+          "id": "chapter-notice",
+          "type": "title",
+          "text": "EJERCICIO FICTICIO · NO ES UNA RECONSTRUCCIÓN",
+          "space": "screen",
+          "x": 480,
+          "y": 433,
+          "dx": 0,
+          "dy": -80,
+          "size": 16,
+          "rotation": 0,
+          "color": "#a8c1c6",
+          "background": "#24444a",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 2,
+          "fade": 0
+        }
+      ],
+      "academic": {
+        "discipline": "history",
+        "mode": "illustration",
+        "topic": "Cómo se organiza una sociedad",
+        "limits": "Título de capítulo; no afirma hechos históricos."
+      },
+      "transition": {
+        "type": "cut",
+        "duration": 0.25
+      }
+    },
+    {
+      "sceneId": "doc-2-shot-1",
+      "narration": "Otra red ficticia ilustra el intercambio entre asentamientos.",
+      "name": "Redes de intercambio",
+      "duration": 5,
+      "background": "academic-studio",
+      "animals": [],
+      "captions": [
+        {
+          "start": 0,
+          "stop": 3.8333333333333335,
+          "text": "Otra red ficticia ilustra el intercambio entre"
+        },
+        {
+          "start": 3.8333333333333335,
+          "stop": 5,
+          "text": "asentamientos."
+        }
+      ],
+      "documentary": {
+        "kind": "shot",
+        "chapterId": "systems",
+        "chapter": "Cómo se organiza una sociedad",
+        "shotId": "network",
+        "template": "trade-migration",
+        "templateScene": "Red de intercambios",
+        "claimIds": [
+          "network"
+        ],
+        "evidence": {
+          "kind": "synthetic",
+          "title": "Archivo de Puerto Claro",
+          "limits": "Ejercicio ficticio. Documentos, fechas y afirmaciones inventados. No constituye evidencia histórica.",
+          "sources": [
+            {
+              "id": "register",
+              "title": "Registro del mercado",
+              "kind": "primary",
+              "author": "Escribanía ficticia",
+              "date": {
+                "year": 1450,
+                "era": "CE"
+              },
+              "locator": "Archivo ficticio / registro 12",
+              "license": "Ejemplo original ficticio · uso con el proyecto",
+              "note": ""
+            },
+            {
+              "id": "survey",
+              "title": "Inventario de estructuras",
+              "kind": "material",
+              "author": "Equipo ficticio de excavación",
+              "date": null,
+              "locator": "Archivo ficticio / plano 3",
+              "license": "Ejemplo original ficticio · uso con el proyecto",
+              "note": ""
+            },
+            {
+              "id": "study",
+              "title": "Estudio de cronología urbana",
+              "kind": "secondary",
+              "author": "Investigación ficticia",
+              "date": null,
+              "locator": "Archivo ficticio / estudio 2",
+              "license": "Ejemplo original ficticio · uso con el proyecto",
+              "note": ""
+            },
+            {
+              "id": "drawing",
+              "title": "Ilustración del asentamiento",
+              "kind": "reconstruction",
+              "author": "Open Draw Vault",
+              "date": null,
+              "locator": "Escena ilustrativa original",
+              "license": "Ejemplo original ficticio · uso con el proyecto",
+              "note": ""
+            }
+          ],
+          "claims": [
+            {
+              "id": "market",
+              "statement": "El registro de 1450 menciona un mercado en el asentamiento.",
+              "kind": "fact",
+              "certainty": "declared",
+              "from": {
+                "year": 1450,
+                "era": "CE"
+              },
+              "to": null,
+              "note": ""
+            },
+            {
+              "id": "bridge",
+              "statement": "El puente se habría construido antes de 1450.",
+              "kind": "interpretation",
+              "certainty": "uncertain",
+              "from": {
+                "year": 1400,
+                "era": "CE"
+              },
+              "to": {
+                "year": 1450,
+                "era": "CE"
+              },
+              "note": ""
+            },
+            {
+              "id": "population",
+              "statement": "El asentamiento habría alcanzado cinco mil habitantes.",
+              "kind": "estimate",
+              "certainty": "hypothesis",
+              "from": {
+                "year": 1450,
+                "era": "CE"
+              },
+              "to": null,
+              "note": ""
+            },
+            {
+              "id": "appearance",
+              "statement": "La imagen del mercado representa una posible composición visual del asentamiento.",
+              "kind": "illustration",
+              "certainty": "uncertain",
+              "from": null,
+              "to": null,
+              "note": ""
+            },
+            {
+              "id": "village",
+              "statement": "La aldea ilustrada utiliza una geografía ficticia.",
+              "kind": "illustration",
+              "certainty": "declared",
+              "from": null,
+              "to": null,
+              "note": ""
+            },
+            {
+              "id": "town",
+              "statement": "El escenario preindustrial incorpora mercado y barrios.",
+              "kind": "illustration",
+              "certainty": "declared",
+              "from": null,
+              "to": null,
+              "note": ""
+            },
+            {
+              "id": "industry",
+              "statement": "El escenario industrial conserva el río y cambia los usos del suelo.",
+              "kind": "illustration",
+              "certainty": "declared",
+              "from": null,
+              "to": null,
+              "note": ""
+            },
+            {
+              "id": "network",
+              "statement": "La red ficticia ilustra conexiones entre asentamientos.",
+              "kind": "illustration",
+              "certainty": "declared",
+              "from": null,
+              "to": null,
+              "note": ""
+            },
+            {
+              "id": "institution",
+              "statement": "El diagrama independiente representa vínculos institucionales.",
+              "kind": "illustration",
+              "certainty": "declared",
+              "from": null,
+              "to": null,
+              "note": ""
+            },
+            {
+              "id": "machine",
+              "statement": "El esquema cinemático ilustra transmisión de movimiento.",
+              "kind": "illustration",
+              "certainty": "declared",
+              "from": null,
+              "to": null,
+              "note": ""
+            }
+          ],
+          "links": [
+            {
+              "id": "market-register",
+              "source": "register",
+              "claim": "market",
+              "stance": "support",
+              "locator": "Folio ficticio 12, línea 4",
+              "note": "El registro menciona el mercado; no describe su forma."
+            },
+            {
+              "id": "market-drawing",
+              "source": "drawing",
+              "claim": "market",
+              "stance": "context",
+              "locator": "Escena ilustrativa",
+              "note": "Ayuda a imaginar el espacio. No acredita el hecho."
+            },
+            {
+              "id": "bridge-survey",
+              "source": "survey",
+              "claim": "bridge",
+              "stance": "support",
+              "locator": "Plano ficticio 3, sector B",
+              "note": "La interpretación propuesta sitúa el puente antes de 1450."
+            },
+            {
+              "id": "bridge-study",
+              "source": "study",
+              "claim": "bridge",
+              "stance": "challenge",
+              "locator": "Capítulo ficticio 2, sección 4",
+              "note": "Propone una datación posterior y cuestiona la atribución."
+            },
+            {
+              "id": "appearance-drawing",
+              "source": "drawing",
+              "claim": "appearance",
+              "stance": "context",
+              "locator": "Escena ilustrativa",
+              "note": "Composición gráfica original, sin valor probatorio."
+            }
+          ]
+        }
+      },
+      "networkViews": [
+        {
+          "id": "network",
+          "title": "Red de intercambios",
+          "x": 15,
+          "y": 10,
+          "width": 930,
+          "height": 450,
+          "start": 0,
+          "length": 5,
+          "filter": "all",
+          "network": {
+            "kind": "synthetic",
+            "source": "Ejemplo ficticio original · lugares, fechas y cantidades inventados.",
+            "from": {
+              "year": 40,
+              "era": "BCE"
+            },
+            "to": {
+              "year": 120,
+              "era": "CE"
+            },
+            "land": [
+              [
+                [
+                  40,
+                  110
+                ],
+                [
+                  220,
+                  40
+                ],
+                [
+                  400,
+                  100
+                ],
+                [
+                  490,
+                  60
+                ],
+                [
+                  640,
+                  115
+                ],
+                [
+                  810,
+                  60
+                ],
+                [
+                  960,
+                  190
+                ],
+                [
+                  875,
+                  330
+                ],
+                [
+                  930,
+                  510
+                ],
+                [
+                  720,
+                  570
+                ],
+                [
+                  570,
+                  480
+                ],
+                [
+                  400,
+                  550
+                ],
+                [
+                  225,
+                  465
+                ],
+                [
+                  55,
+                  520
+                ],
+                [
+                  85,
+                  310
+                ]
+              ]
+            ],
+            "nodes": [
+              {
+                "id": "port",
+                "name": "Puerto Claro",
+                "point": [
+                  160,
+                  205
+                ]
+              },
+              {
+                "id": "hill",
+                "name": "Ciudad Alta",
+                "point": [
+                  370,
+                  145
+                ]
+              },
+              {
+                "id": "river",
+                "name": "Mercado del Río",
+                "point": [
+                  535,
+                  315
+                ]
+              },
+              {
+                "id": "east",
+                "name": "Puerto del Este",
+                "point": [
+                  840,
+                  225
+                ]
+              },
+              {
+                "id": "south",
+                "name": "Villa Sur",
+                "point": [
+                  280,
+                  430
+                ]
+              },
+              {
+                "id": "field",
+                "name": "Valle Verde",
+                "point": [
+                  730,
+                  470
+                ]
+              }
+            ],
+            "routes": [
+              {
+                "id": "grain",
+                "name": "Cereal",
+                "kind": "trade",
+                "transport": "caravan",
+                "origin": "south",
+                "destination": "river",
+                "via": [
+                  [
+                    375,
+                    400
+                  ]
+                ],
+                "from": {
+                  "year": 40,
+                  "era": "BCE"
+                },
+                "to": {
+                  "year": 75,
+                  "era": "CE"
+                },
+                "rate": 120,
+                "unit": "t/año",
+                "source": "Ejemplo ficticio original · lugares, fechas y cantidades inventados.",
+                "certainty": "synthetic"
+              },
+              {
+                "id": "cloth",
+                "name": "Textiles",
+                "kind": "trade",
+                "transport": "ship",
+                "origin": "port",
+                "destination": "east",
+                "via": [
+                  [
+                    90,
+                    70
+                  ],
+                  [
+                    530,
+                    25
+                  ],
+                  [
+                    900,
+                    95
+                  ]
+                ],
+                "from": {
+                  "year": 20,
+                  "era": "BCE"
+                },
+                "to": {
+                  "year": 100,
+                  "era": "CE"
+                },
+                "rate": 42,
+                "unit": "t/año",
+                "source": "Ejemplo ficticio original · lugares, fechas y cantidades inventados.",
+                "certainty": "synthetic"
+              },
+              {
+                "id": "move",
+                "name": "Traslado de familias",
+                "kind": "migration",
+                "transport": "foot",
+                "origin": "hill",
+                "destination": "field",
+                "via": [
+                  [
+                    460,
+                    230
+                  ],
+                  [
+                    650,
+                    390
+                  ]
+                ],
+                "from": {
+                  "year": 10,
+                  "era": "CE"
+                },
+                "to": {
+                  "year": 60,
+                  "era": "CE"
+                },
+                "rate": 90,
+                "unit": "personas/año",
+                "source": "Ejemplo ficticio original · lugares, fechas y cantidades inventados.",
+                "certainty": "synthetic"
+              },
+              {
+                "id": "craft",
+                "name": "Difusión de técnicas",
+                "kind": "exchange",
+                "transport": "other",
+                "origin": "river",
+                "destination": "east",
+                "via": [
+                  [
+                    685,
+                    290
+                  ]
+                ],
+                "from": {
+                  "year": 25,
+                  "era": "CE"
+                },
+                "to": {
+                  "year": 120,
+                  "era": "CE"
+                },
+                "rate": null,
+                "unit": null,
+                "source": "Ejemplo ficticio original · lugares, fechas y cantidades inventados.",
+                "certainty": "synthetic"
+              },
+              {
+                "id": "settle",
+                "name": "Desplazamiento no cuantificado",
+                "kind": "migration",
+                "transport": "foot",
+                "origin": "port",
+                "destination": "south",
+                "via": [
+                  [
+                    180,
+                    350
+                  ]
+                ],
+                "from": {
+                  "year": 45,
+                  "era": "CE"
+                },
+                "to": {
+                  "year": 110,
+                  "era": "CE"
+                },
+                "rate": null,
+                "unit": "personas/año",
+                "source": "Ejemplo ficticio original · lugares, fechas y cantidades inventados.",
+                "certainty": "synthetic"
+              }
+            ]
+          }
+        }
+      ],
+      "academic": {
+        "discipline": "history",
+        "mode": "illustration",
+        "objective": "Distinguir intercambio, migración y difusión mediante redes fechadas.",
+        "provenance": "Ejemplo ficticio original · lugares, fechas y cantidades inventados.",
+        "topic": "Red de intercambios",
+        "limits": "Red ficticia, no georreferenciada. Tasas constantes sintéticas o desconocidas; marcadores no representan cantidades reales.",
+        "sources": [
+          {
+            "kind": "synthetic",
+            "title": "Ejemplo ficticio original · lugares, fechas y cantidades inventados."
+          }
+        ]
+      },
+      "transition": {
+        "type": "cut",
+        "duration": 0.25
+      }
+    },
+    {
+      "sceneId": "doc-2-shot-2",
+      "narration": "Este modelo independiente muestra relaciones institucionales.",
+      "name": "Instituciones",
+      "duration": 5,
+      "background": "academic-studio",
+      "animals": [],
+      "captions": [
+        {
+          "start": 0,
+          "stop": 3.6666666666666665,
+          "text": "Este modelo independiente muestra relaciones"
+        },
+        {
+          "start": 3.6666666666666665,
+          "stop": 5,
+          "text": "institucionales."
+        }
+      ],
+      "documentary": {
+        "kind": "shot",
+        "chapterId": "systems",
+        "chapter": "Cómo se organiza una sociedad",
+        "shotId": "institution",
+        "template": "historical-institutions",
+        "templateScene": "Organización institucional",
+        "claimIds": [
+          "institution"
+        ],
+        "evidence": {
+          "kind": "synthetic",
+          "title": "Archivo de Puerto Claro",
+          "limits": "Ejercicio ficticio. Documentos, fechas y afirmaciones inventados. No constituye evidencia histórica.",
+          "sources": [
+            {
+              "id": "register",
+              "title": "Registro del mercado",
+              "kind": "primary",
+              "author": "Escribanía ficticia",
+              "date": {
+                "year": 1450,
+                "era": "CE"
+              },
+              "locator": "Archivo ficticio / registro 12",
+              "license": "Ejemplo original ficticio · uso con el proyecto",
+              "note": ""
+            },
+            {
+              "id": "survey",
+              "title": "Inventario de estructuras",
+              "kind": "material",
+              "author": "Equipo ficticio de excavación",
+              "date": null,
+              "locator": "Archivo ficticio / plano 3",
+              "license": "Ejemplo original ficticio · uso con el proyecto",
+              "note": ""
+            },
+            {
+              "id": "study",
+              "title": "Estudio de cronología urbana",
+              "kind": "secondary",
+              "author": "Investigación ficticia",
+              "date": null,
+              "locator": "Archivo ficticio / estudio 2",
+              "license": "Ejemplo original ficticio · uso con el proyecto",
+              "note": ""
+            },
+            {
+              "id": "drawing",
+              "title": "Ilustración del asentamiento",
+              "kind": "reconstruction",
+              "author": "Open Draw Vault",
+              "date": null,
+              "locator": "Escena ilustrativa original",
+              "license": "Ejemplo original ficticio · uso con el proyecto",
+              "note": ""
+            }
+          ],
+          "claims": [
+            {
+              "id": "market",
+              "statement": "El registro de 1450 menciona un mercado en el asentamiento.",
+              "kind": "fact",
+              "certainty": "declared",
+              "from": {
+                "year": 1450,
+                "era": "CE"
+              },
+              "to": null,
+              "note": ""
+            },
+            {
+              "id": "bridge",
+              "statement": "El puente se habría construido antes de 1450.",
+              "kind": "interpretation",
+              "certainty": "uncertain",
+              "from": {
+                "year": 1400,
+                "era": "CE"
+              },
+              "to": {
+                "year": 1450,
+                "era": "CE"
+              },
+              "note": ""
+            },
+            {
+              "id": "population",
+              "statement": "El asentamiento habría alcanzado cinco mil habitantes.",
+              "kind": "estimate",
+              "certainty": "hypothesis",
+              "from": {
+                "year": 1450,
+                "era": "CE"
+              },
+              "to": null,
+              "note": ""
+            },
+            {
+              "id": "appearance",
+              "statement": "La imagen del mercado representa una posible composición visual del asentamiento.",
+              "kind": "illustration",
+              "certainty": "uncertain",
+              "from": null,
+              "to": null,
+              "note": ""
+            },
+            {
+              "id": "village",
+              "statement": "La aldea ilustrada utiliza una geografía ficticia.",
+              "kind": "illustration",
+              "certainty": "declared",
+              "from": null,
+              "to": null,
+              "note": ""
+            },
+            {
+              "id": "town",
+              "statement": "El escenario preindustrial incorpora mercado y barrios.",
+              "kind": "illustration",
+              "certainty": "declared",
+              "from": null,
+              "to": null,
+              "note": ""
+            },
+            {
+              "id": "industry",
+              "statement": "El escenario industrial conserva el río y cambia los usos del suelo.",
+              "kind": "illustration",
+              "certainty": "declared",
+              "from": null,
+              "to": null,
+              "note": ""
+            },
+            {
+              "id": "network",
+              "statement": "La red ficticia ilustra conexiones entre asentamientos.",
+              "kind": "illustration",
+              "certainty": "declared",
+              "from": null,
+              "to": null,
+              "note": ""
+            },
+            {
+              "id": "institution",
+              "statement": "El diagrama independiente representa vínculos institucionales.",
+              "kind": "illustration",
+              "certainty": "declared",
+              "from": null,
+              "to": null,
+              "note": ""
+            },
+            {
+              "id": "machine",
+              "statement": "El esquema cinemático ilustra transmisión de movimiento.",
+              "kind": "illustration",
+              "certainty": "declared",
+              "from": null,
+              "to": null,
+              "note": ""
+            }
+          ],
+          "links": [
+            {
+              "id": "market-register",
+              "source": "register",
+              "claim": "market",
+              "stance": "support",
+              "locator": "Folio ficticio 12, línea 4",
+              "note": "El registro menciona el mercado; no describe su forma."
+            },
+            {
+              "id": "market-drawing",
+              "source": "drawing",
+              "claim": "market",
+              "stance": "context",
+              "locator": "Escena ilustrativa",
+              "note": "Ayuda a imaginar el espacio. No acredita el hecho."
+            },
+            {
+              "id": "bridge-survey",
+              "source": "survey",
+              "claim": "bridge",
+              "stance": "support",
+              "locator": "Plano ficticio 3, sector B",
+              "note": "La interpretación propuesta sitúa el puente antes de 1450."
+            },
+            {
+              "id": "bridge-study",
+              "source": "study",
+              "claim": "bridge",
+              "stance": "challenge",
+              "locator": "Capítulo ficticio 2, sección 4",
+              "note": "Propone una datación posterior y cuestiona la atribución."
+            },
+            {
+              "id": "appearance-drawing",
+              "source": "drawing",
+              "claim": "appearance",
+              "stance": "context",
+              "locator": "Escena ilustrativa",
+              "note": "Composición gráfica original, sin valor probatorio."
+            }
+          ]
+        }
+      },
+      "institutionViews": [
+        {
+          "id": "institutions",
+          "title": "Organización institucional",
+          "x": 15,
+          "y": 10,
+          "width": 930,
+          "height": 450,
+          "start": 0,
+          "length": 5,
+          "filter": "all",
+          "model": {
+            "kind": "synthetic",
+            "source": "Ejemplo ficticio original · instituciones, vínculos y fechas inventados.",
+            "from": {
+              "year": 20,
+              "era": "BCE"
+            },
+            "to": {
+              "year": 120,
+              "era": "CE"
+            },
+            "nodes": [
+              {
+                "id": "council",
+                "name": "Consejo",
+                "kind": "government",
+                "point": [
+                  500,
+                  85
+                ],
+                "from": {
+                  "year": 20,
+                  "era": "BCE"
+                },
+                "to": {
+                  "year": 120,
+                  "era": "CE"
+                },
+                "source": "Ejemplo ficticio original · instituciones, vínculos y fechas inventados.",
+                "certainty": "synthetic"
+              },
+              {
+                "id": "temple",
+                "name": "Santuario",
+                "kind": "religion",
+                "point": [
+                  140,
+                  270
+                ],
+                "from": {
+                  "year": 20,
+                  "era": "BCE"
+                },
+                "to": {
+                  "year": 120,
+                  "era": "CE"
+                },
+                "source": "Ejemplo ficticio original · instituciones, vínculos y fechas inventados.",
+                "certainty": "synthetic"
+              },
+              {
+                "id": "school",
+                "name": "Escuela",
+                "kind": "education",
+                "point": [
+                  860,
+                  270
+                ],
+                "from": {
+                  "year": 15,
+                  "era": "CE"
+                },
+                "to": {
+                  "year": 120,
+                  "era": "CE"
+                },
+                "source": "Ejemplo ficticio original · instituciones, vínculos y fechas inventados.",
+                "certainty": "synthetic"
+              },
+              {
+                "id": "market",
+                "name": "Mercado",
+                "kind": "economy",
+                "point": [
+                  140,
+                  490
+                ],
+                "from": {
+                  "year": 20,
+                  "era": "BCE"
+                },
+                "to": {
+                  "year": 120,
+                  "era": "CE"
+                },
+                "source": "Ejemplo ficticio original · instituciones, vínculos y fechas inventados.",
+                "certainty": "synthetic"
+              },
+              {
+                "id": "court",
+                "name": "Tribunal",
+                "kind": "justice",
+                "point": [
+                  860,
+                  490
+                ],
+                "from": {
+                  "year": 30,
+                  "era": "CE"
+                },
+                "to": {
+                  "year": 120,
+                  "era": "CE"
+                },
+                "source": "Ejemplo ficticio original · instituciones, vínculos y fechas inventados.",
+                "certainty": "synthetic"
+              },
+              {
+                "id": "community",
+                "name": "Habitantes",
+                "kind": "community",
+                "point": [
+                  500,
+                  300
+                ],
+                "from": {
+                  "year": 20,
+                  "era": "BCE"
+                },
+                "to": {
+                  "year": 120,
+                  "era": "CE"
+                },
+                "source": "Ejemplo ficticio original · instituciones, vínculos y fechas inventados.",
+                "certainty": "synthetic"
+              }
+            ],
+            "links": [
+              {
+                "id": "mandate",
+                "name": "Mandato del consejo",
+                "kind": "authority",
+                "origin": "council",
+                "destination": "market",
+                "from": {
+                  "year": 20,
+                  "era": "BCE"
+                },
+                "to": {
+                  "year": 65,
+                  "era": "CE"
+                },
+                "source": "Ejemplo ficticio original · instituciones, vínculos y fechas inventados.",
+                "certainty": "synthetic"
+              },
+              {
+                "id": "voice",
+                "name": "Participación comunitaria",
+                "kind": "participation",
+                "origin": "community",
+                "destination": "council",
+                "from": {
+                  "year": 5,
+                  "era": "CE"
+                },
+                "to": {
+                  "year": 120,
+                  "era": "CE"
+                },
+                "source": "Ejemplo ficticio original · instituciones, vínculos y fechas inventados.",
+                "certainty": "synthetic"
+              },
+              {
+                "id": "ritual",
+                "name": "Servicios comunitarios",
+                "kind": "service",
+                "origin": "temple",
+                "destination": "community",
+                "from": {
+                  "year": 20,
+                  "era": "BCE"
+                },
+                "to": {
+                  "year": 120,
+                  "era": "CE"
+                },
+                "source": "Ejemplo ficticio original · instituciones, vínculos y fechas inventados.",
+                "certainty": "synthetic"
+              },
+              {
+                "id": "teach",
+                "name": "Aprendizaje",
+                "kind": "learning",
+                "origin": "school",
+                "destination": "community",
+                "from": {
+                  "year": 15,
+                  "era": "CE"
+                },
+                "to": {
+                  "year": 120,
+                  "era": "CE"
+                },
+                "source": "Ejemplo ficticio original · instituciones, vínculos y fechas inventados.",
+                "certainty": "synthetic"
+              },
+              {
+                "id": "produce",
+                "name": "Distribución de bienes",
+                "kind": "resource",
+                "origin": "market",
+                "destination": "community",
+                "from": {
+                  "year": 20,
+                  "era": "BCE"
+                },
+                "to": {
+                  "year": 120,
+                  "era": "CE"
+                },
+                "source": "Ejemplo ficticio original · instituciones, vínculos y fechas inventados.",
+                "certainty": "synthetic"
+              },
+              {
+                "id": "law",
+                "name": "Resolución de disputas",
+                "kind": "adjudication",
+                "origin": "court",
+                "destination": "community",
+                "from": {
+                  "year": 30,
+                  "era": "CE"
+                },
+                "to": {
+                  "year": 120,
+                  "era": "CE"
+                },
+                "source": "Ejemplo ficticio original · instituciones, vínculos y fechas inventados.",
+                "certainty": "synthetic"
+              },
+              {
+                "id": "new-law",
+                "name": "Delegación de autoridad",
+                "kind": "authority",
+                "origin": "council",
+                "destination": "court",
+                "from": {
+                  "year": 65,
+                  "era": "CE"
+                },
+                "to": {
+                  "year": 120,
+                  "era": "CE"
+                },
+                "source": "Ejemplo ficticio original · instituciones, vínculos y fechas inventados.",
+                "certainty": "synthetic"
+              }
+            ]
+          }
+        }
+      ],
+      "academic": {
+        "discipline": "history",
+        "mode": "illustration",
+        "objective": "Distinguir instituciones y sus relaciones en una sociedad ficticia.",
+        "provenance": "Ejemplo ficticio original · instituciones, vínculos y fechas inventados.",
+        "topic": "Organización institucional",
+        "limits": "Diagrama cualitativo. Las instituciones y fechas son inventadas; no representa una civilización real ni una jerarquía universal.",
+        "sources": [
+          {
+            "kind": "synthetic",
+            "title": "Ejemplo ficticio original · instituciones, vínculos y fechas inventados."
+          }
+        ]
+      },
+      "transition": {
+        "type": "cut",
+        "duration": 0.25
+      }
+    },
+    {
+      "sceneId": "doc-2-shot-3",
+      "narration": "Un esquema cinemático ilustra la transmisión de movimiento.",
+      "name": "Tecnología",
+      "duration": 5,
+      "background": "academic-studio",
+      "animals": [],
+      "captions": [
+        {
+          "start": 0,
+          "stop": 5,
+          "text": "Un esquema cinemático ilustra la transmisión de movimiento."
+        }
+      ],
+      "documentary": {
+        "kind": "shot",
+        "chapterId": "systems",
+        "chapter": "Cómo se organiza una sociedad",
+        "shotId": "machine",
+        "template": "industrial-worlds",
+        "templateScene": "Transmisión industrial · esquema",
+        "claimIds": [
+          "machine"
+        ],
+        "evidence": {
+          "kind": "synthetic",
+          "title": "Archivo de Puerto Claro",
+          "limits": "Ejercicio ficticio. Documentos, fechas y afirmaciones inventados. No constituye evidencia histórica.",
+          "sources": [
+            {
+              "id": "register",
+              "title": "Registro del mercado",
+              "kind": "primary",
+              "author": "Escribanía ficticia",
+              "date": {
+                "year": 1450,
+                "era": "CE"
+              },
+              "locator": "Archivo ficticio / registro 12",
+              "license": "Ejemplo original ficticio · uso con el proyecto",
+              "note": ""
+            },
+            {
+              "id": "survey",
+              "title": "Inventario de estructuras",
+              "kind": "material",
+              "author": "Equipo ficticio de excavación",
+              "date": null,
+              "locator": "Archivo ficticio / plano 3",
+              "license": "Ejemplo original ficticio · uso con el proyecto",
+              "note": ""
+            },
+            {
+              "id": "study",
+              "title": "Estudio de cronología urbana",
+              "kind": "secondary",
+              "author": "Investigación ficticia",
+              "date": null,
+              "locator": "Archivo ficticio / estudio 2",
+              "license": "Ejemplo original ficticio · uso con el proyecto",
+              "note": ""
+            },
+            {
+              "id": "drawing",
+              "title": "Ilustración del asentamiento",
+              "kind": "reconstruction",
+              "author": "Open Draw Vault",
+              "date": null,
+              "locator": "Escena ilustrativa original",
+              "license": "Ejemplo original ficticio · uso con el proyecto",
+              "note": ""
+            }
+          ],
+          "claims": [
+            {
+              "id": "market",
+              "statement": "El registro de 1450 menciona un mercado en el asentamiento.",
+              "kind": "fact",
+              "certainty": "declared",
+              "from": {
+                "year": 1450,
+                "era": "CE"
+              },
+              "to": null,
+              "note": ""
+            },
+            {
+              "id": "bridge",
+              "statement": "El puente se habría construido antes de 1450.",
+              "kind": "interpretation",
+              "certainty": "uncertain",
+              "from": {
+                "year": 1400,
+                "era": "CE"
+              },
+              "to": {
+                "year": 1450,
+                "era": "CE"
+              },
+              "note": ""
+            },
+            {
+              "id": "population",
+              "statement": "El asentamiento habría alcanzado cinco mil habitantes.",
+              "kind": "estimate",
+              "certainty": "hypothesis",
+              "from": {
+                "year": 1450,
+                "era": "CE"
+              },
+              "to": null,
+              "note": ""
+            },
+            {
+              "id": "appearance",
+              "statement": "La imagen del mercado representa una posible composición visual del asentamiento.",
+              "kind": "illustration",
+              "certainty": "uncertain",
+              "from": null,
+              "to": null,
+              "note": ""
+            },
+            {
+              "id": "village",
+              "statement": "La aldea ilustrada utiliza una geografía ficticia.",
+              "kind": "illustration",
+              "certainty": "declared",
+              "from": null,
+              "to": null,
+              "note": ""
+            },
+            {
+              "id": "town",
+              "statement": "El escenario preindustrial incorpora mercado y barrios.",
+              "kind": "illustration",
+              "certainty": "declared",
+              "from": null,
+              "to": null,
+              "note": ""
+            },
+            {
+              "id": "industry",
+              "statement": "El escenario industrial conserva el río y cambia los usos del suelo.",
+              "kind": "illustration",
+              "certainty": "declared",
+              "from": null,
+              "to": null,
+              "note": ""
+            },
+            {
+              "id": "network",
+              "statement": "La red ficticia ilustra conexiones entre asentamientos.",
+              "kind": "illustration",
+              "certainty": "declared",
+              "from": null,
+              "to": null,
+              "note": ""
+            },
+            {
+              "id": "institution",
+              "statement": "El diagrama independiente representa vínculos institucionales.",
+              "kind": "illustration",
+              "certainty": "declared",
+              "from": null,
+              "to": null,
+              "note": ""
+            },
+            {
+              "id": "machine",
+              "statement": "El esquema cinemático ilustra transmisión de movimiento.",
+              "kind": "illustration",
+              "certainty": "declared",
+              "from": null,
+              "to": null,
+              "note": ""
+            }
+          ],
+          "links": [
+            {
+              "id": "market-register",
+              "source": "register",
+              "claim": "market",
+              "stance": "support",
+              "locator": "Folio ficticio 12, línea 4",
+              "note": "El registro menciona el mercado; no describe su forma."
+            },
+            {
+              "id": "market-drawing",
+              "source": "drawing",
+              "claim": "market",
+              "stance": "context",
+              "locator": "Escena ilustrativa",
+              "note": "Ayuda a imaginar el espacio. No acredita el hecho."
+            },
+            {
+              "id": "bridge-survey",
+              "source": "survey",
+              "claim": "bridge",
+              "stance": "support",
+              "locator": "Plano ficticio 3, sector B",
+              "note": "La interpretación propuesta sitúa el puente antes de 1450."
+            },
+            {
+              "id": "bridge-study",
+              "source": "study",
+              "claim": "bridge",
+              "stance": "challenge",
+              "locator": "Capítulo ficticio 2, sección 4",
+              "note": "Propone una datación posterior y cuestiona la atribución."
+            },
+            {
+              "id": "appearance-drawing",
+              "source": "drawing",
+              "claim": "appearance",
+              "stance": "context",
+              "locator": "Escena ilustrativa",
+              "note": "Composición gráfica original, sin valor probatorio."
+            }
+          ]
+        }
+      },
+      "typography": [
+        {
+          "id": "machine-title",
+          "type": "label",
+          "text": "De movimiento alternativo a transmisión mecánica",
+          "space": "screen",
+          "x": 480,
+          "y": 44,
+          "dx": 0,
+          "dy": -80,
+          "size": 22,
+          "rotation": 0,
+          "color": "#f4e8d2",
+          "background": "#263b40",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 5,
+          "fade": 0
+        },
+        {
+          "id": "machine-0",
+          "type": "label",
+          "text": "Pistón",
+          "space": "screen",
+          "x": 145,
+          "y": 365,
+          "dx": 0,
+          "dy": -80,
+          "size": 14,
+          "rotation": 0,
+          "color": "#f4e8d2",
+          "background": "#263b40",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 5,
+          "fade": 0
+        },
+        {
+          "id": "machine-1",
+          "type": "label",
+          "text": "Engranaje",
+          "space": "screen",
+          "x": 345,
+          "y": 365,
+          "dx": 0,
+          "dy": -80,
+          "size": 14,
+          "rotation": 0,
+          "color": "#f4e8d2",
+          "background": "#263b40",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 5,
+          "fade": 0
+        },
+        {
+          "id": "machine-2",
+          "type": "label",
+          "text": "Rueda menor",
+          "space": "screen",
+          "x": 440,
+          "y": 395,
+          "dx": 0,
+          "dy": -80,
+          "size": 14,
+          "rotation": 0,
+          "color": "#f4e8d2",
+          "background": "#263b40",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 5,
+          "fade": 0
+        },
+        {
+          "id": "machine-3",
+          "type": "label",
+          "text": "Polea",
+          "space": "screen",
+          "x": 600,
+          "y": 365,
+          "dx": 0,
+          "dy": -80,
+          "size": 14,
+          "rotation": 0,
+          "color": "#f4e8d2",
+          "background": "#263b40",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 5,
+          "fade": 0
+        },
+        {
+          "id": "machine-4",
+          "type": "label",
+          "text": "Cinta",
+          "space": "screen",
+          "x": 795,
+          "y": 365,
+          "dx": 0,
+          "dy": -80,
+          "size": 14,
+          "rotation": 0,
+          "color": "#f4e8d2",
+          "background": "#263b40",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 5,
+          "fade": 0
+        },
+        {
+          "id": "machine-limit",
+          "type": "label",
+          "text": "Esquema cinemático · no es un motor de vapor termodinámico",
+          "space": "screen",
+          "x": 480,
+          "y": 495,
+          "dx": 0,
+          "dy": -80,
+          "size": 14,
+          "rotation": 0,
+          "color": "#f4e8d2",
+          "background": "#263b40",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 5,
+          "fade": 0
+        }
+      ],
+      "academic": {
+        "discipline": "history",
+        "mode": "illustration",
+        "objective": "Ilustrar relaciones de fase entre pistón, engranajes, polea y cinta.",
+        "provenance": "Composición vectorial original de Open Draw Vault.",
+        "topic": "Transmisión de movimiento",
+        "limits": "Modelo cinemático de mecanismos independientes conectados por relaciones de fase; no representa una máquina histórica concreta ni calcula energía, fuerza o vapor.",
+        "sources": [
+          {
+            "kind": "synthetic",
+            "title": "Arquetipos y escenarios industriales sintéticos"
+          }
+        ]
+      },
+      "mechanisms": [
+        {
+          "id": "piston",
+          "type": "piston",
+          "x": 145,
+          "y": 245,
+          "start": 0,
+          "length": 5,
+          "size": 160,
+          "turns": 3,
+          "phase": 0,
+          "teeth": 16,
+          "color": "#89a8a0"
+        },
+        {
+          "id": "shaft",
+          "type": "gear",
+          "x": 345,
+          "y": 245,
+          "start": 0,
+          "length": 5,
+          "size": 125,
+          "turns": 3,
+          "phase": 0,
+          "teeth": 16,
+          "color": "#89a8a0",
+          "drive": {
+            "id": "piston",
+            "ratio": 1
+          }
+        },
+        {
+          "id": "gear",
+          "type": "gear",
+          "x": 440,
+          "y": 245,
+          "start": 0,
+          "length": 5,
+          "size": 80,
+          "turns": 3,
+          "phase": 0,
+          "teeth": 10,
+          "color": "#c5a275",
+          "drive": {
+            "id": "shaft",
+            "ratio": "mesh"
+          }
+        },
+        {
+          "id": "pulley",
+          "type": "pulley",
+          "x": 600,
+          "y": 245,
+          "start": 0,
+          "length": 5,
+          "size": 125,
+          "turns": 3,
+          "phase": 0,
+          "teeth": 16,
+          "color": "#89a8a0",
+          "drive": {
+            "id": "shaft",
+            "ratio": 0.5
+          }
+        },
+        {
+          "id": "belt",
+          "type": "belt",
+          "x": 795,
+          "y": 245,
+          "start": 0,
+          "length": 5,
+          "size": 200,
+          "turns": 3,
+          "phase": 0,
+          "teeth": 16,
+          "color": "#89a8a0",
+          "drive": {
+            "id": "shaft",
+            "ratio": 0.75
+          }
+        }
+      ],
+      "transition": {
+        "type": "cut",
+        "duration": 0.25
+      }
+    },
+    {
+      "sceneId": "doc-3-title",
+      "narration": "",
+      "name": "Cómo sabemos lo que sabemos",
+      "duration": 2,
+      "background": "academic-studio",
+      "animals": [],
+      "documentary": {
+        "kind": "title",
+        "chapterId": "evidence",
+        "chapter": "Cómo sabemos lo que sabemos",
+        "shotId": "title"
+      },
+      "typography": [
+        {
+          "id": "chapter-number",
+          "type": "title",
+          "text": "CAPÍTULO 03 / 03",
+          "space": "screen",
+          "x": 480,
+          "y": 132,
+          "dx": 0,
+          "dy": -80,
+          "size": 20,
+          "rotation": 0,
+          "color": "#83cdb2",
+          "background": "#24444a",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 2,
+          "fade": 0
+        },
+        {
+          "id": "chapter-title",
+          "type": "title",
+          "text": "Cómo sabemos lo que sabemos",
+          "space": "screen",
+          "x": 480,
+          "y": 267,
+          "dx": 0,
+          "dy": -80,
+          "size": 36,
+          "rotation": 0,
+          "color": "#f2eee0",
+          "background": "#24444a",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 2,
+          "fade": 0
+        },
+        {
+          "id": "chapter-notice",
+          "type": "title",
+          "text": "EJERCICIO FICTICIO · NO ES UNA RECONSTRUCCIÓN",
+          "space": "screen",
+          "x": 480,
+          "y": 433,
+          "dx": 0,
+          "dy": -80,
+          "size": 16,
+          "rotation": 0,
+          "color": "#a8c1c6",
+          "background": "#24444a",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 2,
+          "fade": 0
+        }
+      ],
+      "academic": {
+        "discipline": "history",
+        "mode": "illustration",
+        "topic": "Cómo sabemos lo que sabemos",
+        "limits": "Título de capítulo; no afirma hechos históricos."
+      },
+      "transition": {
+        "type": "cut",
+        "duration": 0.25
+      }
+    },
+    {
+      "sceneId": "doc-3-shot-1",
+      "narration": "En este archivo ficticio, un registro menciona el mercado.",
+      "name": "Una referencia declarada",
+      "duration": 5,
+      "background": "academic-studio",
+      "animals": [],
+      "captions": [
+        {
+          "start": 0,
+          "stop": 5,
+          "text": "En este archivo ficticio, un registro menciona el mercado."
+        }
+      ],
+      "documentary": {
+        "kind": "shot",
+        "chapterId": "evidence",
+        "chapter": "Cómo sabemos lo que sabemos",
+        "shotId": "source",
+        "template": "historical-evidence",
+        "templateScene": "Afirmación con apoyo declarado",
+        "claimIds": [
+          "market"
+        ],
+        "evidence": {
+          "kind": "synthetic",
+          "title": "Archivo de Puerto Claro",
+          "limits": "Ejercicio ficticio. Documentos, fechas y afirmaciones inventados. No constituye evidencia histórica.",
+          "sources": [
+            {
+              "id": "register",
+              "title": "Registro del mercado",
+              "kind": "primary",
+              "author": "Escribanía ficticia",
+              "date": {
+                "year": 1450,
+                "era": "CE"
+              },
+              "locator": "Archivo ficticio / registro 12",
+              "license": "Ejemplo original ficticio · uso con el proyecto",
+              "note": ""
+            },
+            {
+              "id": "survey",
+              "title": "Inventario de estructuras",
+              "kind": "material",
+              "author": "Equipo ficticio de excavación",
+              "date": null,
+              "locator": "Archivo ficticio / plano 3",
+              "license": "Ejemplo original ficticio · uso con el proyecto",
+              "note": ""
+            },
+            {
+              "id": "study",
+              "title": "Estudio de cronología urbana",
+              "kind": "secondary",
+              "author": "Investigación ficticia",
+              "date": null,
+              "locator": "Archivo ficticio / estudio 2",
+              "license": "Ejemplo original ficticio · uso con el proyecto",
+              "note": ""
+            },
+            {
+              "id": "drawing",
+              "title": "Ilustración del asentamiento",
+              "kind": "reconstruction",
+              "author": "Open Draw Vault",
+              "date": null,
+              "locator": "Escena ilustrativa original",
+              "license": "Ejemplo original ficticio · uso con el proyecto",
+              "note": ""
+            }
+          ],
+          "claims": [
+            {
+              "id": "market",
+              "statement": "El registro de 1450 menciona un mercado en el asentamiento.",
+              "kind": "fact",
+              "certainty": "declared",
+              "from": {
+                "year": 1450,
+                "era": "CE"
+              },
+              "to": null,
+              "note": ""
+            },
+            {
+              "id": "bridge",
+              "statement": "El puente se habría construido antes de 1450.",
+              "kind": "interpretation",
+              "certainty": "uncertain",
+              "from": {
+                "year": 1400,
+                "era": "CE"
+              },
+              "to": {
+                "year": 1450,
+                "era": "CE"
+              },
+              "note": ""
+            },
+            {
+              "id": "population",
+              "statement": "El asentamiento habría alcanzado cinco mil habitantes.",
+              "kind": "estimate",
+              "certainty": "hypothesis",
+              "from": {
+                "year": 1450,
+                "era": "CE"
+              },
+              "to": null,
+              "note": ""
+            },
+            {
+              "id": "appearance",
+              "statement": "La imagen del mercado representa una posible composición visual del asentamiento.",
+              "kind": "illustration",
+              "certainty": "uncertain",
+              "from": null,
+              "to": null,
+              "note": ""
+            },
+            {
+              "id": "village",
+              "statement": "La aldea ilustrada utiliza una geografía ficticia.",
+              "kind": "illustration",
+              "certainty": "declared",
+              "from": null,
+              "to": null,
+              "note": ""
+            },
+            {
+              "id": "town",
+              "statement": "El escenario preindustrial incorpora mercado y barrios.",
+              "kind": "illustration",
+              "certainty": "declared",
+              "from": null,
+              "to": null,
+              "note": ""
+            },
+            {
+              "id": "industry",
+              "statement": "El escenario industrial conserva el río y cambia los usos del suelo.",
+              "kind": "illustration",
+              "certainty": "declared",
+              "from": null,
+              "to": null,
+              "note": ""
+            },
+            {
+              "id": "network",
+              "statement": "La red ficticia ilustra conexiones entre asentamientos.",
+              "kind": "illustration",
+              "certainty": "declared",
+              "from": null,
+              "to": null,
+              "note": ""
+            },
+            {
+              "id": "institution",
+              "statement": "El diagrama independiente representa vínculos institucionales.",
+              "kind": "illustration",
+              "certainty": "declared",
+              "from": null,
+              "to": null,
+              "note": ""
+            },
+            {
+              "id": "machine",
+              "statement": "El esquema cinemático ilustra transmisión de movimiento.",
+              "kind": "illustration",
+              "certainty": "declared",
+              "from": null,
+              "to": null,
+              "note": ""
+            }
+          ],
+          "links": [
+            {
+              "id": "market-register",
+              "source": "register",
+              "claim": "market",
+              "stance": "support",
+              "locator": "Folio ficticio 12, línea 4",
+              "note": "El registro menciona el mercado; no describe su forma."
+            },
+            {
+              "id": "market-drawing",
+              "source": "drawing",
+              "claim": "market",
+              "stance": "context",
+              "locator": "Escena ilustrativa",
+              "note": "Ayuda a imaginar el espacio. No acredita el hecho."
+            },
+            {
+              "id": "bridge-survey",
+              "source": "survey",
+              "claim": "bridge",
+              "stance": "support",
+              "locator": "Plano ficticio 3, sector B",
+              "note": "La interpretación propuesta sitúa el puente antes de 1450."
+            },
+            {
+              "id": "bridge-study",
+              "source": "study",
+              "claim": "bridge",
+              "stance": "challenge",
+              "locator": "Capítulo ficticio 2, sección 4",
+              "note": "Propone una datación posterior y cuestiona la atribución."
+            },
+            {
+              "id": "appearance-drawing",
+              "source": "drawing",
+              "claim": "appearance",
+              "stance": "context",
+              "locator": "Escena ilustrativa",
+              "note": "Composición gráfica original, sin valor probatorio."
+            }
+          ]
+        }
+      },
+      "evidenceViews": [
+        {
+          "id": "evidence",
+          "title": "Afirmación con apoyo declarado",
+          "model": {
+            "kind": "synthetic",
+            "title": "Archivo de Puerto Claro",
+            "limits": "Ejercicio ficticio. Documentos, fechas y afirmaciones inventados. No constituye evidencia histórica.",
+            "sources": [
+              {
+                "id": "register",
+                "title": "Registro del mercado",
+                "kind": "primary",
+                "author": "Escribanía ficticia",
+                "date": {
+                  "year": 1450,
+                  "era": "CE"
+                },
+                "locator": "Archivo ficticio / registro 12",
+                "license": "Ejemplo original ficticio · uso con el proyecto",
+                "note": ""
+              },
+              {
+                "id": "survey",
+                "title": "Inventario de estructuras",
+                "kind": "material",
+                "author": "Equipo ficticio de excavación",
+                "date": null,
+                "locator": "Archivo ficticio / plano 3",
+                "license": "Ejemplo original ficticio · uso con el proyecto",
+                "note": ""
+              },
+              {
+                "id": "study",
+                "title": "Estudio de cronología urbana",
+                "kind": "secondary",
+                "author": "Investigación ficticia",
+                "date": null,
+                "locator": "Archivo ficticio / estudio 2",
+                "license": "Ejemplo original ficticio · uso con el proyecto",
+                "note": ""
+              },
+              {
+                "id": "drawing",
+                "title": "Ilustración del asentamiento",
+                "kind": "reconstruction",
+                "author": "Open Draw Vault",
+                "date": null,
+                "locator": "Escena ilustrativa original",
+                "license": "Ejemplo original ficticio · uso con el proyecto",
+                "note": ""
+              }
+            ],
+            "claims": [
+              {
+                "id": "market",
+                "statement": "El registro de 1450 menciona un mercado en el asentamiento.",
+                "kind": "fact",
+                "certainty": "declared",
+                "from": {
+                  "year": 1450,
+                  "era": "CE"
+                },
+                "to": null,
+                "note": ""
+              },
+              {
+                "id": "bridge",
+                "statement": "El puente se habría construido antes de 1450.",
+                "kind": "interpretation",
+                "certainty": "uncertain",
+                "from": {
+                  "year": 1400,
+                  "era": "CE"
+                },
+                "to": {
+                  "year": 1450,
+                  "era": "CE"
+                },
+                "note": ""
+              },
+              {
+                "id": "population",
+                "statement": "El asentamiento habría alcanzado cinco mil habitantes.",
+                "kind": "estimate",
+                "certainty": "hypothesis",
+                "from": {
+                  "year": 1450,
+                  "era": "CE"
+                },
+                "to": null,
+                "note": ""
+              },
+              {
+                "id": "appearance",
+                "statement": "La imagen del mercado representa una posible composición visual del asentamiento.",
+                "kind": "illustration",
+                "certainty": "uncertain",
+                "from": null,
+                "to": null,
+                "note": ""
+              }
+            ],
+            "links": [
+              {
+                "id": "market-register",
+                "source": "register",
+                "claim": "market",
+                "stance": "support",
+                "locator": "Folio ficticio 12, línea 4",
+                "note": "El registro menciona el mercado; no describe su forma."
+              },
+              {
+                "id": "market-drawing",
+                "source": "drawing",
+                "claim": "market",
+                "stance": "context",
+                "locator": "Escena ilustrativa",
+                "note": "Ayuda a imaginar el espacio. No acredita el hecho."
+              },
+              {
+                "id": "bridge-survey",
+                "source": "survey",
+                "claim": "bridge",
+                "stance": "support",
+                "locator": "Plano ficticio 3, sector B",
+                "note": "La interpretación propuesta sitúa el puente antes de 1450."
+              },
+              {
+                "id": "bridge-study",
+                "source": "study",
+                "claim": "bridge",
+                "stance": "challenge",
+                "locator": "Capítulo ficticio 2, sección 4",
+                "note": "Propone una datación posterior y cuestiona la atribución."
+              },
+              {
+                "id": "appearance-drawing",
+                "source": "drawing",
+                "claim": "appearance",
+                "stance": "context",
+                "locator": "Escena ilustrativa",
+                "note": "Composición gráfica original, sin valor probatorio."
+              }
+            ]
+          },
+          "focus": "market",
+          "width": 930,
+          "height": 450,
+          "x": 15,
+          "y": 10,
+          "start": 0,
+          "length": 5
+        }
+      ],
+      "academic": {
+        "discipline": "history",
+        "mode": "illustration",
+        "objective": "Distinguir vínculos de apoyo, objeciones y contexto de una afirmación.",
+        "provenance": "Ejemplo original ficticio",
+        "topic": "Afirmación con apoyo declarado",
+        "limits": "Ejercicio ficticio. Documentos, fechas y afirmaciones inventados. No constituye evidencia histórica.",
+        "sources": [
+          {
+            "kind": "synthetic",
+            "title": "Archivo ficticio de Puerto Claro"
+          }
+        ]
+      },
+      "transition": {
+        "type": "cut",
+        "duration": 0.25
+      }
+    },
+    {
+      "sceneId": "doc-3-shot-2",
+      "narration": "Dos interpretaciones discrepan sobre la fecha del puente.",
+      "name": "Interpretaciones contrapuestas",
+      "duration": 5,
+      "background": "academic-studio",
+      "animals": [],
+      "captions": [
+        {
+          "start": 0,
+          "stop": 5,
+          "text": "Dos interpretaciones discrepan sobre la fecha del puente."
+        }
+      ],
+      "documentary": {
+        "kind": "shot",
+        "chapterId": "evidence",
+        "chapter": "Cómo sabemos lo que sabemos",
+        "shotId": "dispute",
+        "template": "historical-evidence",
+        "templateScene": "Interpretaciones contrapuestas",
+        "claimIds": [
+          "bridge"
+        ],
+        "evidence": {
+          "kind": "synthetic",
+          "title": "Archivo de Puerto Claro",
+          "limits": "Ejercicio ficticio. Documentos, fechas y afirmaciones inventados. No constituye evidencia histórica.",
+          "sources": [
+            {
+              "id": "register",
+              "title": "Registro del mercado",
+              "kind": "primary",
+              "author": "Escribanía ficticia",
+              "date": {
+                "year": 1450,
+                "era": "CE"
+              },
+              "locator": "Archivo ficticio / registro 12",
+              "license": "Ejemplo original ficticio · uso con el proyecto",
+              "note": ""
+            },
+            {
+              "id": "survey",
+              "title": "Inventario de estructuras",
+              "kind": "material",
+              "author": "Equipo ficticio de excavación",
+              "date": null,
+              "locator": "Archivo ficticio / plano 3",
+              "license": "Ejemplo original ficticio · uso con el proyecto",
+              "note": ""
+            },
+            {
+              "id": "study",
+              "title": "Estudio de cronología urbana",
+              "kind": "secondary",
+              "author": "Investigación ficticia",
+              "date": null,
+              "locator": "Archivo ficticio / estudio 2",
+              "license": "Ejemplo original ficticio · uso con el proyecto",
+              "note": ""
+            },
+            {
+              "id": "drawing",
+              "title": "Ilustración del asentamiento",
+              "kind": "reconstruction",
+              "author": "Open Draw Vault",
+              "date": null,
+              "locator": "Escena ilustrativa original",
+              "license": "Ejemplo original ficticio · uso con el proyecto",
+              "note": ""
+            }
+          ],
+          "claims": [
+            {
+              "id": "market",
+              "statement": "El registro de 1450 menciona un mercado en el asentamiento.",
+              "kind": "fact",
+              "certainty": "declared",
+              "from": {
+                "year": 1450,
+                "era": "CE"
+              },
+              "to": null,
+              "note": ""
+            },
+            {
+              "id": "bridge",
+              "statement": "El puente se habría construido antes de 1450.",
+              "kind": "interpretation",
+              "certainty": "uncertain",
+              "from": {
+                "year": 1400,
+                "era": "CE"
+              },
+              "to": {
+                "year": 1450,
+                "era": "CE"
+              },
+              "note": ""
+            },
+            {
+              "id": "population",
+              "statement": "El asentamiento habría alcanzado cinco mil habitantes.",
+              "kind": "estimate",
+              "certainty": "hypothesis",
+              "from": {
+                "year": 1450,
+                "era": "CE"
+              },
+              "to": null,
+              "note": ""
+            },
+            {
+              "id": "appearance",
+              "statement": "La imagen del mercado representa una posible composición visual del asentamiento.",
+              "kind": "illustration",
+              "certainty": "uncertain",
+              "from": null,
+              "to": null,
+              "note": ""
+            },
+            {
+              "id": "village",
+              "statement": "La aldea ilustrada utiliza una geografía ficticia.",
+              "kind": "illustration",
+              "certainty": "declared",
+              "from": null,
+              "to": null,
+              "note": ""
+            },
+            {
+              "id": "town",
+              "statement": "El escenario preindustrial incorpora mercado y barrios.",
+              "kind": "illustration",
+              "certainty": "declared",
+              "from": null,
+              "to": null,
+              "note": ""
+            },
+            {
+              "id": "industry",
+              "statement": "El escenario industrial conserva el río y cambia los usos del suelo.",
+              "kind": "illustration",
+              "certainty": "declared",
+              "from": null,
+              "to": null,
+              "note": ""
+            },
+            {
+              "id": "network",
+              "statement": "La red ficticia ilustra conexiones entre asentamientos.",
+              "kind": "illustration",
+              "certainty": "declared",
+              "from": null,
+              "to": null,
+              "note": ""
+            },
+            {
+              "id": "institution",
+              "statement": "El diagrama independiente representa vínculos institucionales.",
+              "kind": "illustration",
+              "certainty": "declared",
+              "from": null,
+              "to": null,
+              "note": ""
+            },
+            {
+              "id": "machine",
+              "statement": "El esquema cinemático ilustra transmisión de movimiento.",
+              "kind": "illustration",
+              "certainty": "declared",
+              "from": null,
+              "to": null,
+              "note": ""
+            }
+          ],
+          "links": [
+            {
+              "id": "market-register",
+              "source": "register",
+              "claim": "market",
+              "stance": "support",
+              "locator": "Folio ficticio 12, línea 4",
+              "note": "El registro menciona el mercado; no describe su forma."
+            },
+            {
+              "id": "market-drawing",
+              "source": "drawing",
+              "claim": "market",
+              "stance": "context",
+              "locator": "Escena ilustrativa",
+              "note": "Ayuda a imaginar el espacio. No acredita el hecho."
+            },
+            {
+              "id": "bridge-survey",
+              "source": "survey",
+              "claim": "bridge",
+              "stance": "support",
+              "locator": "Plano ficticio 3, sector B",
+              "note": "La interpretación propuesta sitúa el puente antes de 1450."
+            },
+            {
+              "id": "bridge-study",
+              "source": "study",
+              "claim": "bridge",
+              "stance": "challenge",
+              "locator": "Capítulo ficticio 2, sección 4",
+              "note": "Propone una datación posterior y cuestiona la atribución."
+            },
+            {
+              "id": "appearance-drawing",
+              "source": "drawing",
+              "claim": "appearance",
+              "stance": "context",
+              "locator": "Escena ilustrativa",
+              "note": "Composición gráfica original, sin valor probatorio."
+            }
+          ]
+        }
+      },
+      "evidenceViews": [
+        {
+          "id": "evidence",
+          "title": "Interpretaciones contrapuestas",
+          "model": {
+            "kind": "synthetic",
+            "title": "Archivo de Puerto Claro",
+            "limits": "Ejercicio ficticio. Documentos, fechas y afirmaciones inventados. No constituye evidencia histórica.",
+            "sources": [
+              {
+                "id": "register",
+                "title": "Registro del mercado",
+                "kind": "primary",
+                "author": "Escribanía ficticia",
+                "date": {
+                  "year": 1450,
+                  "era": "CE"
+                },
+                "locator": "Archivo ficticio / registro 12",
+                "license": "Ejemplo original ficticio · uso con el proyecto",
+                "note": ""
+              },
+              {
+                "id": "survey",
+                "title": "Inventario de estructuras",
+                "kind": "material",
+                "author": "Equipo ficticio de excavación",
+                "date": null,
+                "locator": "Archivo ficticio / plano 3",
+                "license": "Ejemplo original ficticio · uso con el proyecto",
+                "note": ""
+              },
+              {
+                "id": "study",
+                "title": "Estudio de cronología urbana",
+                "kind": "secondary",
+                "author": "Investigación ficticia",
+                "date": null,
+                "locator": "Archivo ficticio / estudio 2",
+                "license": "Ejemplo original ficticio · uso con el proyecto",
+                "note": ""
+              },
+              {
+                "id": "drawing",
+                "title": "Ilustración del asentamiento",
+                "kind": "reconstruction",
+                "author": "Open Draw Vault",
+                "date": null,
+                "locator": "Escena ilustrativa original",
+                "license": "Ejemplo original ficticio · uso con el proyecto",
+                "note": ""
+              }
+            ],
+            "claims": [
+              {
+                "id": "market",
+                "statement": "El registro de 1450 menciona un mercado en el asentamiento.",
+                "kind": "fact",
+                "certainty": "declared",
+                "from": {
+                  "year": 1450,
+                  "era": "CE"
+                },
+                "to": null,
+                "note": ""
+              },
+              {
+                "id": "bridge",
+                "statement": "El puente se habría construido antes de 1450.",
+                "kind": "interpretation",
+                "certainty": "uncertain",
+                "from": {
+                  "year": 1400,
+                  "era": "CE"
+                },
+                "to": {
+                  "year": 1450,
+                  "era": "CE"
+                },
+                "note": ""
+              },
+              {
+                "id": "population",
+                "statement": "El asentamiento habría alcanzado cinco mil habitantes.",
+                "kind": "estimate",
+                "certainty": "hypothesis",
+                "from": {
+                  "year": 1450,
+                  "era": "CE"
+                },
+                "to": null,
+                "note": ""
+              },
+              {
+                "id": "appearance",
+                "statement": "La imagen del mercado representa una posible composición visual del asentamiento.",
+                "kind": "illustration",
+                "certainty": "uncertain",
+                "from": null,
+                "to": null,
+                "note": ""
+              }
+            ],
+            "links": [
+              {
+                "id": "market-register",
+                "source": "register",
+                "claim": "market",
+                "stance": "support",
+                "locator": "Folio ficticio 12, línea 4",
+                "note": "El registro menciona el mercado; no describe su forma."
+              },
+              {
+                "id": "market-drawing",
+                "source": "drawing",
+                "claim": "market",
+                "stance": "context",
+                "locator": "Escena ilustrativa",
+                "note": "Ayuda a imaginar el espacio. No acredita el hecho."
+              },
+              {
+                "id": "bridge-survey",
+                "source": "survey",
+                "claim": "bridge",
+                "stance": "support",
+                "locator": "Plano ficticio 3, sector B",
+                "note": "La interpretación propuesta sitúa el puente antes de 1450."
+              },
+              {
+                "id": "bridge-study",
+                "source": "study",
+                "claim": "bridge",
+                "stance": "challenge",
+                "locator": "Capítulo ficticio 2, sección 4",
+                "note": "Propone una datación posterior y cuestiona la atribución."
+              },
+              {
+                "id": "appearance-drawing",
+                "source": "drawing",
+                "claim": "appearance",
+                "stance": "context",
+                "locator": "Escena ilustrativa",
+                "note": "Composición gráfica original, sin valor probatorio."
+              }
+            ]
+          },
+          "focus": "bridge",
+          "width": 930,
+          "height": 450,
+          "x": 15,
+          "y": 10,
+          "start": 0,
+          "length": 5
+        }
+      ],
+      "academic": {
+        "discipline": "history",
+        "mode": "illustration",
+        "objective": "Distinguir vínculos de apoyo, objeciones y contexto de una afirmación.",
+        "provenance": "Ejemplo original ficticio",
+        "topic": "Interpretaciones contrapuestas",
+        "limits": "Ejercicio ficticio. Documentos, fechas y afirmaciones inventados. No constituye evidencia histórica.",
+        "sources": [
+          {
+            "kind": "synthetic",
+            "title": "Archivo ficticio de Puerto Claro"
+          }
+        ]
+      },
+      "transition": {
+        "type": "cut",
+        "duration": 0.25
+      }
+    },
+    {
+      "sceneId": "doc-3-shot-3",
+      "narration": "La cifra de población requiere evidencia adicional.",
+      "name": "Una estimación sin apoyo",
+      "duration": 5,
+      "background": "academic-studio",
+      "animals": [],
+      "captions": [
+        {
+          "start": 0,
+          "stop": 5,
+          "text": "La cifra de población requiere evidencia adicional."
+        }
+      ],
+      "documentary": {
+        "kind": "shot",
+        "chapterId": "evidence",
+        "chapter": "Cómo sabemos lo que sabemos",
+        "shotId": "unknown",
+        "template": "historical-evidence",
+        "templateScene": "Estimación sin apoyo registrado",
+        "claimIds": [
+          "population"
+        ],
+        "evidence": {
+          "kind": "synthetic",
+          "title": "Archivo de Puerto Claro",
+          "limits": "Ejercicio ficticio. Documentos, fechas y afirmaciones inventados. No constituye evidencia histórica.",
+          "sources": [
+            {
+              "id": "register",
+              "title": "Registro del mercado",
+              "kind": "primary",
+              "author": "Escribanía ficticia",
+              "date": {
+                "year": 1450,
+                "era": "CE"
+              },
+              "locator": "Archivo ficticio / registro 12",
+              "license": "Ejemplo original ficticio · uso con el proyecto",
+              "note": ""
+            },
+            {
+              "id": "survey",
+              "title": "Inventario de estructuras",
+              "kind": "material",
+              "author": "Equipo ficticio de excavación",
+              "date": null,
+              "locator": "Archivo ficticio / plano 3",
+              "license": "Ejemplo original ficticio · uso con el proyecto",
+              "note": ""
+            },
+            {
+              "id": "study",
+              "title": "Estudio de cronología urbana",
+              "kind": "secondary",
+              "author": "Investigación ficticia",
+              "date": null,
+              "locator": "Archivo ficticio / estudio 2",
+              "license": "Ejemplo original ficticio · uso con el proyecto",
+              "note": ""
+            },
+            {
+              "id": "drawing",
+              "title": "Ilustración del asentamiento",
+              "kind": "reconstruction",
+              "author": "Open Draw Vault",
+              "date": null,
+              "locator": "Escena ilustrativa original",
+              "license": "Ejemplo original ficticio · uso con el proyecto",
+              "note": ""
+            }
+          ],
+          "claims": [
+            {
+              "id": "market",
+              "statement": "El registro de 1450 menciona un mercado en el asentamiento.",
+              "kind": "fact",
+              "certainty": "declared",
+              "from": {
+                "year": 1450,
+                "era": "CE"
+              },
+              "to": null,
+              "note": ""
+            },
+            {
+              "id": "bridge",
+              "statement": "El puente se habría construido antes de 1450.",
+              "kind": "interpretation",
+              "certainty": "uncertain",
+              "from": {
+                "year": 1400,
+                "era": "CE"
+              },
+              "to": {
+                "year": 1450,
+                "era": "CE"
+              },
+              "note": ""
+            },
+            {
+              "id": "population",
+              "statement": "El asentamiento habría alcanzado cinco mil habitantes.",
+              "kind": "estimate",
+              "certainty": "hypothesis",
+              "from": {
+                "year": 1450,
+                "era": "CE"
+              },
+              "to": null,
+              "note": ""
+            },
+            {
+              "id": "appearance",
+              "statement": "La imagen del mercado representa una posible composición visual del asentamiento.",
+              "kind": "illustration",
+              "certainty": "uncertain",
+              "from": null,
+              "to": null,
+              "note": ""
+            },
+            {
+              "id": "village",
+              "statement": "La aldea ilustrada utiliza una geografía ficticia.",
+              "kind": "illustration",
+              "certainty": "declared",
+              "from": null,
+              "to": null,
+              "note": ""
+            },
+            {
+              "id": "town",
+              "statement": "El escenario preindustrial incorpora mercado y barrios.",
+              "kind": "illustration",
+              "certainty": "declared",
+              "from": null,
+              "to": null,
+              "note": ""
+            },
+            {
+              "id": "industry",
+              "statement": "El escenario industrial conserva el río y cambia los usos del suelo.",
+              "kind": "illustration",
+              "certainty": "declared",
+              "from": null,
+              "to": null,
+              "note": ""
+            },
+            {
+              "id": "network",
+              "statement": "La red ficticia ilustra conexiones entre asentamientos.",
+              "kind": "illustration",
+              "certainty": "declared",
+              "from": null,
+              "to": null,
+              "note": ""
+            },
+            {
+              "id": "institution",
+              "statement": "El diagrama independiente representa vínculos institucionales.",
+              "kind": "illustration",
+              "certainty": "declared",
+              "from": null,
+              "to": null,
+              "note": ""
+            },
+            {
+              "id": "machine",
+              "statement": "El esquema cinemático ilustra transmisión de movimiento.",
+              "kind": "illustration",
+              "certainty": "declared",
+              "from": null,
+              "to": null,
+              "note": ""
+            }
+          ],
+          "links": [
+            {
+              "id": "market-register",
+              "source": "register",
+              "claim": "market",
+              "stance": "support",
+              "locator": "Folio ficticio 12, línea 4",
+              "note": "El registro menciona el mercado; no describe su forma."
+            },
+            {
+              "id": "market-drawing",
+              "source": "drawing",
+              "claim": "market",
+              "stance": "context",
+              "locator": "Escena ilustrativa",
+              "note": "Ayuda a imaginar el espacio. No acredita el hecho."
+            },
+            {
+              "id": "bridge-survey",
+              "source": "survey",
+              "claim": "bridge",
+              "stance": "support",
+              "locator": "Plano ficticio 3, sector B",
+              "note": "La interpretación propuesta sitúa el puente antes de 1450."
+            },
+            {
+              "id": "bridge-study",
+              "source": "study",
+              "claim": "bridge",
+              "stance": "challenge",
+              "locator": "Capítulo ficticio 2, sección 4",
+              "note": "Propone una datación posterior y cuestiona la atribución."
+            },
+            {
+              "id": "appearance-drawing",
+              "source": "drawing",
+              "claim": "appearance",
+              "stance": "context",
+              "locator": "Escena ilustrativa",
+              "note": "Composición gráfica original, sin valor probatorio."
+            }
+          ]
+        }
+      },
+      "evidenceViews": [
+        {
+          "id": "evidence",
+          "title": "Estimación sin apoyo registrado",
+          "model": {
+            "kind": "synthetic",
+            "title": "Archivo de Puerto Claro",
+            "limits": "Ejercicio ficticio. Documentos, fechas y afirmaciones inventados. No constituye evidencia histórica.",
+            "sources": [
+              {
+                "id": "register",
+                "title": "Registro del mercado",
+                "kind": "primary",
+                "author": "Escribanía ficticia",
+                "date": {
+                  "year": 1450,
+                  "era": "CE"
+                },
+                "locator": "Archivo ficticio / registro 12",
+                "license": "Ejemplo original ficticio · uso con el proyecto",
+                "note": ""
+              },
+              {
+                "id": "survey",
+                "title": "Inventario de estructuras",
+                "kind": "material",
+                "author": "Equipo ficticio de excavación",
+                "date": null,
+                "locator": "Archivo ficticio / plano 3",
+                "license": "Ejemplo original ficticio · uso con el proyecto",
+                "note": ""
+              },
+              {
+                "id": "study",
+                "title": "Estudio de cronología urbana",
+                "kind": "secondary",
+                "author": "Investigación ficticia",
+                "date": null,
+                "locator": "Archivo ficticio / estudio 2",
+                "license": "Ejemplo original ficticio · uso con el proyecto",
+                "note": ""
+              },
+              {
+                "id": "drawing",
+                "title": "Ilustración del asentamiento",
+                "kind": "reconstruction",
+                "author": "Open Draw Vault",
+                "date": null,
+                "locator": "Escena ilustrativa original",
+                "license": "Ejemplo original ficticio · uso con el proyecto",
+                "note": ""
+              }
+            ],
+            "claims": [
+              {
+                "id": "market",
+                "statement": "El registro de 1450 menciona un mercado en el asentamiento.",
+                "kind": "fact",
+                "certainty": "declared",
+                "from": {
+                  "year": 1450,
+                  "era": "CE"
+                },
+                "to": null,
+                "note": ""
+              },
+              {
+                "id": "bridge",
+                "statement": "El puente se habría construido antes de 1450.",
+                "kind": "interpretation",
+                "certainty": "uncertain",
+                "from": {
+                  "year": 1400,
+                  "era": "CE"
+                },
+                "to": {
+                  "year": 1450,
+                  "era": "CE"
+                },
+                "note": ""
+              },
+              {
+                "id": "population",
+                "statement": "El asentamiento habría alcanzado cinco mil habitantes.",
+                "kind": "estimate",
+                "certainty": "hypothesis",
+                "from": {
+                  "year": 1450,
+                  "era": "CE"
+                },
+                "to": null,
+                "note": ""
+              },
+              {
+                "id": "appearance",
+                "statement": "La imagen del mercado representa una posible composición visual del asentamiento.",
+                "kind": "illustration",
+                "certainty": "uncertain",
+                "from": null,
+                "to": null,
+                "note": ""
+              }
+            ],
+            "links": [
+              {
+                "id": "market-register",
+                "source": "register",
+                "claim": "market",
+                "stance": "support",
+                "locator": "Folio ficticio 12, línea 4",
+                "note": "El registro menciona el mercado; no describe su forma."
+              },
+              {
+                "id": "market-drawing",
+                "source": "drawing",
+                "claim": "market",
+                "stance": "context",
+                "locator": "Escena ilustrativa",
+                "note": "Ayuda a imaginar el espacio. No acredita el hecho."
+              },
+              {
+                "id": "bridge-survey",
+                "source": "survey",
+                "claim": "bridge",
+                "stance": "support",
+                "locator": "Plano ficticio 3, sector B",
+                "note": "La interpretación propuesta sitúa el puente antes de 1450."
+              },
+              {
+                "id": "bridge-study",
+                "source": "study",
+                "claim": "bridge",
+                "stance": "challenge",
+                "locator": "Capítulo ficticio 2, sección 4",
+                "note": "Propone una datación posterior y cuestiona la atribución."
+              },
+              {
+                "id": "appearance-drawing",
+                "source": "drawing",
+                "claim": "appearance",
+                "stance": "context",
+                "locator": "Escena ilustrativa",
+                "note": "Composición gráfica original, sin valor probatorio."
+              }
+            ]
+          },
+          "focus": "population",
+          "width": 930,
+          "height": 450,
+          "x": 15,
+          "y": 10,
+          "start": 0,
+          "length": 5
+        }
+      ],
+      "academic": {
+        "discipline": "history",
+        "mode": "illustration",
+        "objective": "Distinguir vínculos de apoyo, objeciones y contexto de una afirmación.",
+        "provenance": "Ejemplo original ficticio",
+        "topic": "Estimación sin apoyo registrado",
+        "limits": "Ejercicio ficticio. Documentos, fechas y afirmaciones inventados. No constituye evidencia histórica.",
+        "sources": [
+          {
+            "kind": "synthetic",
+            "title": "Archivo ficticio de Puerto Claro"
+          }
+        ]
+      },
+      "transition": {
+        "type": "cut",
+        "duration": 0.25
+      }
+    }
+  ],
+  "worlds": [
+    {
+      "id": "evolution-demo-village-world",
+      "name": "Aldea agrícola · 1100 d. C.",
+      "background": "culture-medieval",
+      "terrain": {
+        "features": [
+          {
+            "id": "river",
+            "type": "river",
+            "points": [
+              {
+                "x": 865,
+                "y": 0
+              },
+              {
+                "x": 870,
+                "y": 130
+              },
+              {
+                "x": 857,
+                "y": 270
+              },
+              {
+                "x": 876,
+                "y": 410
+              },
+              {
+                "x": 865,
+                "y": 540
+              }
+            ],
+            "color": "#71a5b1",
+            "width": 78
+          },
+          {
+            "id": "farm-0",
+            "type": "field",
+            "points": [
+              {
+                "x": 25,
+                "y": 46
+              },
+              {
+                "x": 85,
+                "y": 46
+              },
+              {
+                "x": 85,
+                "y": 171
+              },
+              {
+                "x": 25,
+                "y": 171
+              }
+            ],
+            "color": "#b3b476",
+            "width": 1
+          },
+          {
+            "id": "farm-1",
+            "type": "field",
+            "points": [
+              {
+                "x": 97,
+                "y": 46
+              },
+              {
+                "x": 157,
+                "y": 46
+              },
+              {
+                "x": 157,
+                "y": 171
+              },
+              {
+                "x": 97,
+                "y": 171
+              }
+            ],
+            "color": "#b3b476",
+            "width": 1
+          },
+          {
+            "id": "farm-2",
+            "type": "field",
+            "points": [
+              {
+                "x": 25,
+                "y": 366
+              },
+              {
+                "x": 85,
+                "y": 366
+              },
+              {
+                "x": 85,
+                "y": 491
+              },
+              {
+                "x": 25,
+                "y": 491
+              }
+            ],
+            "color": "#b3b476",
+            "width": 1
+          },
+          {
+            "id": "farm-3",
+            "type": "field",
+            "points": [
+              {
+                "x": 97,
+                "y": 366
+              },
+              {
+                "x": 157,
+                "y": 366
+              },
+              {
+                "x": 157,
+                "y": 491
+              },
+              {
+                "x": 97,
+                "y": 491
+              }
+            ],
+            "color": "#b3b476",
+            "width": 1
+          },
+          {
+            "id": "homes",
+            "type": "urban",
+            "points": [
+              {
+                "x": 198,
+                "y": 83
+              },
+              {
+                "x": 462,
+                "y": 83
+              },
+              {
+                "x": 462,
+                "y": 249
+              },
+              {
+                "x": 198,
+                "y": 249
+              }
+            ],
+            "color": "#b7ad95",
+            "width": 1
+          },
+          {
+            "id": "main-east-west",
+            "type": "road",
+            "points": [
+              {
+                "x": 25,
+                "y": 270
+              },
+              {
+                "x": 805,
+                "y": 270
+              }
+            ],
+            "color": "#e2cfa8",
+            "width": 14
+          },
+          {
+            "id": "village-field",
+            "type": "field",
+            "points": [
+              {
+                "x": 535,
+                "y": 95
+              },
+              {
+                "x": 745,
+                "y": 95
+              },
+              {
+                "x": 745,
+                "y": 220
+              },
+              {
+                "x": 535,
+                "y": 220
+              }
+            ],
+            "color": "#aab477",
+            "width": 1
+          }
+        ],
+        "baseColor": "#9db18a"
+      }
+    },
+    {
+      "id": "evolution-demo-town-world",
+      "name": "Ciudad preindustrial · 1450 d. C.",
+      "background": "culture-medieval",
+      "terrain": {
+        "features": [
+          {
+            "id": "river",
+            "type": "river",
+            "points": [
+              {
+                "x": 865,
+                "y": 0
+              },
+              {
+                "x": 870,
+                "y": 130
+              },
+              {
+                "x": 857,
+                "y": 270
+              },
+              {
+                "x": 876,
+                "y": 410
+              },
+              {
+                "x": 865,
+                "y": 540
+              }
+            ],
+            "color": "#71a5b1",
+            "width": 78
+          },
+          {
+            "id": "farm-0",
+            "type": "field",
+            "points": [
+              {
+                "x": 25,
+                "y": 46
+              },
+              {
+                "x": 85,
+                "y": 46
+              },
+              {
+                "x": 85,
+                "y": 171
+              },
+              {
+                "x": 25,
+                "y": 171
+              }
+            ],
+            "color": "#b3b476",
+            "width": 1
+          },
+          {
+            "id": "farm-1",
+            "type": "field",
+            "points": [
+              {
+                "x": 97,
+                "y": 46
+              },
+              {
+                "x": 157,
+                "y": 46
+              },
+              {
+                "x": 157,
+                "y": 171
+              },
+              {
+                "x": 97,
+                "y": 171
+              }
+            ],
+            "color": "#b3b476",
+            "width": 1
+          },
+          {
+            "id": "farm-2",
+            "type": "field",
+            "points": [
+              {
+                "x": 25,
+                "y": 366
+              },
+              {
+                "x": 85,
+                "y": 366
+              },
+              {
+                "x": 85,
+                "y": 491
+              },
+              {
+                "x": 25,
+                "y": 491
+              }
+            ],
+            "color": "#b3b476",
+            "width": 1
+          },
+          {
+            "id": "farm-3",
+            "type": "field",
+            "points": [
+              {
+                "x": 97,
+                "y": 366
+              },
+              {
+                "x": 157,
+                "y": 366
+              },
+              {
+                "x": 157,
+                "y": 491
+              },
+              {
+                "x": 97,
+                "y": 491
+              }
+            ],
+            "color": "#b3b476",
+            "width": 1
+          },
+          {
+            "id": "homes",
+            "type": "urban",
+            "points": [
+              {
+                "x": 198,
+                "y": 83
+              },
+              {
+                "x": 462,
+                "y": 83
+              },
+              {
+                "x": 462,
+                "y": 249
+              },
+              {
+                "x": 198,
+                "y": 249
+              }
+            ],
+            "color": "#b7ad95",
+            "width": 1
+          },
+          {
+            "id": "sacred",
+            "type": "urban",
+            "points": [
+              {
+                "x": 498,
+                "y": 83
+              },
+              {
+                "x": 762,
+                "y": 83
+              },
+              {
+                "x": 762,
+                "y": 249
+              },
+              {
+                "x": 498,
+                "y": 249
+              }
+            ],
+            "color": "#c7b692",
+            "width": 1
+          },
+          {
+            "id": "market",
+            "type": "urban",
+            "points": [
+              {
+                "x": 198,
+                "y": 291
+              },
+              {
+                "x": 462,
+                "y": 291
+              },
+              {
+                "x": 462,
+                "y": 457
+              },
+              {
+                "x": 198,
+                "y": 457
+              }
+            ],
+            "color": "#bca58a",
+            "width": 1
+          },
+          {
+            "id": "civic",
+            "type": "urban",
+            "points": [
+              {
+                "x": 498,
+                "y": 291
+              },
+              {
+                "x": 762,
+                "y": 291
+              },
+              {
+                "x": 762,
+                "y": 457
+              },
+              {
+                "x": 498,
+                "y": 457
+              }
+            ],
+            "color": "#b4b19a",
+            "width": 1
+          },
+          {
+            "id": "central-plaza",
+            "type": "plaza",
+            "points": [
+              {
+                "x": 425,
+                "y": 220
+              },
+              {
+                "x": 535,
+                "y": 220
+              },
+              {
+                "x": 535,
+                "y": 320
+              },
+              {
+                "x": 425,
+                "y": 320
+              }
+            ],
+            "color": "#d9ccad",
+            "width": 1
+          },
+          {
+            "id": "main-east-west",
+            "type": "road",
+            "points": [
+              {
+                "x": 25,
+                "y": 270
+              },
+              {
+                "x": 805,
+                "y": 270
+              }
+            ],
+            "color": "#e2cfa8",
+            "width": 30
+          },
+          {
+            "id": "main-north-south",
+            "type": "road",
+            "points": [
+              {
+                "x": 480,
+                "y": 25
+              },
+              {
+                "x": 480,
+                "y": 515
+              }
+            ],
+            "color": "#e2cfa8",
+            "width": 30
+          },
+          {
+            "id": "lane-0",
+            "type": "road",
+            "points": [
+              {
+                "x": 210,
+                "y": 166
+              },
+              {
+                "x": 750,
+                "y": 166
+              }
+            ],
+            "color": "#dfcba8",
+            "width": 14
+          },
+          {
+            "id": "lane-1",
+            "type": "road",
+            "points": [
+              {
+                "x": 210,
+                "y": 374
+              },
+              {
+                "x": 750,
+                "y": 374
+              }
+            ],
+            "color": "#dfcba8",
+            "width": 14
+          },
+          {
+            "id": "river-bridge",
+            "type": "road",
+            "points": [
+              {
+                "x": 805,
+                "y": 270
+              },
+              {
+                "x": 940,
+                "y": 270
+              }
+            ],
+            "color": "#c6ab81",
+            "width": 32,
+            "crossing": true
+          },
+          {
+            "id": "wall-0",
+            "type": "wall",
+            "points": [
+              {
+                "x": 180,
+                "y": 244
+              },
+              {
+                "x": 180,
+                "y": 75
+              },
+              {
+                "x": 454,
+                "y": 75
+              }
+            ],
+            "color": "#807969",
+            "width": 14
+          },
+          {
+            "id": "wall-1",
+            "type": "wall",
+            "points": [
+              {
+                "x": 506,
+                "y": 75
+              },
+              {
+                "x": 780,
+                "y": 75
+              },
+              {
+                "x": 780,
+                "y": 244
+              }
+            ],
+            "color": "#807969",
+            "width": 14
+          },
+          {
+            "id": "wall-2",
+            "type": "wall",
+            "points": [
+              {
+                "x": 780,
+                "y": 296
+              },
+              {
+                "x": 780,
+                "y": 457
+              },
+              {
+                "x": 506,
+                "y": 457
+              }
+            ],
+            "color": "#807969",
+            "width": 14
+          },
+          {
+            "id": "wall-3",
+            "type": "wall",
+            "points": [
+              {
+                "x": 454,
+                "y": 457
+              },
+              {
+                "x": 180,
+                "y": 457
+              },
+              {
+                "x": 180,
+                "y": 296
+              }
+            ],
+            "color": "#807969",
+            "width": 14
+          }
+        ],
+        "baseColor": "#9db18a"
+      }
+    },
+    {
+      "id": "evolution-demo-industry-world",
+      "name": "Ciudad industrial · 1850 d. C.",
+      "background": "culture-medieval",
+      "terrain": {
+        "features": [
+          {
+            "id": "river",
+            "type": "river",
+            "points": [
+              {
+                "x": 865,
+                "y": 0
+              },
+              {
+                "x": 870,
+                "y": 130
+              },
+              {
+                "x": 857,
+                "y": 270
+              },
+              {
+                "x": 876,
+                "y": 410
+              },
+              {
+                "x": 865,
+                "y": 540
+              }
+            ],
+            "color": "#71a5b1",
+            "width": 78
+          },
+          {
+            "id": "farm-0",
+            "type": "field",
+            "points": [
+              {
+                "x": 25,
+                "y": 46
+              },
+              {
+                "x": 85,
+                "y": 46
+              },
+              {
+                "x": 85,
+                "y": 171
+              },
+              {
+                "x": 25,
+                "y": 171
+              }
+            ],
+            "color": "#b3b476",
+            "width": 1
+          },
+          {
+            "id": "farm-1",
+            "type": "field",
+            "points": [
+              {
+                "x": 97,
+                "y": 46
+              },
+              {
+                "x": 157,
+                "y": 46
+              },
+              {
+                "x": 157,
+                "y": 171
+              },
+              {
+                "x": 97,
+                "y": 171
+              }
+            ],
+            "color": "#b3b476",
+            "width": 1
+          },
+          {
+            "id": "farm-2",
+            "type": "field",
+            "points": [
+              {
+                "x": 25,
+                "y": 366
+              },
+              {
+                "x": 85,
+                "y": 366
+              },
+              {
+                "x": 85,
+                "y": 491
+              },
+              {
+                "x": 25,
+                "y": 491
+              }
+            ],
+            "color": "#b3b476",
+            "width": 1
+          },
+          {
+            "id": "homes",
+            "type": "urban",
+            "points": [
+              {
+                "x": 198,
+                "y": 83
+              },
+              {
+                "x": 462,
+                "y": 83
+              },
+              {
+                "x": 462,
+                "y": 249
+              },
+              {
+                "x": 198,
+                "y": 249
+              }
+            ],
+            "color": "#b7ad95",
+            "width": 1
+          },
+          {
+            "id": "sacred",
+            "type": "urban",
+            "points": [
+              {
+                "x": 498,
+                "y": 83
+              },
+              {
+                "x": 762,
+                "y": 83
+              },
+              {
+                "x": 762,
+                "y": 249
+              },
+              {
+                "x": 498,
+                "y": 249
+              }
+            ],
+            "color": "#c7b692",
+            "width": 1
+          },
+          {
+            "id": "market",
+            "type": "urban",
+            "points": [
+              {
+                "x": 198,
+                "y": 291
+              },
+              {
+                "x": 462,
+                "y": 291
+              },
+              {
+                "x": 462,
+                "y": 457
+              },
+              {
+                "x": 198,
+                "y": 457
+              }
+            ],
+            "color": "#bca58a",
+            "width": 1
+          },
+          {
+            "id": "civic",
+            "type": "urban",
+            "points": [
+              {
+                "x": 498,
+                "y": 291
+              },
+              {
+                "x": 762,
+                "y": 291
+              },
+              {
+                "x": 762,
+                "y": 457
+              },
+              {
+                "x": 498,
+                "y": 457
+              }
+            ],
+            "color": "#b4b19a",
+            "width": 1
+          },
+          {
+            "id": "central-plaza",
+            "type": "plaza",
+            "points": [
+              {
+                "x": 425,
+                "y": 220
+              },
+              {
+                "x": 535,
+                "y": 220
+              },
+              {
+                "x": 535,
+                "y": 320
+              },
+              {
+                "x": 425,
+                "y": 320
+              }
+            ],
+            "color": "#d9ccad",
+            "width": 1
+          },
+          {
+            "id": "main-east-west",
+            "type": "road",
+            "points": [
+              {
+                "x": 25,
+                "y": 270
+              },
+              {
+                "x": 805,
+                "y": 270
+              }
+            ],
+            "color": "#e2cfa8",
+            "width": 38
+          },
+          {
+            "id": "main-north-south",
+            "type": "road",
+            "points": [
+              {
+                "x": 480,
+                "y": 25
+              },
+              {
+                "x": 480,
+                "y": 515
+              }
+            ],
+            "color": "#e2cfa8",
+            "width": 30
+          },
+          {
+            "id": "lane-0",
+            "type": "road",
+            "points": [
+              {
+                "x": 210,
+                "y": 166
+              },
+              {
+                "x": 750,
+                "y": 166
+              }
+            ],
+            "color": "#dfcba8",
+            "width": 14
+          },
+          {
+            "id": "lane-1",
+            "type": "road",
+            "points": [
+              {
+                "x": 210,
+                "y": 374
+              },
+              {
+                "x": 750,
+                "y": 374
+              }
+            ],
+            "color": "#dfcba8",
+            "width": 14
+          },
+          {
+            "id": "river-bridge",
+            "type": "road",
+            "points": [
+              {
+                "x": 805,
+                "y": 270
+              },
+              {
+                "x": 940,
+                "y": 270
+              }
+            ],
+            "color": "#c6ab81",
+            "width": 32,
+            "crossing": true
+          },
+          {
+            "id": "industrial-zone",
+            "type": "urban",
+            "points": [
+              {
+                "x": 505,
+                "y": 300
+              },
+              {
+                "x": 750,
+                "y": 300
+              },
+              {
+                "x": 750,
+                "y": 445
+              },
+              {
+                "x": 505,
+                "y": 445
+              }
+            ],
+            "color": "#b49c86",
+            "width": 1
+          },
+          {
+            "id": "rail-main",
+            "type": "rail",
+            "points": [
+              {
+                "x": 180,
+                "y": 505
+              },
+              {
+                "x": 805,
+                "y": 505
+              }
+            ],
+            "color": "#a99a85",
+            "width": 26
+          }
+        ],
+        "baseColor": "#9db18a"
+      }
+    }
+  ]
+}

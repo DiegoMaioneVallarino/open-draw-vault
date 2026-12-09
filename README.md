@@ -670,3 +670,7 @@ Dated WGS84 polygon versions, explicit uncertainty, stable framing, comparisons 
 ### v0.59.3 — Historical Evidence & Documentary Sources
 
 Claim-level provenance with source roles, locators, licenses, dates, explicit editorial uncertainty, supporting/challenging/context links, structural audits and four illustrated fictional teaching shots. Reconstructions may only be contextual links. The editor provides JSON import, claim focus and Data Core export. This is not automated fact checking. See `docs/academic/historical-evidence.md`.
+
+### v0.59.4 — Documentary Scene Pipeline
+
+Structured script compiler with 12 historical preset families, chapter cards, explicit shots, editable project JSON, claim-level source metadata, structural audit, SRT and optional supplied PCM. Includes a 51-second fictional teaching documentary. See `docs/academic/documentary-pipeline.md` and `examples/documentary-script.json`. History Expansion complete (16/16); academic roadmap 36/72. No automatic research, speech synthesis or publishing.

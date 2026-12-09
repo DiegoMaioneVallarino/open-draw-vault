@@ -1,0 +1,433 @@
+{
+  "title": "Cómo contar la historia de una ciudad",
+  "duration": 51,
+  "shots": [
+    {
+      "sceneId": "doc-1-title",
+      "start": 0,
+      "stop": 2,
+      "name": "Un asentamiento a través del tiempo",
+      "chapterId": "landscape",
+      "shotId": "title",
+      "template": null,
+      "narration": "",
+      "voice": false,
+      "visualSources": [],
+      "visualLimits": "Título de capítulo; no afirma hechos históricos.",
+      "claims": [],
+      "sources": []
+    },
+    {
+      "sceneId": "doc-1-shot-1",
+      "start": 2,
+      "stop": 7,
+      "name": "El paisaje inicial",
+      "chapterId": "landscape",
+      "shotId": "village",
+      "template": "historical-evolution",
+      "narration": "Observamos una aldea ficticia junto a un río.",
+      "voice": false,
+      "visualSources": [
+        {
+          "kind": "synthetic",
+          "title": "Secuencia urbana ficticia"
+        }
+      ],
+      "visualLimits": "Fechas, crecimiento y asentamiento inventados; no es una reconstrucción histórica ni un modelo de población. Los cambios son decisiones editoriales, no una simulación causal. Coordenadas y tamaños ilustrativos.",
+      "claims": [
+        {
+          "id": "village",
+          "statement": "La aldea ilustrada utiliza una geografía ficticia.",
+          "kind": "illustration",
+          "certainty": "declared",
+          "status": "illustration",
+          "support": 0,
+          "challenge": 0,
+          "context": 0,
+          "links": []
+        }
+      ],
+      "sources": []
+    },
+    {
+      "sceneId": "doc-1-shot-2",
+      "start": 7,
+      "stop": 12,
+      "name": "La ciudad preindustrial",
+      "chapterId": "landscape",
+      "shotId": "town",
+      "template": "historical-evolution",
+      "narration": "La ciudad ilustrada incorpora un mercado y nuevos barrios.",
+      "voice": false,
+      "visualSources": [
+        {
+          "kind": "synthetic",
+          "title": "Secuencia urbana ficticia"
+        }
+      ],
+      "visualLimits": "Fechas, crecimiento y asentamiento inventados; no es una reconstrucción histórica ni un modelo de población. Los cambios son decisiones editoriales, no una simulación causal. Coordenadas y tamaños ilustrativos.",
+      "claims": [
+        {
+          "id": "town",
+          "statement": "El escenario preindustrial incorpora mercado y barrios.",
+          "kind": "illustration",
+          "certainty": "declared",
+          "status": "illustration",
+          "support": 0,
+          "challenge": 0,
+          "context": 0,
+          "links": []
+        }
+      ],
+      "sources": []
+    },
+    {
+      "sceneId": "doc-1-shot-3",
+      "start": 12,
+      "stop": 17,
+      "name": "Transformación industrial",
+      "chapterId": "landscape",
+      "shotId": "industry",
+      "template": "historical-evolution",
+      "narration": "El mismo paisaje sirve para representar nuevos usos del suelo.",
+      "voice": false,
+      "visualSources": [
+        {
+          "kind": "synthetic",
+          "title": "Secuencia urbana ficticia"
+        }
+      ],
+      "visualLimits": "Fechas, crecimiento y asentamiento inventados; no es una reconstrucción histórica ni un modelo de población. Los cambios son decisiones editoriales, no una simulación causal. Coordenadas y tamaños ilustrativos.",
+      "claims": [
+        {
+          "id": "industry",
+          "statement": "El escenario industrial conserva el río y cambia los usos del suelo.",
+          "kind": "illustration",
+          "certainty": "declared",
+          "status": "illustration",
+          "support": 0,
+          "challenge": 0,
+          "context": 0,
+          "links": []
+        }
+      ],
+      "sources": []
+    },
+    {
+      "sceneId": "doc-2-title",
+      "start": 17,
+      "stop": 19,
+      "name": "Cómo se organiza una sociedad",
+      "chapterId": "systems",
+      "shotId": "title",
+      "template": null,
+      "narration": "",
+      "voice": false,
+      "visualSources": [],
+      "visualLimits": "Título de capítulo; no afirma hechos históricos.",
+      "claims": [],
+      "sources": []
+    },
+    {
+      "sceneId": "doc-2-shot-1",
+      "start": 19,
+      "stop": 24,
+      "name": "Redes de intercambio",
+      "chapterId": "systems",
+      "shotId": "network",
+      "template": "trade-migration",
+      "narration": "Otra red ficticia ilustra el intercambio entre asentamientos.",
+      "voice": false,
+      "visualSources": [
+        {
+          "kind": "synthetic",
+          "title": "Ejemplo ficticio original · lugares, fechas y cantidades inventados."
+        }
+      ],
+      "visualLimits": "Red ficticia, no georreferenciada. Tasas constantes sintéticas o desconocidas; marcadores no representan cantidades reales.",
+      "claims": [
+        {
+          "id": "network",
+          "statement": "La red ficticia ilustra conexiones entre asentamientos.",
+          "kind": "illustration",
+          "certainty": "declared",
+          "status": "illustration",
+          "support": 0,
+          "challenge": 0,
+          "context": 0,
+          "links": []
+        }
+      ],
+      "sources": []
+    },
+    {
+      "sceneId": "doc-2-shot-2",
+      "start": 24,
+      "stop": 29,
+      "name": "Instituciones",
+      "chapterId": "systems",
+      "shotId": "institution",
+      "template": "historical-institutions",
+      "narration": "Este modelo independiente muestra relaciones institucionales.",
+      "voice": false,
+      "visualSources": [
+        {
+          "kind": "synthetic",
+          "title": "Ejemplo ficticio original · instituciones, vínculos y fechas inventados."
+        }
+      ],
+      "visualLimits": "Diagrama cualitativo. Las instituciones y fechas son inventadas; no representa una civilización real ni una jerarquía universal.",
+      "claims": [
+        {
+          "id": "institution",
+          "statement": "El diagrama independiente representa vínculos institucionales.",
+          "kind": "illustration",
+          "certainty": "declared",
+          "status": "illustration",
+          "support": 0,
+          "challenge": 0,
+          "context": 0,
+          "links": []
+        }
+      ],
+      "sources": []
+    },
+    {
+      "sceneId": "doc-2-shot-3",
+      "start": 29,
+      "stop": 34,
+      "name": "Tecnología",
+      "chapterId": "systems",
+      "shotId": "machine",
+      "template": "industrial-worlds",
+      "narration": "Un esquema cinemático ilustra la transmisión de movimiento.",
+      "voice": false,
+      "visualSources": [
+        {
+          "kind": "synthetic",
+          "title": "Arquetipos y escenarios industriales sintéticos"
+        }
+      ],
+      "visualLimits": "Modelo cinemático de mecanismos independientes conectados por relaciones de fase; no representa una máquina histórica concreta ni calcula energía, fuerza o vapor.",
+      "claims": [
+        {
+          "id": "machine",
+          "statement": "El esquema cinemático ilustra transmisión de movimiento.",
+          "kind": "illustration",
+          "certainty": "declared",
+          "status": "illustration",
+          "support": 0,
+          "challenge": 0,
+          "context": 0,
+          "links": []
+        }
+      ],
+      "sources": []
+    },
+    {
+      "sceneId": "doc-3-title",
+      "start": 34,
+      "stop": 36,
+      "name": "Cómo sabemos lo que sabemos",
+      "chapterId": "evidence",
+      "shotId": "title",
+      "template": null,
+      "narration": "",
+      "voice": false,
+      "visualSources": [],
+      "visualLimits": "Título de capítulo; no afirma hechos históricos.",
+      "claims": [],
+      "sources": []
+    },
+    {
+      "sceneId": "doc-3-shot-1",
+      "start": 36,
+      "stop": 41,
+      "name": "Una referencia declarada",
+      "chapterId": "evidence",
+      "shotId": "source",
+      "template": "historical-evidence",
+      "narration": "En este archivo ficticio, un registro menciona el mercado.",
+      "voice": false,
+      "visualSources": [
+        {
+          "kind": "synthetic",
+          "title": "Archivo ficticio de Puerto Claro"
+        }
+      ],
+      "visualLimits": "Ejercicio ficticio. Documentos, fechas y afirmaciones inventados. No constituye evidencia histórica.",
+      "claims": [
+        {
+          "id": "market",
+          "statement": "El registro de 1450 menciona un mercado en el asentamiento.",
+          "kind": "fact",
+          "certainty": "declared",
+          "status": "referenced",
+          "support": 1,
+          "challenge": 0,
+          "context": 1,
+          "links": [
+            {
+              "id": "market-register",
+              "source": "register",
+              "claim": "market",
+              "stance": "support",
+              "locator": "Folio ficticio 12, línea 4",
+              "note": "El registro menciona el mercado; no describe su forma."
+            },
+            {
+              "id": "market-drawing",
+              "source": "drawing",
+              "claim": "market",
+              "stance": "context",
+              "locator": "Escena ilustrativa",
+              "note": "Ayuda a imaginar el espacio. No acredita el hecho."
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "register",
+          "title": "Registro del mercado",
+          "kind": "primary",
+          "author": "Escribanía ficticia",
+          "date": {
+            "year": 1450,
+            "era": "CE"
+          },
+          "locator": "Archivo ficticio / registro 12",
+          "license": "Ejemplo original ficticio · uso con el proyecto",
+          "note": ""
+        },
+        {
+          "id": "drawing",
+          "title": "Ilustración del asentamiento",
+          "kind": "reconstruction",
+          "author": "Open Draw Vault",
+          "date": null,
+          "locator": "Escena ilustrativa original",
+          "license": "Ejemplo original ficticio · uso con el proyecto",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "sceneId": "doc-3-shot-2",
+      "start": 41,
+      "stop": 46,
+      "name": "Interpretaciones contrapuestas",
+      "chapterId": "evidence",
+      "shotId": "dispute",
+      "template": "historical-evidence",
+      "narration": "Dos interpretaciones discrepan sobre la fecha del puente.",
+      "voice": false,
+      "visualSources": [
+        {
+          "kind": "synthetic",
+          "title": "Archivo ficticio de Puerto Claro"
+        }
+      ],
+      "visualLimits": "Ejercicio ficticio. Documentos, fechas y afirmaciones inventados. No constituye evidencia histórica.",
+      "claims": [
+        {
+          "id": "bridge",
+          "statement": "El puente se habría construido antes de 1450.",
+          "kind": "interpretation",
+          "certainty": "uncertain",
+          "status": "contested",
+          "support": 1,
+          "challenge": 1,
+          "context": 0,
+          "links": [
+            {
+              "id": "bridge-survey",
+              "source": "survey",
+              "claim": "bridge",
+              "stance": "support",
+              "locator": "Plano ficticio 3, sector B",
+              "note": "La interpretación propuesta sitúa el puente antes de 1450."
+            },
+            {
+              "id": "bridge-study",
+              "source": "study",
+              "claim": "bridge",
+              "stance": "challenge",
+              "locator": "Capítulo ficticio 2, sección 4",
+              "note": "Propone una datación posterior y cuestiona la atribución."
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "survey",
+          "title": "Inventario de estructuras",
+          "kind": "material",
+          "author": "Equipo ficticio de excavación",
+          "date": null,
+          "locator": "Archivo ficticio / plano 3",
+          "license": "Ejemplo original ficticio · uso con el proyecto",
+          "note": ""
+        },
+        {
+          "id": "study",
+          "title": "Estudio de cronología urbana",
+          "kind": "secondary",
+          "author": "Investigación ficticia",
+          "date": null,
+          "locator": "Archivo ficticio / estudio 2",
+          "license": "Ejemplo original ficticio · uso con el proyecto",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "sceneId": "doc-3-shot-3",
+      "start": 46,
+      "stop": 51,
+      "name": "Una estimación sin apoyo",
+      "chapterId": "evidence",
+      "shotId": "unknown",
+      "template": "historical-evidence",
+      "narration": "La cifra de población requiere evidencia adicional.",
+      "voice": false,
+      "visualSources": [
+        {
+          "kind": "synthetic",
+          "title": "Archivo ficticio de Puerto Claro"
+        }
+      ],
+      "visualLimits": "Ejercicio ficticio. Documentos, fechas y afirmaciones inventados. No constituye evidencia histórica.",
+      "claims": [
+        {
+          "id": "population",
+          "statement": "El asentamiento habría alcanzado cinco mil habitantes.",
+          "kind": "estimate",
+          "certainty": "hypothesis",
+          "status": "unlinked",
+          "support": 0,
+          "challenge": 0,
+          "context": 0,
+          "links": []
+        }
+      ],
+      "sources": []
+    }
+  ],
+  "warnings": [
+    {
+      "chapterId": "evidence",
+      "shotId": "dispute",
+      "claim": "bridge",
+      "status": "contested"
+    },
+    {
+      "chapterId": "evidence",
+      "shotId": "unknown",
+      "claim": "population",
+      "status": "unlinked"
+    }
+  ],
+  "notice": "Auditoría estructural; ni los vínculos ni las plantillas verifican afirmaciones. Revisión humana requerida."
+}

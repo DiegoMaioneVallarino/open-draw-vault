@@ -1,6 +1,6 @@
 # History Expansion — extended roadmap (16 builds)
 
-The four original versions remain in place. Twelve incremental minor-release patches expand the phase without renumbering Geopolitics (v0.60+) or other disciplines. The global plan changes from 60 to 72 stages; at v0.59.3, 35 are complete, including 15 of 16 History stages. Physics v0.50–0.51 remains deferred. All future stages are proposals, not implemented functionality.
+The four original versions remain in place. Twelve incremental minor-release patches expand the phase without renumbering Geopolitics (v0.60+) or other disciplines. The global plan changes from 60 to 72 stages; at v0.59.4, 36 are complete, including all 16 History stages. Physics v0.50–0.51 remains deferred. All future stages are proposals, not implemented functionality.
 
 | Version | Name | Deliverable / acceptance criterion |
 |---|---|---|
@@ -19,6 +19,6 @@ The four original versions remain in place. Twelve incremental minor-release pat
 | 0.59.1 | Geographic Atlas Import | Done: bounded GeoJSON import, three projections, source/license metadata, Natural Earth example and Data Core inventory. Topology-preserving simplification deferred. |
 | 0.59.2 | Temporal Territory Engine | Done: dated WGS84 polygon versions, explicit disputed/unknown/absent states and record gaps, fixed framing, three projections, comparison reports and Data Core provenance. No interpolation or topology reconciliation. |
 | 0.59.3 | Historical Evidence & Documentary Sources | Done: claim-level source links with locators, declared uncertainty, chronological intervals, opposing interpretations, reconstruction-only context, structural audit, Data Core export and four synthetic teaching scenes. No factual verification. |
-| 0.59.4 | Documentary Scene Pipeline | Structured scene input, shot sequence, chapter titles, subtitles, audio hooks and MP4; integration contract for external research engines. |
+| 0.59.4 | Documentary Scene Pipeline | Done: structured JSON compiler, twelve preset families, chapter cards, explicit shot selection, editable output, persistent claim links, audit and SRT, optional supplied PCM and MP4. No automatic research, narration synthesis or publication. |
 
 Exit criteria: reproducible scenes; author can edit actors and temporal states; source and license attribution; distinction between sourced reconstructions and synthetic illustration; documented assumptions; tests and representative MP4 export. YouTube workflow requires human factual review. No automatic acquisition or publication is implied.

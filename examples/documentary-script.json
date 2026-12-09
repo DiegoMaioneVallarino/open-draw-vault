@@ -1,0 +1,290 @@
+{
+  "version": 1,
+  "title": "Cómo contar la historia de una ciudad",
+  "captions": true,
+  "evidence": {
+    "kind": "synthetic",
+    "title": "Archivo de Puerto Claro",
+    "limits": "Ejercicio ficticio. Documentos, fechas y afirmaciones inventados. No constituye evidencia histórica.",
+    "sources": [
+      {
+        "id": "register",
+        "kind": "primary",
+        "title": "Registro del mercado",
+        "author": "Escribanía ficticia",
+        "date": {
+          "year": 1450,
+          "era": "CE"
+        },
+        "locator": "Archivo ficticio / registro 12",
+        "license": "Ejemplo original ficticio · uso con el proyecto"
+      },
+      {
+        "id": "survey",
+        "kind": "material",
+        "title": "Inventario de estructuras",
+        "author": "Equipo ficticio de excavación",
+        "locator": "Archivo ficticio / plano 3",
+        "license": "Ejemplo original ficticio · uso con el proyecto"
+      },
+      {
+        "id": "study",
+        "kind": "secondary",
+        "title": "Estudio de cronología urbana",
+        "author": "Investigación ficticia",
+        "locator": "Archivo ficticio / estudio 2",
+        "license": "Ejemplo original ficticio · uso con el proyecto"
+      },
+      {
+        "id": "drawing",
+        "kind": "reconstruction",
+        "title": "Ilustración del asentamiento",
+        "author": "Open Draw Vault",
+        "locator": "Escena ilustrativa original",
+        "license": "Ejemplo original ficticio · uso con el proyecto"
+      }
+    ],
+    "claims": [
+      {
+        "id": "market",
+        "statement": "El registro de 1450 menciona un mercado en el asentamiento.",
+        "kind": "fact",
+        "certainty": "declared",
+        "from": {
+          "year": 1450,
+          "era": "CE"
+        }
+      },
+      {
+        "id": "bridge",
+        "statement": "El puente se habría construido antes de 1450.",
+        "kind": "interpretation",
+        "certainty": "uncertain",
+        "from": {
+          "year": 1400,
+          "era": "CE"
+        },
+        "to": {
+          "year": 1450,
+          "era": "CE"
+        }
+      },
+      {
+        "id": "population",
+        "statement": "El asentamiento habría alcanzado cinco mil habitantes.",
+        "kind": "estimate",
+        "certainty": "hypothesis",
+        "from": {
+          "year": 1450,
+          "era": "CE"
+        }
+      },
+      {
+        "id": "appearance",
+        "statement": "La imagen del mercado representa una posible composición visual del asentamiento.",
+        "kind": "illustration",
+        "certainty": "uncertain"
+      },
+      {
+        "id": "village",
+        "statement": "La aldea ilustrada utiliza una geografía ficticia.",
+        "kind": "illustration",
+        "certainty": "declared"
+      },
+      {
+        "id": "town",
+        "statement": "El escenario preindustrial incorpora mercado y barrios.",
+        "kind": "illustration",
+        "certainty": "declared"
+      },
+      {
+        "id": "industry",
+        "statement": "El escenario industrial conserva el río y cambia los usos del suelo.",
+        "kind": "illustration",
+        "certainty": "declared"
+      },
+      {
+        "id": "network",
+        "statement": "La red ficticia ilustra conexiones entre asentamientos.",
+        "kind": "illustration",
+        "certainty": "declared"
+      },
+      {
+        "id": "institution",
+        "statement": "El diagrama independiente representa vínculos institucionales.",
+        "kind": "illustration",
+        "certainty": "declared"
+      },
+      {
+        "id": "machine",
+        "statement": "El esquema cinemático ilustra transmisión de movimiento.",
+        "kind": "illustration",
+        "certainty": "declared"
+      }
+    ],
+    "links": [
+      {
+        "id": "market-register",
+        "source": "register",
+        "claim": "market",
+        "stance": "support",
+        "locator": "Folio ficticio 12, línea 4",
+        "note": "El registro menciona el mercado; no describe su forma."
+      },
+      {
+        "id": "market-drawing",
+        "source": "drawing",
+        "claim": "market",
+        "stance": "context",
+        "locator": "Escena ilustrativa",
+        "note": "Ayuda a imaginar el espacio. No acredita el hecho."
+      },
+      {
+        "id": "bridge-survey",
+        "source": "survey",
+        "claim": "bridge",
+        "stance": "support",
+        "locator": "Plano ficticio 3, sector B",
+        "note": "La interpretación propuesta sitúa el puente antes de 1450."
+      },
+      {
+        "id": "bridge-study",
+        "source": "study",
+        "claim": "bridge",
+        "stance": "challenge",
+        "locator": "Capítulo ficticio 2, sección 4",
+        "note": "Propone una datación posterior y cuestiona la atribución."
+      },
+      {
+        "id": "appearance-drawing",
+        "source": "drawing",
+        "claim": "appearance",
+        "stance": "context",
+        "locator": "Escena ilustrativa",
+        "note": "Composición gráfica original, sin valor probatorio."
+      }
+    ]
+  },
+  "chapters": [
+    {
+      "id": "landscape",
+      "title": "Un asentamiento a través del tiempo",
+      "titleDuration": 2,
+      "shots": [
+        {
+          "id": "village",
+          "template": "historical-evolution",
+          "scene": 0,
+          "title": "El paisaje inicial",
+          "narration": "Observamos una aldea ficticia junto a un río.",
+          "claims": [
+            "village"
+          ],
+          "duration": 5
+        },
+        {
+          "id": "town",
+          "template": "historical-evolution",
+          "scene": 1,
+          "title": "La ciudad preindustrial",
+          "narration": "La ciudad ilustrada incorpora un mercado y nuevos barrios.",
+          "claims": [
+            "town"
+          ],
+          "duration": 5
+        },
+        {
+          "id": "industry",
+          "template": "historical-evolution",
+          "scene": 2,
+          "title": "Transformación industrial",
+          "narration": "El mismo paisaje sirve para representar nuevos usos del suelo.",
+          "claims": [
+            "industry"
+          ],
+          "duration": 5
+        }
+      ]
+    },
+    {
+      "id": "systems",
+      "title": "Cómo se organiza una sociedad",
+      "titleDuration": 2,
+      "shots": [
+        {
+          "id": "network",
+          "template": "trade-migration",
+          "scene": 0,
+          "title": "Redes de intercambio",
+          "narration": "Otra red ficticia ilustra el intercambio entre asentamientos.",
+          "claims": [
+            "network"
+          ],
+          "duration": 5
+        },
+        {
+          "id": "institution",
+          "template": "historical-institutions",
+          "scene": 0,
+          "title": "Instituciones",
+          "narration": "Este modelo independiente muestra relaciones institucionales.",
+          "claims": [
+            "institution"
+          ],
+          "duration": 5
+        },
+        {
+          "id": "machine",
+          "template": "industrial-worlds",
+          "scene": 2,
+          "title": "Tecnología",
+          "narration": "Un esquema cinemático ilustra la transmisión de movimiento.",
+          "claims": [
+            "machine"
+          ],
+          "duration": 5
+        }
+      ]
+    },
+    {
+      "id": "evidence",
+      "title": "Cómo sabemos lo que sabemos",
+      "titleDuration": 2,
+      "shots": [
+        {
+          "id": "source",
+          "template": "historical-evidence",
+          "scene": 0,
+          "title": "Una referencia declarada",
+          "narration": "En este archivo ficticio, un registro menciona el mercado.",
+          "claims": [
+            "market"
+          ],
+          "duration": 5
+        },
+        {
+          "id": "dispute",
+          "template": "historical-evidence",
+          "scene": 1,
+          "title": "Interpretaciones contrapuestas",
+          "narration": "Dos interpretaciones discrepan sobre la fecha del puente.",
+          "claims": [
+            "bridge"
+          ],
+          "duration": 5
+        },
+        {
+          "id": "unknown",
+          "template": "historical-evidence",
+          "scene": 2,
+          "title": "Una estimación sin apoyo",
+          "narration": "La cifra de población requiere evidencia adicional.",
+          "claims": [
+            "population"
+          ],
+          "duration": 5
+        }
+      ]
+    }
+  ]
+}

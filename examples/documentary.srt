@@ -1,0 +1,47 @@
+1
+00:00:02,000 --> 00:00:07,000
+Observamos una aldea ficticia junto a un río.
+
+2
+00:00:07,000 --> 00:00:12,000
+La ciudad ilustrada incorpora un mercado y nuevos barrios.
+
+3
+00:00:12,000 --> 00:00:16,508
+El mismo paisaje sirve para representar nuevos usos del
+
+4
+00:00:16,508 --> 00:00:17,000
+suelo.
+
+5
+00:00:19,000 --> 00:00:22,833
+Otra red ficticia ilustra el intercambio entre
+
+6
+00:00:22,833 --> 00:00:24,000
+asentamientos.
+
+7
+00:00:24,000 --> 00:00:27,667
+Este modelo independiente muestra relaciones
+
+8
+00:00:27,667 --> 00:00:29,000
+institucionales.
+
+9
+00:00:29,000 --> 00:00:34,000
+Un esquema cinemático ilustra la transmisión de movimiento.
+
+10
+00:00:36,000 --> 00:00:41,000
+En este archivo ficticio, un registro menciona el mercado.
+
+11
+00:00:41,000 --> 00:00:46,000
+Dos interpretaciones discrepan sobre la fecha del puente.
+
+12
+00:00:46,000 --> 00:00:51,000
+La cifra de población requiere evidencia adicional.
