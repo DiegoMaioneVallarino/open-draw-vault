@@ -1,0 +1,461 @@
+{
+  "version": 2,
+  "title": "Atlas de cuerpos celestes",
+  "scenes": [
+    {
+      "sceneId": "terrestrial",
+      "narration": "",
+      "name": "Tierra y Luna",
+      "duration": 6,
+      "background": "academic-studio",
+      "animals": [],
+      "celestialViews": [
+        {
+          "id": "earth",
+          "mode": "rocky",
+          "title": "Tierra",
+          "params": {
+            "radius": 6371,
+            "mass": 5.9722e+24,
+            "temperature": 288,
+            "rotationHours": 23.9345,
+            "tilt": 23.44,
+            "phase": 0,
+            "land": 0.35,
+            "atmosphere": 0.65
+          },
+          "x": 15,
+          "y": 15,
+          "width": 460,
+          "height": 510,
+          "start": 0,
+          "length": 6,
+          "hours": 24,
+          "color": "#659bc8"
+        },
+        {
+          "id": "moon",
+          "mode": "moon",
+          "title": "Luna",
+          "params": {
+            "radius": 1737.5,
+            "mass": 7.3e+22,
+            "temperature": 253,
+            "rotationHours": 655.7,
+            "tilt": 0,
+            "phase": 0
+          },
+          "x": 485,
+          "y": 15,
+          "width": 460,
+          "height": 510,
+          "start": 0,
+          "length": 6,
+          "hours": 655.7,
+          "color": "#b3b6b5"
+        }
+      ],
+      "academic": {
+        "discipline": "astronomy",
+        "mode": "illustration",
+        "objective": "Comparar propiedades esféricas y tamaños de cuerpos celestes.",
+        "provenance": "Parámetros redondeados de NASA y JPL.",
+        "topic": "Cuerpos celestes y escalas",
+        "limits": "Arte esquemático; no representa mapas, órbitas, posiciones observadas ni evolución estelar. Gravedad esférica sin rotación; temperaturas de referencia heterogéneas.",
+        "sources": [
+          {
+            "kind": "reference",
+            "title": "NASA Planetary Fact Sheet",
+            "locator": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/"
+          },
+          {
+            "kind": "reference",
+            "title": "JPL Planetary Physical Parameters",
+            "locator": "https://ssd.jpl.nasa.gov/planets/phys_par.html"
+          },
+          {
+            "kind": "reference",
+            "title": "NASA Sun Fact Sheet",
+            "locator": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html"
+          }
+        ]
+      }
+    },
+    {
+      "sceneId": "giants",
+      "narration": "",
+      "name": "Gigantes y anillos",
+      "duration": 6,
+      "background": "academic-studio",
+      "animals": [],
+      "celestialViews": [
+        {
+          "id": "jupiter",
+          "mode": "gas",
+          "title": "Júpiter",
+          "params": {
+            "radius": 69911,
+            "mass": 1.898125e+27,
+            "temperature": 163,
+            "rotationHours": 9.925,
+            "tilt": 0,
+            "phase": 0,
+            "bands": 9,
+            "rings": 0
+          },
+          "x": 15,
+          "y": 15,
+          "width": 460,
+          "height": 510,
+          "start": 0,
+          "length": 6,
+          "hours": 24,
+          "color": "#c9a385"
+        },
+        {
+          "id": "saturn",
+          "mode": "gas",
+          "title": "Saturno",
+          "params": {
+            "radius": 58232,
+            "mass": 5.68317e+26,
+            "temperature": 133,
+            "rotationHours": 10.656,
+            "tilt": 26.7,
+            "phase": 0,
+            "bands": 7,
+            "rings": 1
+          },
+          "x": 485,
+          "y": 15,
+          "width": 460,
+          "height": 510,
+          "start": 0,
+          "length": 6,
+          "hours": 24,
+          "color": "#ddc397"
+        }
+      ],
+      "academic": {
+        "discipline": "astronomy",
+        "mode": "illustration",
+        "objective": "Comparar propiedades esféricas y tamaños de cuerpos celestes.",
+        "provenance": "Parámetros redondeados de NASA y JPL.",
+        "topic": "Cuerpos celestes y escalas",
+        "limits": "Arte esquemático; no representa mapas, órbitas, posiciones observadas ni evolución estelar. Gravedad esférica sin rotación; temperaturas de referencia heterogéneas.",
+        "sources": [
+          {
+            "kind": "reference",
+            "title": "NASA Planetary Fact Sheet",
+            "locator": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/"
+          },
+          {
+            "kind": "reference",
+            "title": "JPL Planetary Physical Parameters",
+            "locator": "https://ssd.jpl.nasa.gov/planets/phys_par.html"
+          },
+          {
+            "kind": "reference",
+            "title": "NASA Sun Fact Sheet",
+            "locator": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html"
+          }
+        ]
+      }
+    },
+    {
+      "sceneId": "ice-worlds",
+      "narration": "",
+      "name": "Gigantes helados",
+      "duration": 6,
+      "background": "academic-studio",
+      "animals": [],
+      "celestialViews": [
+        {
+          "id": "uranus",
+          "mode": "ice",
+          "title": "Urano",
+          "params": {
+            "radius": 25362,
+            "mass": 8.68099e+25,
+            "temperature": 78,
+            "rotationHours": -17.24,
+            "tilt": 97.8,
+            "phase": 0,
+            "bands": 4,
+            "rings": 0.2
+          },
+          "x": 15,
+          "y": 15,
+          "width": 460,
+          "height": 510,
+          "start": 0,
+          "length": 6,
+          "hours": 24,
+          "color": "#95d1d6"
+        },
+        {
+          "id": "neptune",
+          "mode": "ice",
+          "title": "Neptuno",
+          "params": {
+            "radius": 24622,
+            "mass": 1.024092e+26,
+            "temperature": 73,
+            "rotationHours": 16.1,
+            "tilt": 0,
+            "phase": 0,
+            "bands": 5,
+            "rings": 0.1
+          },
+          "x": 485,
+          "y": 15,
+          "width": 460,
+          "height": 510,
+          "start": 0,
+          "length": 6,
+          "hours": 24,
+          "color": "#7796d8"
+        }
+      ],
+      "academic": {
+        "discipline": "astronomy",
+        "mode": "illustration",
+        "objective": "Comparar propiedades esféricas y tamaños de cuerpos celestes.",
+        "provenance": "Parámetros redondeados de NASA y JPL.",
+        "topic": "Cuerpos celestes y escalas",
+        "limits": "Arte esquemático; no representa mapas, órbitas, posiciones observadas ni evolución estelar. Gravedad esférica sin rotación; temperaturas de referencia heterogéneas.",
+        "sources": [
+          {
+            "kind": "reference",
+            "title": "NASA Planetary Fact Sheet",
+            "locator": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/"
+          },
+          {
+            "kind": "reference",
+            "title": "JPL Planetary Physical Parameters",
+            "locator": "https://ssd.jpl.nasa.gov/planets/phys_par.html"
+          },
+          {
+            "kind": "reference",
+            "title": "NASA Sun Fact Sheet",
+            "locator": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html"
+          }
+        ]
+      }
+    },
+    {
+      "sceneId": "stellar",
+      "narration": "",
+      "name": "Sol y Plutón",
+      "duration": 6,
+      "background": "academic-studio",
+      "animals": [],
+      "celestialViews": [
+        {
+          "id": "sun",
+          "mode": "star",
+          "title": "Sol",
+          "params": {
+            "radius": 695700,
+            "mass": 1.9884e+30,
+            "temperature": 5772,
+            "rotationHours": 609.12,
+            "tilt": 0,
+            "phase": 0
+          },
+          "x": 15,
+          "y": 15,
+          "width": 460,
+          "height": 510,
+          "start": 0,
+          "length": 6,
+          "hours": 609.12,
+          "color": "#efbf75"
+        },
+        {
+          "id": "pluto",
+          "mode": "dwarf",
+          "title": "Plutón",
+          "params": {
+            "radius": 1188.3,
+            "mass": 1.30246e+22,
+            "temperature": 48,
+            "rotationHours": -153.3,
+            "tilt": 0,
+            "phase": 0
+          },
+          "x": 485,
+          "y": 15,
+          "width": 460,
+          "height": 510,
+          "start": 0,
+          "length": 6,
+          "hours": 153.3,
+          "color": "#cbb6a0"
+        }
+      ],
+      "academic": {
+        "discipline": "astronomy",
+        "mode": "illustration",
+        "objective": "Comparar propiedades esféricas y tamaños de cuerpos celestes.",
+        "provenance": "Parámetros redondeados de NASA y JPL.",
+        "topic": "Cuerpos celestes y escalas",
+        "limits": "Arte esquemático; no representa mapas, órbitas, posiciones observadas ni evolución estelar. Gravedad esférica sin rotación; temperaturas de referencia heterogéneas.",
+        "sources": [
+          {
+            "kind": "reference",
+            "title": "NASA Planetary Fact Sheet",
+            "locator": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/"
+          },
+          {
+            "kind": "reference",
+            "title": "JPL Planetary Physical Parameters",
+            "locator": "https://ssd.jpl.nasa.gov/planets/phys_par.html"
+          },
+          {
+            "kind": "reference",
+            "title": "NASA Sun Fact Sheet",
+            "locator": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html"
+          }
+        ]
+      }
+    },
+    {
+      "sceneId": "scales",
+      "narration": "",
+      "name": "Comparaciones a escala",
+      "duration": 6,
+      "background": "academic-studio",
+      "animals": [],
+      "celestialViews": [
+        {
+          "id": "earth-moon",
+          "mode": "comparison",
+          "title": "A: Luna · B: Tierra",
+          "params": {
+            "radiusA": 1737.5,
+            "radiusB": 6371
+          },
+          "x": 15,
+          "y": 15,
+          "width": 460,
+          "height": 510,
+          "start": 0,
+          "length": 6,
+          "hours": 1,
+          "color": "#83cdb2"
+        },
+        {
+          "id": "earth-jupiter",
+          "mode": "comparison",
+          "title": "A: Tierra · B: Júpiter",
+          "params": {
+            "radiusA": 6371,
+            "radiusB": 69911
+          },
+          "x": 485,
+          "y": 15,
+          "width": 460,
+          "height": 510,
+          "start": 0,
+          "length": 6,
+          "hours": 1,
+          "color": "#83cdb2"
+        }
+      ],
+      "academic": {
+        "discipline": "astronomy",
+        "mode": "illustration",
+        "objective": "Comparar propiedades esféricas y tamaños de cuerpos celestes.",
+        "provenance": "Parámetros redondeados de NASA y JPL.",
+        "topic": "Cuerpos celestes y escalas",
+        "limits": "Arte esquemático; no representa mapas, órbitas, posiciones observadas ni evolución estelar. Gravedad esférica sin rotación; temperaturas de referencia heterogéneas.",
+        "sources": [
+          {
+            "kind": "reference",
+            "title": "NASA Planetary Fact Sheet",
+            "locator": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/"
+          },
+          {
+            "kind": "reference",
+            "title": "JPL Planetary Physical Parameters",
+            "locator": "https://ssd.jpl.nasa.gov/planets/phys_par.html"
+          },
+          {
+            "kind": "reference",
+            "title": "NASA Sun Fact Sheet",
+            "locator": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html"
+          }
+        ]
+      }
+    },
+    {
+      "sceneId": "small-bodies",
+      "narration": "",
+      "name": "Cuerpos menores ficticios",
+      "duration": 6,
+      "background": "academic-studio",
+      "animals": [],
+      "celestialViews": [
+        {
+          "id": "asteroid",
+          "mode": "asteroid",
+          "title": "Asteroide ficticio",
+          "params": {
+            "radius": 20,
+            "mass": 80000000000000000,
+            "temperature": 190,
+            "rotationHours": 8,
+            "tilt": 0,
+            "phase": 0
+          },
+          "x": 15,
+          "y": 15,
+          "width": 460,
+          "height": 510,
+          "start": 0,
+          "length": 6,
+          "hours": 24,
+          "color": "#a4998e"
+        },
+        {
+          "id": "comet",
+          "mode": "comet",
+          "title": "Cometa ficticio",
+          "params": {
+            "radius": 4,
+            "mass": 100000000000000,
+            "temperature": 120,
+            "rotationHours": 14,
+            "tilt": 0,
+            "phase": 0,
+            "tail": 0.8
+          },
+          "x": 485,
+          "y": 15,
+          "width": 460,
+          "height": 510,
+          "start": 0,
+          "length": 6,
+          "hours": 24,
+          "color": "#a9c9c5"
+        }
+      ],
+      "academic": {
+        "discipline": "astronomy",
+        "mode": "illustration",
+        "objective": "Comparar propiedades esféricas y tamaños de cuerpos celestes.",
+        "provenance": "Cuerpos ficticios.",
+        "topic": "Cuerpos celestes y escalas",
+        "limits": "Arte esquemático; no representa mapas, órbitas, posiciones observadas ni evolución estelar. Gravedad esférica sin rotación; temperaturas de referencia heterogéneas.",
+        "sources": [
+          {
+            "kind": "synthetic",
+            "title": "Ejemplos ficticios de cuerpos menores",
+            "locator": "Celestial Builder"
+          }
+        ]
+      }
+    }
+  ]
+}

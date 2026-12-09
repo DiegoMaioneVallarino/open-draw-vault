@@ -597,3 +597,7 @@ Seis modelos analíticos de mecánica clásica, con parámetros SI, reloj físic
 ## v0.49.0 — Waves & Optics
 
 Seis modelos idealizados: onda transversal, longitudinal, superposición, onda estacionaria, reflexión/refracción y lente delgada convergente. Reloj físico independiente para ondas, exportación de sonda temporal y resultados ópticos a Data Core, cuatro escenas de laboratorio. Consulta `docs/academic/waves-optics.md`.
+
+## v0.52.0 — Celestial Builder
+
+Expansión de Astronomía desde v0.49.0; v0.50 y v0.51 quedan pendientes. Ocho familias, once referencias editables, comparador de radios y exportación a Data Core. Véase [documentación](docs/academic/celestial-builder.md).
