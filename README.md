@@ -638,3 +638,7 @@ Nine illustrated material-culture kits, 36 new assets, four new garment silhouet
 ### v0.57.5 — Ancient & Medieval City Builder
 
 Generate compact or riverside synthetic towns from nine cultural contexts and 27 optional period profiles. The inspector previews and inserts three editable shots sharing one persistent terrain and initial cast. Four districts, roads, fields, optional walls with four openings, water and a bridge are ordinary terrain features; buildings and inhabitants remain editable actors. See [city builder](docs/academic/city-builder.md).
+
+### v0.58.0 — Modern & Industrial Worlds
+
+Three seeded industrial layouts, ten new resources, rail terrain, train and wagon motion, persistent spatial snapshots and a linked mechanical transmission illustration. See `docs/academic/industrial-worlds.md`.

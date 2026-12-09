@@ -1,0 +1,9 @@
+# v0.58.0 — Modern & Industrial Worlds
+
+Three synthetic layouts (textile, railway, metalworking) use a shared four-zone plan. `industrialProject(draft,catalog,id)` builds a persistent terrain, two spatial snapshots (top and oblique), and an independent technical diagram. Options: layout, integer seed 0–2147483647, density 2–4, people 0–10, duration 2–30 s per shot, motion and labels. Each urban shot contains 2*density+8+people editable actors. The snapshots have equal initial actor IDs, but edits are independent. Insertions are validated before committing.
+
+Ten new original vector resources: eight parametric industrial buildings and two railway vehicles. Existing architectural material and wear controls apply to the buildings. Train assets keep their own side art during roll animation; plan views are schematic. Rail terrain is a reusable tenth terrain type; the train and two wagons use equal-duration, equal-displacement straight movement cues, not physical couplings. No track switching or rail collision simulation; the siding is decorative. Workers follow short authored paths, not an economic simulation.
+
+The mechanism scene reuses the existing phase-drive model (piston, two gears, pulley, belt). These are idealized kinematic components, not a reconstruction of a steam engine or quantitative model of industrial production. Wheel rotation is illustrative, not calibrated to travel distance. The industrial scenes are synthetic editorial examples without a validated real date, place, industrial demographics or archaeological provenance. They do not add periods to the ancient-world chronology registry.
+
+Load `examples/industrial-worlds.json`, the preset “Mundos industriales · ciudad y mecanismos”, or the scene inspector “Mundos modernos e industriales”. Export to MP4 using the normal scene pipeline.

@@ -1,0 +1,1923 @@
+{
+  "version": 2,
+  "title": "Distrito textil",
+  "scenes": [
+    {
+      "sceneId": "industrial-demo-shot-1",
+      "narration": "",
+      "name": "Distrito textil · plano",
+      "duration": 4,
+      "background": "academic-studio",
+      "animals": [
+        {
+          "id": "history-industrial-housing",
+          "actorId": "industrial-demo-a1",
+          "assetId": "history-industrial-housing",
+          "x": 125,
+          "y": 118,
+          "scale": 0.72,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 324663983,
+            "damage": 11
+          }
+        },
+        {
+          "id": "history-industrial-mill",
+          "actorId": "industrial-demo-a2",
+          "assetId": "history-industrial-mill",
+          "x": 590,
+          "y": 118,
+          "scale": 0.94,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 1682827769,
+            "damage": 1
+          }
+        },
+        {
+          "id": "history-industrial-housing",
+          "actorId": "industrial-demo-a3",
+          "assetId": "history-industrial-housing",
+          "x": 323,
+          "y": 118,
+          "scale": 0.72,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 1772056577,
+            "damage": 10
+          }
+        },
+        {
+          "id": "history-industrial-mill",
+          "actorId": "industrial-demo-a4",
+          "assetId": "history-industrial-mill",
+          "x": 800,
+          "y": 118,
+          "scale": 0.94,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 1152904171,
+            "damage": 3
+          }
+        },
+        {
+          "id": "history-industrial-housing",
+          "actorId": "industrial-demo-a5",
+          "assetId": "history-industrial-housing",
+          "x": 125,
+          "y": 206,
+          "scale": 0.72,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 939700387,
+            "damage": 6
+          }
+        },
+        {
+          "id": "history-industrial-mill",
+          "actorId": "industrial-demo-a6",
+          "assetId": "history-industrial-mill",
+          "x": 590,
+          "y": 206,
+          "scale": 0.94,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 620781501,
+            "damage": 9
+          }
+        },
+        {
+          "id": "history-industrial-housing",
+          "actorId": "industrial-demo-a7",
+          "assetId": "history-industrial-housing",
+          "x": 323,
+          "y": 206,
+          "scale": 0.72,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 1129881563,
+            "damage": 3
+          }
+        },
+        {
+          "id": "history-industrial-mill",
+          "actorId": "industrial-demo-a8",
+          "assetId": "history-industrial-mill",
+          "x": 800,
+          "y": 206,
+          "scale": 0.94,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 1789494779,
+            "damage": 3
+          }
+        },
+        {
+          "id": "history-industrial-station",
+          "actorId": "industrial-demo-a9",
+          "assetId": "history-industrial-station",
+          "x": 575,
+          "y": 392,
+          "scale": 0.86,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 809082501,
+            "damage": 10
+          }
+        },
+        {
+          "id": "history-industrial-warehouse",
+          "actorId": "industrial-demo-a10",
+          "assetId": "history-industrial-warehouse",
+          "x": 819,
+          "y": 389,
+          "scale": 0.82,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 49639986,
+            "damage": 9
+          }
+        },
+        {
+          "id": "history-industrial-water-tower",
+          "actorId": "industrial-demo-a11",
+          "assetId": "history-industrial-water-tower",
+          "x": 898,
+          "y": 213,
+          "scale": 0.6,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 2040148490,
+            "damage": 7
+          }
+        },
+        {
+          "id": "history-industrial-shop",
+          "actorId": "industrial-demo-a12",
+          "assetId": "history-industrial-shop",
+          "x": 170,
+          "y": 382,
+          "scale": 0.75,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 1977658051,
+            "damage": 17
+          }
+        },
+        {
+          "id": "history-industrial-shop",
+          "actorId": "industrial-demo-a13",
+          "assetId": "history-industrial-shop",
+          "x": 333,
+          "y": 382,
+          "scale": 0.7,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 1980661396,
+            "damage": 10
+          }
+        },
+        {
+          "id": "history-industrial-locomotive",
+          "actorId": "industrial-demo-a14",
+          "assetId": "history-industrial-locomotive",
+          "x": 350,
+          "y": 459,
+          "scale": 0.82,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "heading": "east"
+          },
+          "actions": [
+            {
+              "type": "move",
+              "start": 0,
+              "length": 4,
+              "x": 830,
+              "y": 459
+            }
+          ]
+        },
+        {
+          "id": "history-industrial-wagon",
+          "actorId": "industrial-demo-a15",
+          "assetId": "history-industrial-wagon",
+          "x": 235,
+          "y": 459,
+          "scale": 0.82,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "heading": "east"
+          },
+          "actions": [
+            {
+              "type": "move",
+              "start": 0,
+              "length": 4,
+              "x": 715,
+              "y": 459
+            }
+          ]
+        },
+        {
+          "id": "history-industrial-wagon",
+          "actorId": "industrial-demo-a16",
+          "assetId": "history-industrial-wagon",
+          "x": 120,
+          "y": 459,
+          "scale": 0.82,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "heading": "east"
+          },
+          "actions": [
+            {
+              "type": "move",
+              "start": 0,
+              "length": 4,
+              "x": 600,
+              "y": 459
+            }
+          ]
+        },
+        {
+          "id": "person-custom-worker",
+          "actorId": "industrial-demo-a17",
+          "assetId": "person-custom-worker",
+          "x": 80,
+          "y": 250,
+          "scale": 0.38,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "clothingColor": "#788b85",
+            "motionPhase": 64
+          },
+          "actions": [
+            {
+              "type": "move",
+              "start": 0,
+              "length": 4,
+              "x": 120,
+              "y": 250
+            }
+          ]
+        },
+        {
+          "id": "person-custom-worker",
+          "actorId": "industrial-demo-a18",
+          "assetId": "person-custom-worker",
+          "x": 156,
+          "y": 265,
+          "scale": 0.38,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "clothingColor": "#9e816d",
+            "motionPhase": 75
+          },
+          "actions": [
+            {
+              "type": "move",
+              "start": 0,
+              "length": 4,
+              "x": 196,
+              "y": 265
+            }
+          ]
+        },
+        {
+          "id": "person-custom-worker",
+          "actorId": "industrial-demo-a19",
+          "assetId": "person-custom-worker",
+          "x": 232,
+          "y": 250,
+          "scale": 0.38,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "clothingColor": "#677881",
+            "motionPhase": 100
+          },
+          "actions": [
+            {
+              "type": "move",
+              "start": 0,
+              "length": 4,
+              "x": 272,
+              "y": 250
+            }
+          ]
+        },
+        {
+          "id": "person-custom-worker",
+          "actorId": "industrial-demo-a20",
+          "assetId": "person-custom-worker",
+          "x": 308,
+          "y": 265,
+          "scale": 0.38,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "clothingColor": "#788b85",
+            "motionPhase": 8
+          },
+          "actions": [
+            {
+              "type": "move",
+              "start": 0,
+              "length": 4,
+              "x": 348,
+              "y": 265
+            }
+          ]
+        },
+        {
+          "id": "person-custom-worker",
+          "actorId": "industrial-demo-a21",
+          "assetId": "person-custom-worker",
+          "x": 384,
+          "y": 250,
+          "scale": 0.38,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "clothingColor": "#9e816d",
+            "motionPhase": 119
+          },
+          "actions": [
+            {
+              "type": "move",
+              "start": 0,
+              "length": 4,
+              "x": 424,
+              "y": 250
+            }
+          ]
+        },
+        {
+          "id": "person-custom-worker",
+          "actorId": "industrial-demo-a22",
+          "assetId": "person-custom-worker",
+          "x": 460,
+          "y": 265,
+          "scale": 0.38,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "clothingColor": "#677881",
+            "motionPhase": 15
+          },
+          "actions": [
+            {
+              "type": "move",
+              "start": 0,
+              "length": 4,
+              "x": 500,
+              "y": 265
+            }
+          ]
+        },
+        {
+          "id": "person-custom-worker",
+          "actorId": "industrial-demo-a23",
+          "assetId": "person-custom-worker",
+          "x": 536,
+          "y": 250,
+          "scale": 0.38,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "clothingColor": "#788b85",
+            "motionPhase": 91
+          },
+          "actions": [
+            {
+              "type": "move",
+              "start": 0,
+              "length": 4,
+              "x": 576,
+              "y": 250
+            }
+          ]
+        },
+        {
+          "id": "person-custom-worker",
+          "actorId": "industrial-demo-a24",
+          "assetId": "person-custom-worker",
+          "x": 612,
+          "y": 265,
+          "scale": 0.38,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "clothingColor": "#9e816d",
+            "motionPhase": 135
+          },
+          "actions": [
+            {
+              "type": "move",
+              "start": 0,
+              "length": 4,
+              "x": 652,
+              "y": 265
+            }
+          ]
+        }
+      ],
+      "worldId": "industrial-demo-world",
+      "typography": [
+        {
+          "id": "title",
+          "type": "label",
+          "text": "Distrito textil · plano",
+          "space": "screen",
+          "x": 480,
+          "y": 22,
+          "dx": 0,
+          "dy": -80,
+          "size": 20,
+          "rotation": 0,
+          "color": "#f4e8d2",
+          "background": "#263b40",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 4,
+          "fade": 0
+        },
+        {
+          "id": "limit",
+          "type": "label",
+          "text": "Escenario sintético · industria y ferrocarril",
+          "space": "screen",
+          "x": 480,
+          "y": 522,
+          "dx": 0,
+          "dy": -80,
+          "size": 12,
+          "rotation": 0,
+          "color": "#f4e8d2",
+          "background": "#263b40",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 4,
+          "fade": 0
+        },
+        {
+          "id": "zone-1",
+          "type": "label",
+          "text": "Viviendas",
+          "space": "world",
+          "x": 240,
+          "y": 39,
+          "dx": 0,
+          "dy": -80,
+          "size": 13,
+          "rotation": 0,
+          "color": "#f4e8d2",
+          "background": "#263b40",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 4,
+          "fade": 0
+        },
+        {
+          "id": "zone-2",
+          "type": "label",
+          "text": "Producción",
+          "space": "world",
+          "x": 700,
+          "y": 39,
+          "dx": 0,
+          "dy": -80,
+          "size": 13,
+          "rotation": 0,
+          "color": "#f4e8d2",
+          "background": "#263b40",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 4,
+          "fade": 0
+        },
+        {
+          "id": "zone-3",
+          "type": "label",
+          "text": "Comercio",
+          "space": "world",
+          "x": 240,
+          "y": 280,
+          "dx": 0,
+          "dy": -80,
+          "size": 13,
+          "rotation": 0,
+          "color": "#f4e8d2",
+          "background": "#263b40",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 4,
+          "fade": 0
+        },
+        {
+          "id": "zone-4",
+          "type": "label",
+          "text": "Mercancías",
+          "space": "world",
+          "x": 700,
+          "y": 280,
+          "dx": 0,
+          "dy": -80,
+          "size": 13,
+          "rotation": 0,
+          "color": "#f4e8d2",
+          "background": "#263b40",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 4,
+          "fade": 0
+        },
+        {
+          "id": "zone-5",
+          "type": "label",
+          "text": "Ferrocarril",
+          "space": "world",
+          "x": 480,
+          "y": 427,
+          "dx": 0,
+          "dy": -80,
+          "size": 13,
+          "rotation": 0,
+          "color": "#f4e8d2",
+          "background": "#263b40",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 4,
+          "fade": 0
+        }
+      ],
+      "academic": {
+        "discipline": "history",
+        "mode": "illustration",
+        "objective": "Mostrar la relación entre producción, vivienda, transporte y comercio.",
+        "provenance": "Composición vectorial original de Open Draw Vault.",
+        "topic": "Industrialización · Distrito textil",
+        "limits": "Plano sintético de inspiración industrial. No reproduce una ciudad, fecha, población, distancia ni horario reales. Vías y trenes ilustrativos; no hay señalización ferroviaria ni simulación logística.",
+        "sources": [
+          {
+            "kind": "synthetic",
+            "title": "Arquetipos y escenarios industriales sintéticos"
+          }
+        ]
+      },
+      "spatial": {
+        "view": "top",
+        "yaw": 0,
+        "terrain": {
+          "features": [
+            {
+              "id": "housing",
+              "type": "urban",
+              "points": [
+                {
+                  "x": 55,
+                  "y": 55
+                },
+                {
+                  "x": 420,
+                  "y": 55
+                },
+                {
+                  "x": 420,
+                  "y": 220
+                },
+                {
+                  "x": 55,
+                  "y": 220
+                }
+              ],
+              "color": "#c3b49a",
+              "width": 1
+            },
+            {
+              "id": "industry",
+              "type": "urban",
+              "points": [
+                {
+                  "x": 505,
+                  "y": 55
+                },
+                {
+                  "x": 895,
+                  "y": 55
+                },
+                {
+                  "x": 895,
+                  "y": 220
+                },
+                {
+                  "x": 505,
+                  "y": 220
+                }
+              ],
+              "color": "#b1a497",
+              "width": 1
+            },
+            {
+              "id": "freight",
+              "type": "urban",
+              "points": [
+                {
+                  "x": 470,
+                  "y": 294
+                },
+                {
+                  "x": 895,
+                  "y": 294
+                },
+                {
+                  "x": 895,
+                  "y": 400
+                },
+                {
+                  "x": 470,
+                  "y": 400
+                }
+              ],
+              "color": "#bcae97",
+              "width": 1
+            },
+            {
+              "id": "commerce",
+              "type": "plaza",
+              "points": [
+                {
+                  "x": 55,
+                  "y": 294
+                },
+                {
+                  "x": 420,
+                  "y": 294
+                },
+                {
+                  "x": 420,
+                  "y": 400
+                },
+                {
+                  "x": 55,
+                  "y": 400
+                }
+              ],
+              "color": "#c9b89e",
+              "width": 1
+            },
+            {
+              "id": "main-road",
+              "type": "road",
+              "points": [
+                {
+                  "x": 22,
+                  "y": 258
+                },
+                {
+                  "x": 938,
+                  "y": 258
+                }
+              ],
+              "color": "#dbcaab",
+              "width": 34
+            },
+            {
+              "id": "north-road",
+              "type": "road",
+              "points": [
+                {
+                  "x": 462,
+                  "y": 24
+                },
+                {
+                  "x": 462,
+                  "y": 421
+                }
+              ],
+              "color": "#dbcaab",
+              "width": 26
+            },
+            {
+              "id": "station-road",
+              "type": "road",
+              "points": [
+                {
+                  "x": 705,
+                  "y": 258
+                },
+                {
+                  "x": 705,
+                  "y": 418
+                }
+              ],
+              "color": "#d7c6a8",
+              "width": 18
+            },
+            {
+              "id": "rail-main",
+              "type": "rail",
+              "points": [
+                {
+                  "x": 20,
+                  "y": 459
+                },
+                {
+                  "x": 940,
+                  "y": 459
+                }
+              ],
+              "color": "#a99a85",
+              "width": 34
+            },
+            {
+              "id": "rail-siding",
+              "type": "rail",
+              "points": [
+                {
+                  "x": 300,
+                  "y": 459
+                },
+                {
+                  "x": 400,
+                  "y": 500
+                },
+                {
+                  "x": 940,
+                  "y": 500
+                }
+              ],
+              "color": "#a99a85",
+              "width": 26
+            }
+          ],
+          "baseColor": "#a4ac91"
+        }
+      },
+      "atmosphere": false,
+      "lighting": 0
+    },
+    {
+      "sceneId": "industrial-demo-shot-2",
+      "narration": "",
+      "name": "Distrito textil · perspectiva",
+      "duration": 4,
+      "background": "academic-studio",
+      "animals": [
+        {
+          "id": "history-industrial-housing",
+          "actorId": "industrial-demo-a1",
+          "assetId": "history-industrial-housing",
+          "x": 125,
+          "y": 118,
+          "scale": 0.72,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 324663983,
+            "damage": 11
+          }
+        },
+        {
+          "id": "history-industrial-mill",
+          "actorId": "industrial-demo-a2",
+          "assetId": "history-industrial-mill",
+          "x": 590,
+          "y": 118,
+          "scale": 0.94,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 1682827769,
+            "damage": 1
+          }
+        },
+        {
+          "id": "history-industrial-housing",
+          "actorId": "industrial-demo-a3",
+          "assetId": "history-industrial-housing",
+          "x": 323,
+          "y": 118,
+          "scale": 0.72,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 1772056577,
+            "damage": 10
+          }
+        },
+        {
+          "id": "history-industrial-mill",
+          "actorId": "industrial-demo-a4",
+          "assetId": "history-industrial-mill",
+          "x": 800,
+          "y": 118,
+          "scale": 0.94,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 1152904171,
+            "damage": 3
+          }
+        },
+        {
+          "id": "history-industrial-housing",
+          "actorId": "industrial-demo-a5",
+          "assetId": "history-industrial-housing",
+          "x": 125,
+          "y": 206,
+          "scale": 0.72,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 939700387,
+            "damage": 6
+          }
+        },
+        {
+          "id": "history-industrial-mill",
+          "actorId": "industrial-demo-a6",
+          "assetId": "history-industrial-mill",
+          "x": 590,
+          "y": 206,
+          "scale": 0.94,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 620781501,
+            "damage": 9
+          }
+        },
+        {
+          "id": "history-industrial-housing",
+          "actorId": "industrial-demo-a7",
+          "assetId": "history-industrial-housing",
+          "x": 323,
+          "y": 206,
+          "scale": 0.72,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 1129881563,
+            "damage": 3
+          }
+        },
+        {
+          "id": "history-industrial-mill",
+          "actorId": "industrial-demo-a8",
+          "assetId": "history-industrial-mill",
+          "x": 800,
+          "y": 206,
+          "scale": 0.94,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 1789494779,
+            "damage": 3
+          }
+        },
+        {
+          "id": "history-industrial-station",
+          "actorId": "industrial-demo-a9",
+          "assetId": "history-industrial-station",
+          "x": 575,
+          "y": 392,
+          "scale": 0.86,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 809082501,
+            "damage": 10
+          }
+        },
+        {
+          "id": "history-industrial-warehouse",
+          "actorId": "industrial-demo-a10",
+          "assetId": "history-industrial-warehouse",
+          "x": 819,
+          "y": 389,
+          "scale": 0.82,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 49639986,
+            "damage": 9
+          }
+        },
+        {
+          "id": "history-industrial-water-tower",
+          "actorId": "industrial-demo-a11",
+          "assetId": "history-industrial-water-tower",
+          "x": 898,
+          "y": 213,
+          "scale": 0.6,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 2040148490,
+            "damage": 7
+          }
+        },
+        {
+          "id": "history-industrial-shop",
+          "actorId": "industrial-demo-a12",
+          "assetId": "history-industrial-shop",
+          "x": 170,
+          "y": 382,
+          "scale": 0.75,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 1977658051,
+            "damage": 17
+          }
+        },
+        {
+          "id": "history-industrial-shop",
+          "actorId": "industrial-demo-a13",
+          "assetId": "history-industrial-shop",
+          "x": 333,
+          "y": 382,
+          "scale": 0.7,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 1980661396,
+            "damage": 10
+          }
+        },
+        {
+          "id": "history-industrial-locomotive",
+          "actorId": "industrial-demo-a14",
+          "assetId": "history-industrial-locomotive",
+          "x": 350,
+          "y": 459,
+          "scale": 0.82,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "heading": "east"
+          },
+          "actions": [
+            {
+              "type": "move",
+              "start": 0,
+              "length": 4,
+              "x": 830,
+              "y": 459
+            }
+          ]
+        },
+        {
+          "id": "history-industrial-wagon",
+          "actorId": "industrial-demo-a15",
+          "assetId": "history-industrial-wagon",
+          "x": 235,
+          "y": 459,
+          "scale": 0.82,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "heading": "east"
+          },
+          "actions": [
+            {
+              "type": "move",
+              "start": 0,
+              "length": 4,
+              "x": 715,
+              "y": 459
+            }
+          ]
+        },
+        {
+          "id": "history-industrial-wagon",
+          "actorId": "industrial-demo-a16",
+          "assetId": "history-industrial-wagon",
+          "x": 120,
+          "y": 459,
+          "scale": 0.82,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "heading": "east"
+          },
+          "actions": [
+            {
+              "type": "move",
+              "start": 0,
+              "length": 4,
+              "x": 600,
+              "y": 459
+            }
+          ]
+        },
+        {
+          "id": "person-custom-worker",
+          "actorId": "industrial-demo-a17",
+          "assetId": "person-custom-worker",
+          "x": 80,
+          "y": 250,
+          "scale": 0.38,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "clothingColor": "#788b85",
+            "motionPhase": 64
+          },
+          "actions": [
+            {
+              "type": "move",
+              "start": 0,
+              "length": 4,
+              "x": 120,
+              "y": 250
+            }
+          ]
+        },
+        {
+          "id": "person-custom-worker",
+          "actorId": "industrial-demo-a18",
+          "assetId": "person-custom-worker",
+          "x": 156,
+          "y": 265,
+          "scale": 0.38,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "clothingColor": "#9e816d",
+            "motionPhase": 75
+          },
+          "actions": [
+            {
+              "type": "move",
+              "start": 0,
+              "length": 4,
+              "x": 196,
+              "y": 265
+            }
+          ]
+        },
+        {
+          "id": "person-custom-worker",
+          "actorId": "industrial-demo-a19",
+          "assetId": "person-custom-worker",
+          "x": 232,
+          "y": 250,
+          "scale": 0.38,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "clothingColor": "#677881",
+            "motionPhase": 100
+          },
+          "actions": [
+            {
+              "type": "move",
+              "start": 0,
+              "length": 4,
+              "x": 272,
+              "y": 250
+            }
+          ]
+        },
+        {
+          "id": "person-custom-worker",
+          "actorId": "industrial-demo-a20",
+          "assetId": "person-custom-worker",
+          "x": 308,
+          "y": 265,
+          "scale": 0.38,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "clothingColor": "#788b85",
+            "motionPhase": 8
+          },
+          "actions": [
+            {
+              "type": "move",
+              "start": 0,
+              "length": 4,
+              "x": 348,
+              "y": 265
+            }
+          ]
+        },
+        {
+          "id": "person-custom-worker",
+          "actorId": "industrial-demo-a21",
+          "assetId": "person-custom-worker",
+          "x": 384,
+          "y": 250,
+          "scale": 0.38,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "clothingColor": "#9e816d",
+            "motionPhase": 119
+          },
+          "actions": [
+            {
+              "type": "move",
+              "start": 0,
+              "length": 4,
+              "x": 424,
+              "y": 250
+            }
+          ]
+        },
+        {
+          "id": "person-custom-worker",
+          "actorId": "industrial-demo-a22",
+          "assetId": "person-custom-worker",
+          "x": 460,
+          "y": 265,
+          "scale": 0.38,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "clothingColor": "#677881",
+            "motionPhase": 15
+          },
+          "actions": [
+            {
+              "type": "move",
+              "start": 0,
+              "length": 4,
+              "x": 500,
+              "y": 265
+            }
+          ]
+        },
+        {
+          "id": "person-custom-worker",
+          "actorId": "industrial-demo-a23",
+          "assetId": "person-custom-worker",
+          "x": 536,
+          "y": 250,
+          "scale": 0.38,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "clothingColor": "#788b85",
+            "motionPhase": 91
+          },
+          "actions": [
+            {
+              "type": "move",
+              "start": 0,
+              "length": 4,
+              "x": 576,
+              "y": 250
+            }
+          ]
+        },
+        {
+          "id": "person-custom-worker",
+          "actorId": "industrial-demo-a24",
+          "assetId": "person-custom-worker",
+          "x": 612,
+          "y": 265,
+          "scale": 0.38,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "clothingColor": "#9e816d",
+            "motionPhase": 135
+          },
+          "actions": [
+            {
+              "type": "move",
+              "start": 0,
+              "length": 4,
+              "x": 652,
+              "y": 265
+            }
+          ]
+        }
+      ],
+      "worldId": "industrial-demo-world",
+      "typography": [
+        {
+          "id": "title",
+          "type": "label",
+          "text": "Distrito textil · perspectiva",
+          "space": "screen",
+          "x": 480,
+          "y": 22,
+          "dx": 0,
+          "dy": -80,
+          "size": 20,
+          "rotation": 0,
+          "color": "#f4e8d2",
+          "background": "#263b40",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 4,
+          "fade": 0
+        },
+        {
+          "id": "limit",
+          "type": "label",
+          "text": "Escenario sintético · industria y ferrocarril",
+          "space": "screen",
+          "x": 480,
+          "y": 522,
+          "dx": 0,
+          "dy": -80,
+          "size": 12,
+          "rotation": 0,
+          "color": "#f4e8d2",
+          "background": "#263b40",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 4,
+          "fade": 0
+        }
+      ],
+      "academic": {
+        "discipline": "history",
+        "mode": "illustration",
+        "objective": "Mostrar la relación entre producción, vivienda, transporte y comercio.",
+        "provenance": "Composición vectorial original de Open Draw Vault.",
+        "topic": "Industrialización · Distrito textil",
+        "limits": "Plano sintético de inspiración industrial. No reproduce una ciudad, fecha, población, distancia ni horario reales. Vías y trenes ilustrativos; no hay señalización ferroviaria ni simulación logística.",
+        "sources": [
+          {
+            "kind": "synthetic",
+            "title": "Arquetipos y escenarios industriales sintéticos"
+          }
+        ]
+      },
+      "spatial": {
+        "view": "oblique",
+        "yaw": 0,
+        "terrain": {
+          "features": [
+            {
+              "id": "housing",
+              "type": "urban",
+              "points": [
+                {
+                  "x": 55,
+                  "y": 55
+                },
+                {
+                  "x": 420,
+                  "y": 55
+                },
+                {
+                  "x": 420,
+                  "y": 220
+                },
+                {
+                  "x": 55,
+                  "y": 220
+                }
+              ],
+              "color": "#c3b49a",
+              "width": 1
+            },
+            {
+              "id": "industry",
+              "type": "urban",
+              "points": [
+                {
+                  "x": 505,
+                  "y": 55
+                },
+                {
+                  "x": 895,
+                  "y": 55
+                },
+                {
+                  "x": 895,
+                  "y": 220
+                },
+                {
+                  "x": 505,
+                  "y": 220
+                }
+              ],
+              "color": "#b1a497",
+              "width": 1
+            },
+            {
+              "id": "freight",
+              "type": "urban",
+              "points": [
+                {
+                  "x": 470,
+                  "y": 294
+                },
+                {
+                  "x": 895,
+                  "y": 294
+                },
+                {
+                  "x": 895,
+                  "y": 400
+                },
+                {
+                  "x": 470,
+                  "y": 400
+                }
+              ],
+              "color": "#bcae97",
+              "width": 1
+            },
+            {
+              "id": "commerce",
+              "type": "plaza",
+              "points": [
+                {
+                  "x": 55,
+                  "y": 294
+                },
+                {
+                  "x": 420,
+                  "y": 294
+                },
+                {
+                  "x": 420,
+                  "y": 400
+                },
+                {
+                  "x": 55,
+                  "y": 400
+                }
+              ],
+              "color": "#c9b89e",
+              "width": 1
+            },
+            {
+              "id": "main-road",
+              "type": "road",
+              "points": [
+                {
+                  "x": 22,
+                  "y": 258
+                },
+                {
+                  "x": 938,
+                  "y": 258
+                }
+              ],
+              "color": "#dbcaab",
+              "width": 34
+            },
+            {
+              "id": "north-road",
+              "type": "road",
+              "points": [
+                {
+                  "x": 462,
+                  "y": 24
+                },
+                {
+                  "x": 462,
+                  "y": 421
+                }
+              ],
+              "color": "#dbcaab",
+              "width": 26
+            },
+            {
+              "id": "station-road",
+              "type": "road",
+              "points": [
+                {
+                  "x": 705,
+                  "y": 258
+                },
+                {
+                  "x": 705,
+                  "y": 418
+                }
+              ],
+              "color": "#d7c6a8",
+              "width": 18
+            },
+            {
+              "id": "rail-main",
+              "type": "rail",
+              "points": [
+                {
+                  "x": 20,
+                  "y": 459
+                },
+                {
+                  "x": 940,
+                  "y": 459
+                }
+              ],
+              "color": "#a99a85",
+              "width": 34
+            },
+            {
+              "id": "rail-siding",
+              "type": "rail",
+              "points": [
+                {
+                  "x": 300,
+                  "y": 459
+                },
+                {
+                  "x": 400,
+                  "y": 500
+                },
+                {
+                  "x": 940,
+                  "y": 500
+                }
+              ],
+              "color": "#a99a85",
+              "width": 26
+            }
+          ],
+          "baseColor": "#a4ac91"
+        }
+      },
+      "atmosphere": false,
+      "lighting": 0
+    },
+    {
+      "sceneId": "industrial-demo-mechanisms",
+      "narration": "",
+      "name": "Transmisión industrial · esquema",
+      "duration": 4,
+      "background": "academic-studio",
+      "animals": [],
+      "typography": [
+        {
+          "id": "machine-title",
+          "type": "label",
+          "text": "De movimiento alternativo a transmisión mecánica",
+          "space": "screen",
+          "x": 480,
+          "y": 44,
+          "dx": 0,
+          "dy": -80,
+          "size": 22,
+          "rotation": 0,
+          "color": "#f4e8d2",
+          "background": "#263b40",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 4,
+          "fade": 0
+        },
+        {
+          "id": "machine-0",
+          "type": "label",
+          "text": "Pistón",
+          "space": "screen",
+          "x": 145,
+          "y": 365,
+          "dx": 0,
+          "dy": -80,
+          "size": 14,
+          "rotation": 0,
+          "color": "#f4e8d2",
+          "background": "#263b40",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 4,
+          "fade": 0
+        },
+        {
+          "id": "machine-1",
+          "type": "label",
+          "text": "Engranaje",
+          "space": "screen",
+          "x": 345,
+          "y": 365,
+          "dx": 0,
+          "dy": -80,
+          "size": 14,
+          "rotation": 0,
+          "color": "#f4e8d2",
+          "background": "#263b40",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 4,
+          "fade": 0
+        },
+        {
+          "id": "machine-2",
+          "type": "label",
+          "text": "Rueda menor",
+          "space": "screen",
+          "x": 440,
+          "y": 395,
+          "dx": 0,
+          "dy": -80,
+          "size": 14,
+          "rotation": 0,
+          "color": "#f4e8d2",
+          "background": "#263b40",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 4,
+          "fade": 0
+        },
+        {
+          "id": "machine-3",
+          "type": "label",
+          "text": "Polea",
+          "space": "screen",
+          "x": 600,
+          "y": 365,
+          "dx": 0,
+          "dy": -80,
+          "size": 14,
+          "rotation": 0,
+          "color": "#f4e8d2",
+          "background": "#263b40",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 4,
+          "fade": 0
+        },
+        {
+          "id": "machine-4",
+          "type": "label",
+          "text": "Cinta",
+          "space": "screen",
+          "x": 795,
+          "y": 365,
+          "dx": 0,
+          "dy": -80,
+          "size": 14,
+          "rotation": 0,
+          "color": "#f4e8d2",
+          "background": "#263b40",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 4,
+          "fade": 0
+        },
+        {
+          "id": "machine-limit",
+          "type": "label",
+          "text": "Esquema cinemático · no es un motor de vapor termodinámico",
+          "space": "screen",
+          "x": 480,
+          "y": 495,
+          "dx": 0,
+          "dy": -80,
+          "size": 14,
+          "rotation": 0,
+          "color": "#f4e8d2",
+          "background": "#263b40",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 4,
+          "fade": 0
+        }
+      ],
+      "academic": {
+        "discipline": "history",
+        "mode": "illustration",
+        "objective": "Ilustrar relaciones de fase entre pistón, engranajes, polea y cinta.",
+        "provenance": "Composición vectorial original de Open Draw Vault.",
+        "topic": "Transmisión de movimiento",
+        "limits": "Modelo cinemático de mecanismos independientes conectados por relaciones de fase; no representa una máquina histórica concreta ni calcula energía, fuerza o vapor.",
+        "sources": [
+          {
+            "kind": "synthetic",
+            "title": "Arquetipos y escenarios industriales sintéticos"
+          }
+        ]
+      },
+      "mechanisms": [
+        {
+          "id": "piston",
+          "type": "piston",
+          "x": 145,
+          "y": 245,
+          "start": 0,
+          "length": 4,
+          "size": 160,
+          "turns": 3,
+          "phase": 0,
+          "teeth": 16,
+          "color": "#89a8a0"
+        },
+        {
+          "id": "shaft",
+          "type": "gear",
+          "x": 345,
+          "y": 245,
+          "start": 0,
+          "length": 4,
+          "size": 125,
+          "turns": 3,
+          "phase": 0,
+          "teeth": 16,
+          "color": "#89a8a0",
+          "drive": {
+            "id": "piston",
+            "ratio": 1
+          }
+        },
+        {
+          "id": "gear",
+          "type": "gear",
+          "x": 440,
+          "y": 245,
+          "start": 0,
+          "length": 4,
+          "size": 80,
+          "turns": 3,
+          "phase": 0,
+          "teeth": 10,
+          "color": "#c5a275",
+          "drive": {
+            "id": "shaft",
+            "ratio": "mesh"
+          }
+        },
+        {
+          "id": "pulley",
+          "type": "pulley",
+          "x": 600,
+          "y": 245,
+          "start": 0,
+          "length": 4,
+          "size": 125,
+          "turns": 3,
+          "phase": 0,
+          "teeth": 16,
+          "color": "#89a8a0",
+          "drive": {
+            "id": "shaft",
+            "ratio": 0.5
+          }
+        },
+        {
+          "id": "belt",
+          "type": "belt",
+          "x": 795,
+          "y": 245,
+          "start": 0,
+          "length": 4,
+          "size": 200,
+          "turns": 3,
+          "phase": 0,
+          "teeth": 16,
+          "color": "#89a8a0",
+          "drive": {
+            "id": "shaft",
+            "ratio": 0.75
+          }
+        }
+      ]
+    }
+  ],
+  "worlds": [
+    {
+      "id": "industrial-demo-world",
+      "name": "Distrito textil · ilustración",
+      "background": "academic-studio",
+      "terrain": {
+        "features": [
+          {
+            "id": "housing",
+            "type": "urban",
+            "points": [
+              {
+                "x": 55,
+                "y": 55
+              },
+              {
+                "x": 420,
+                "y": 55
+              },
+              {
+                "x": 420,
+                "y": 220
+              },
+              {
+                "x": 55,
+                "y": 220
+              }
+            ],
+            "color": "#c3b49a",
+            "width": 1
+          },
+          {
+            "id": "industry",
+            "type": "urban",
+            "points": [
+              {
+                "x": 505,
+                "y": 55
+              },
+              {
+                "x": 895,
+                "y": 55
+              },
+              {
+                "x": 895,
+                "y": 220
+              },
+              {
+                "x": 505,
+                "y": 220
+              }
+            ],
+            "color": "#b1a497",
+            "width": 1
+          },
+          {
+            "id": "freight",
+            "type": "urban",
+            "points": [
+              {
+                "x": 470,
+                "y": 294
+              },
+              {
+                "x": 895,
+                "y": 294
+              },
+              {
+                "x": 895,
+                "y": 400
+              },
+              {
+                "x": 470,
+                "y": 400
+              }
+            ],
+            "color": "#bcae97",
+            "width": 1
+          },
+          {
+            "id": "commerce",
+            "type": "plaza",
+            "points": [
+              {
+                "x": 55,
+                "y": 294
+              },
+              {
+                "x": 420,
+                "y": 294
+              },
+              {
+                "x": 420,
+                "y": 400
+              },
+              {
+                "x": 55,
+                "y": 400
+              }
+            ],
+            "color": "#c9b89e",
+            "width": 1
+          },
+          {
+            "id": "main-road",
+            "type": "road",
+            "points": [
+              {
+                "x": 22,
+                "y": 258
+              },
+              {
+                "x": 938,
+                "y": 258
+              }
+            ],
+            "color": "#dbcaab",
+            "width": 34
+          },
+          {
+            "id": "north-road",
+            "type": "road",
+            "points": [
+              {
+                "x": 462,
+                "y": 24
+              },
+              {
+                "x": 462,
+                "y": 421
+              }
+            ],
+            "color": "#dbcaab",
+            "width": 26
+          },
+          {
+            "id": "station-road",
+            "type": "road",
+            "points": [
+              {
+                "x": 705,
+                "y": 258
+              },
+              {
+                "x": 705,
+                "y": 418
+              }
+            ],
+            "color": "#d7c6a8",
+            "width": 18
+          },
+          {
+            "id": "rail-main",
+            "type": "rail",
+            "points": [
+              {
+                "x": 20,
+                "y": 459
+              },
+              {
+                "x": 940,
+                "y": 459
+              }
+            ],
+            "color": "#a99a85",
+            "width": 34
+          },
+          {
+            "id": "rail-siding",
+            "type": "rail",
+            "points": [
+              {
+                "x": 300,
+                "y": 459
+              },
+              {
+                "x": 400,
+                "y": 500
+              },
+              {
+                "x": 940,
+                "y": 500
+              }
+            ],
+            "color": "#a99a85",
+            "width": 26
+          }
+        ],
+        "baseColor": "#a4ac91"
+      }
+    }
+  ]
+}
