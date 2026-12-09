@@ -1,0 +1,351 @@
+{
+  "version": 2,
+  "title": "Del átomo al sistema planetario",
+  "scenes": [
+    {
+      "sceneId": "atomic-scale",
+      "narration": "",
+      "name": "Escala atómica",
+      "duration": 6,
+      "background": "academic-studio",
+      "animals": [
+        {
+          "id": "academic-chemistry-atom",
+          "actorId": "atomic-scale-actor",
+          "assetId": "academic-chemistry-atom",
+          "x": 480,
+          "y": 380,
+          "scale": 2.15,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "academicLevel": 60
+          }
+        }
+      ],
+      "typography": [
+        {
+          "id": "heading",
+          "type": "title",
+          "text": "Escala atómica",
+          "space": "screen",
+          "x": 30,
+          "y": 35,
+          "dx": 0,
+          "dy": -80,
+          "size": 24,
+          "rotation": 0,
+          "color": "#e8dfc9",
+          "background": "#24444a",
+          "family": "sans-serif",
+          "align": "start",
+          "bold": true,
+          "start": 0,
+          "length": 6,
+          "fade": 0
+        },
+        {
+          "id": "note",
+          "type": "formula",
+          "text": "Ilustración · escala de referencia",
+          "space": "screen",
+          "x": 480,
+          "y": 445,
+          "dx": 0,
+          "dy": -80,
+          "size": 17,
+          "rotation": 0,
+          "color": "#b0c8cc",
+          "background": "#24444a",
+          "family": "serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 6,
+          "fade": 0
+        }
+      ],
+      "multiscale": {
+        "unit": "nm",
+        "distance": 1,
+        "sceneUnits": 100,
+        "originX": 0,
+        "originY": 540,
+        "showRuler": true,
+        "showClock": true,
+        "clock": {
+          "mode": "physical",
+          "unit": "ns",
+          "start": 0,
+          "rate": 2
+        }
+      },
+      "academic": {
+        "discipline": "chemistry",
+        "mode": "illustration",
+        "objective": "Distinguir escala gráfica y magnitud de referencia nanométrica.",
+        "provenance": "Esquema ilustrativo: calibración de coordenadas y reloj didácticos, no tamaños físicos verificados."
+      },
+      "lighting": 0
+    },
+    {
+      "sceneId": "cell-scale",
+      "narration": "",
+      "name": "Escala celular",
+      "duration": 6,
+      "background": "academic-studio",
+      "animals": [
+        {
+          "id": "academic-biology-cell",
+          "actorId": "cell-scale-actor",
+          "assetId": "academic-biology-cell",
+          "x": 480,
+          "y": 380,
+          "scale": 2.15,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "academicLevel": 60
+          }
+        }
+      ],
+      "typography": [
+        {
+          "id": "heading",
+          "type": "title",
+          "text": "Escala celular",
+          "space": "screen",
+          "x": 30,
+          "y": 35,
+          "dx": 0,
+          "dy": -80,
+          "size": 24,
+          "rotation": 0,
+          "color": "#e8dfc9",
+          "background": "#24444a",
+          "family": "sans-serif",
+          "align": "start",
+          "bold": true,
+          "start": 0,
+          "length": 6,
+          "fade": 0
+        },
+        {
+          "id": "note",
+          "type": "formula",
+          "text": "Ilustración · escala de referencia",
+          "space": "screen",
+          "x": 480,
+          "y": 445,
+          "dx": 0,
+          "dy": -80,
+          "size": 17,
+          "rotation": 0,
+          "color": "#b0c8cc",
+          "background": "#24444a",
+          "family": "serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 6,
+          "fade": 0
+        }
+      ],
+      "multiscale": {
+        "unit": "µm",
+        "distance": 10,
+        "sceneUnits": 100,
+        "originX": 0,
+        "originY": 540,
+        "showRuler": true,
+        "showClock": true,
+        "clock": {
+          "mode": "physical",
+          "unit": "min",
+          "start": 0,
+          "rate": 10
+        }
+      },
+      "academic": {
+        "discipline": "biology",
+        "mode": "illustration",
+        "objective": "Representar un reloj de minutos en un vídeo de segundos.",
+        "provenance": "Esquema ilustrativo: calibración de coordenadas y reloj didácticos, no tamaños físicos verificados."
+      },
+      "lighting": 0
+    },
+    {
+      "sceneId": "orbital-scale",
+      "narration": "",
+      "name": "Escala orbital",
+      "duration": 6,
+      "background": "academic-studio",
+      "animals": [
+        {
+          "id": "academic-astronomy-orbit",
+          "actorId": "orbital-scale-actor",
+          "assetId": "academic-astronomy-orbit",
+          "x": 480,
+          "y": 380,
+          "scale": 2.15,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "academicLevel": 60
+          }
+        }
+      ],
+      "typography": [
+        {
+          "id": "heading",
+          "type": "title",
+          "text": "Escala orbital",
+          "space": "screen",
+          "x": 30,
+          "y": 35,
+          "dx": 0,
+          "dy": -80,
+          "size": 24,
+          "rotation": 0,
+          "color": "#e8dfc9",
+          "background": "#24444a",
+          "family": "sans-serif",
+          "align": "start",
+          "bold": true,
+          "start": 0,
+          "length": 6,
+          "fade": 0
+        },
+        {
+          "id": "note",
+          "type": "formula",
+          "text": "Ilustración · escala de referencia",
+          "space": "screen",
+          "x": 480,
+          "y": 445,
+          "dx": 0,
+          "dy": -80,
+          "size": 17,
+          "rotation": 0,
+          "color": "#b0c8cc",
+          "background": "#24444a",
+          "family": "serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 6,
+          "fade": 0
+        }
+      ],
+      "multiscale": {
+        "unit": "au",
+        "distance": 1,
+        "sceneUnits": 100,
+        "originX": 0,
+        "originY": 540,
+        "showRuler": true,
+        "showClock": true,
+        "clock": {
+          "mode": "physical",
+          "unit": "d",
+          "start": 0,
+          "rate": 60
+        }
+      },
+      "academic": {
+        "discipline": "astronomy",
+        "mode": "illustration",
+        "objective": "Comparar una unidad astronómica con un intervalo de días.",
+        "provenance": "Esquema ilustrativo: calibración de coordenadas y reloj didácticos, no tamaños físicos verificados."
+      },
+      "lighting": 0
+    },
+    {
+      "sceneId": "history-scale",
+      "narration": "",
+      "name": "Cambio de era",
+      "duration": 6,
+      "background": "academic-studio",
+      "animals": [
+        {
+          "id": "academic-history-monument",
+          "actorId": "history-scale-actor",
+          "assetId": "academic-history-monument",
+          "x": 480,
+          "y": 380,
+          "scale": 2.15,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "academicLevel": 60
+          }
+        }
+      ],
+      "typography": [
+        {
+          "id": "heading",
+          "type": "title",
+          "text": "Cambio de era",
+          "space": "screen",
+          "x": 30,
+          "y": 35,
+          "dx": 0,
+          "dy": -80,
+          "size": 24,
+          "rotation": 0,
+          "color": "#e8dfc9",
+          "background": "#24444a",
+          "family": "sans-serif",
+          "align": "start",
+          "bold": true,
+          "start": 0,
+          "length": 6,
+          "fade": 0
+        },
+        {
+          "id": "note",
+          "type": "formula",
+          "text": "Ilustración · escala de referencia",
+          "space": "screen",
+          "x": 480,
+          "y": 445,
+          "dx": 0,
+          "dy": -80,
+          "size": 17,
+          "rotation": 0,
+          "color": "#b0c8cc",
+          "background": "#24444a",
+          "family": "serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 6,
+          "fade": 0
+        }
+      ],
+      "multiscale": {
+        "unit": "m",
+        "distance": 1,
+        "sceneUnits": 100,
+        "originX": 0,
+        "originY": 540,
+        "showRuler": true,
+        "showClock": true,
+        "clock": {
+          "mode": "historical",
+          "year": 3,
+          "era": "BCE",
+          "fraction": 0,
+          "rate": 1
+        }
+      },
+      "academic": {
+        "discipline": "history",
+        "mode": "illustration",
+        "objective": "Explorar un calendario histórico sin año cero.",
+        "provenance": "Esquema ilustrativo: calibración de coordenadas y reloj didácticos, no tamaños físicos verificados."
+      },
+      "lighting": 0
+    }
+  ]
+}

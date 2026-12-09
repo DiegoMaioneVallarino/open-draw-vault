@@ -558,3 +558,7 @@ En **Propiedades → Escena → Datos y visualizaciones**, crea un conjunto, imp
 En Propiedades → Escena → Mundos persistentes, activa el mapa espacial y guarda una referencia (hasta 16 mundos por proyecto). Cada escena conserva una copia independiente del fondo y terreno. Publicar actualiza solo el mapa maestro; aplicar sustituye explícitamente el mapa local. Continuar desde final conserva identificadores, posiciones finales de pistas de dirección, escala, orientación, visibilidad, identidades, estados visuales y parcelas excavadas o desmontadas. No repite las pistas anteriores. La continuidad de ocupantes y objetos transportados se rechaza explícitamente. No hay sincronización histórica automática. Ejemplo: Tres épocas del valle (`examples/persistent-valley.json`).
 
 La build HTML autónoma utiliza ahora un import map nativo con una copia de cada módulo, en lugar de anidar repetidamente URLs de datos. Requiere un navegador moderno con soporte de import maps. El grafo se ha comprobado estáticamente; la ejecución local en Chromium no se pudo verificar por restricciones del entorno.
+
+## v0.42.0 — Multiscale Engine
+
+Calibración espacial, unidades compatibles, regla proyectada, reloj físico e histórico independiente del vídeo. Siete escalas iniciales, conversor de unidades y cuatro demostraciones. Véase `docs/academic/multiscale-engine.md`.
