@@ -1,0 +1,2052 @@
+{
+  "version": 2,
+  "title": "Vida cotidiana y relaciones sociales",
+  "scenes": [
+    {
+      "sceneId": "life-example-1",
+      "narration": "",
+      "name": "Egipto antiguo · Agricultura y recolección",
+      "duration": 3,
+      "background": "culture-nile",
+      "animals": [
+        {
+          "id": "history-architecture-egypt-mudbrick-house",
+          "actorId": "life-example-1-a1",
+          "assetId": "history-architecture-egypt-mudbrick-house",
+          "x": 165,
+          "y": 386,
+          "scale": 1.38,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "history-architecture-egypt-mudbrick-house",
+          "actorId": "life-example-1-a2",
+          "assetId": "history-architecture-egypt-mudbrick-house",
+          "x": 795,
+          "y": 386,
+          "scale": 1.38,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "history-life-field",
+          "actorId": "life-example-1-a3",
+          "assetId": "history-life-field",
+          "x": 190,
+          "y": 437,
+          "scale": 1.05,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "history-life-field",
+          "actorId": "life-example-1-a4",
+          "assetId": "history-life-field",
+          "x": 480,
+          "y": 437,
+          "scale": 1.05,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "history-life-field",
+          "actorId": "life-example-1-a5",
+          "assetId": "history-life-field",
+          "x": 770,
+          "y": 437,
+          "scale": 1.05,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "culture-egypt-person-farmer",
+          "actorId": "life-example-1-a6",
+          "assetId": "culture-egypt-person-farmer",
+          "x": 265,
+          "y": 465,
+          "scale": 1.04,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "motionClip": "breathe",
+            "motionPhase": 169,
+            "pose": "hold"
+          }
+        },
+        {
+          "id": "culture-egypt-person-merchant",
+          "actorId": "life-example-1-a7",
+          "assetId": "culture-egypt-person-merchant",
+          "x": 395,
+          "y": 465,
+          "scale": 1.04,
+          "animation": "idle",
+          "flip": true,
+          "parameters": {
+            "motionClip": "breathe",
+            "motionPhase": 204,
+            "pose": "hold"
+          }
+        },
+        {
+          "id": "culture-egypt-person-artisan",
+          "actorId": "life-example-1-a8",
+          "assetId": "culture-egypt-person-artisan",
+          "x": 695,
+          "y": 465,
+          "scale": 1.04,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "motionClip": "breathe",
+            "motionPhase": 272,
+            "pose": "hold"
+          }
+        },
+        {
+          "id": "history-life-bundle",
+          "actorId": "life-example-1-a9",
+          "assetId": "history-life-bundle",
+          "x": 293,
+          "y": 460,
+          "scale": 0.38,
+          "animation": "idle",
+          "flip": false,
+          "propEvents": [
+            {
+              "type": "pickup",
+              "at": 0.36,
+              "parentId": "life-example-1-a6"
+            },
+            {
+              "type": "use",
+              "at": 0.72
+            },
+            {
+              "type": "stop",
+              "at": 1.32
+            },
+            {
+              "type": "drop",
+              "at": 2.58
+            }
+          ]
+        },
+        {
+          "id": "history-life-bundle",
+          "actorId": "life-example-1-a10",
+          "assetId": "history-life-bundle",
+          "x": 719,
+          "y": 460,
+          "scale": 0.32,
+          "animation": "idle",
+          "flip": false,
+          "propEvents": [
+            {
+              "type": "pickup",
+              "at": 0.54,
+              "parentId": "life-example-1-a8"
+            },
+            {
+              "type": "use",
+              "at": 1.02
+            },
+            {
+              "type": "stop",
+              "at": 2.0999999999999996
+            },
+            {
+              "type": "drop",
+              "at": 2.7
+            }
+          ]
+        }
+      ],
+      "typography": [
+        {
+          "id": "life-title",
+          "type": "label",
+          "text": "Egipto antiguo · Agricultura y recolección",
+          "space": "screen",
+          "x": 480,
+          "y": 30,
+          "dx": 0,
+          "dy": -80,
+          "size": 23,
+          "rotation": 0,
+          "color": "#f3ead5",
+          "background": "#24383b",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 3,
+          "fade": 0
+        },
+        {
+          "id": "life-limit",
+          "type": "label",
+          "text": "Ilustración sintética · actividades y roles orientativos",
+          "space": "screen",
+          "x": 480,
+          "y": 524,
+          "dx": 0,
+          "dy": -80,
+          "size": 12,
+          "rotation": 0,
+          "color": "#f3ead5",
+          "background": "#24383b",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 3,
+          "fade": 0
+        },
+        {
+          "id": "role-0",
+          "type": "label",
+          "text": "Recolector/a",
+          "space": "world",
+          "x": 265,
+          "y": 490,
+          "target": "life-example-1-a6",
+          "dx": 0,
+          "dy": 24,
+          "size": 13,
+          "rotation": 0,
+          "color": "#f3ead5",
+          "background": "#24383b",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 3,
+          "fade": 0
+        },
+        {
+          "id": "role-1",
+          "type": "label",
+          "text": "Transportista",
+          "space": "world",
+          "x": 395,
+          "y": 490,
+          "target": "life-example-1-a7",
+          "dx": 0,
+          "dy": 24,
+          "size": 13,
+          "rotation": 0,
+          "color": "#f3ead5",
+          "background": "#24383b",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 3,
+          "fade": 0
+        },
+        {
+          "id": "role-2",
+          "type": "label",
+          "text": "Colaborador/a",
+          "space": "world",
+          "x": 695,
+          "y": 490,
+          "target": "life-example-1-a8",
+          "dx": 0,
+          "dy": 24,
+          "size": 13,
+          "rotation": 0,
+          "color": "#f3ead5",
+          "background": "#24383b",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 3,
+          "fade": 0
+        },
+        {
+          "id": "life-step-0",
+          "type": "label",
+          "text": "Preparar",
+          "space": "screen",
+          "x": 480,
+          "y": 62,
+          "dx": 0,
+          "dy": -80,
+          "size": 15,
+          "rotation": 0,
+          "color": "#f3ead5",
+          "background": "#24383b",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 0.36,
+          "fade": 0
+        },
+        {
+          "id": "life-step-1",
+          "type": "label",
+          "text": "Recoger y utilizar",
+          "space": "screen",
+          "x": 480,
+          "y": 62,
+          "dx": 0,
+          "dy": -80,
+          "size": 15,
+          "rotation": 0,
+          "color": "#f3ead5",
+          "background": "#24383b",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0.36,
+          "length": 0.96,
+          "fade": 0
+        },
+        {
+          "id": "life-step-2",
+          "type": "label",
+          "text": "Actividad y pausa",
+          "space": "screen",
+          "x": 480,
+          "y": 62,
+          "dx": 0,
+          "dy": -80,
+          "size": 15,
+          "rotation": 0,
+          "color": "#f3ead5",
+          "background": "#24383b",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 1.32,
+          "length": 1.26,
+          "fade": 0
+        },
+        {
+          "id": "life-step-3",
+          "type": "label",
+          "text": "Soltar",
+          "space": "screen",
+          "x": 480,
+          "y": 62,
+          "dx": 0,
+          "dy": -80,
+          "size": 15,
+          "rotation": 0,
+          "color": "#f3ead5",
+          "background": "#24383b",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 2.58,
+          "length": 0.42000000000000004,
+          "fade": 0
+        }
+      ],
+      "academic": {
+        "discipline": "history",
+        "mode": "illustration",
+        "objective": "Representar actividades cotidianas y roles narrativos mediante actores y objetos editables.",
+        "provenance": "Biblioteca vectorial y coreografías originales de Open Draw Vault.",
+        "topic": "Egipto antiguo · Agricultura y recolección",
+        "limits": "Composición sintética, no reconstrucción documentada. Los roles no representan clases sociales reales ni distribución demográfica. Los puestos genéricos y gestos son esquemáticos; los soportes de registro no implican una escritura específica.",
+        "sources": [
+          {
+            "kind": "synthetic",
+            "title": "Ilustraciones y actividades originales de Open Draw Vault"
+          }
+        ]
+      },
+      "historicalContext": {
+        "periodId": "egypt-new-kingdom",
+        "date": {
+          "year": 1310,
+          "era": "BCE"
+        }
+      },
+      "atmosphere": false,
+      "lighting": 0
+    },
+    {
+      "sceneId": "life-example-2",
+      "narration": "",
+      "name": "Grecia antigua · Taller de alfarería",
+      "duration": 3,
+      "background": "culture-rome",
+      "animals": [
+        {
+          "id": "history-architecture-greece-courtyard-house",
+          "actorId": "life-example-2-a1",
+          "assetId": "history-architecture-greece-courtyard-house",
+          "x": 165,
+          "y": 386,
+          "scale": 1.38,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "history-architecture-greece-courtyard-house",
+          "actorId": "life-example-2-a2",
+          "assetId": "history-architecture-greece-courtyard-house",
+          "x": 795,
+          "y": 386,
+          "scale": 1.38,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "history-life-pottery",
+          "actorId": "life-example-2-a3",
+          "assetId": "history-life-pottery",
+          "x": 480,
+          "y": 437,
+          "scale": 1.4,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "history-greece-artisan",
+          "actorId": "life-example-2-a4",
+          "assetId": "history-greece-artisan",
+          "x": 265,
+          "y": 465,
+          "scale": 1.04,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "motionClip": "breathe",
+            "motionPhase": 243,
+            "pose": "hold"
+          }
+        },
+        {
+          "id": "history-greece-citizen",
+          "actorId": "life-example-2-a5",
+          "assetId": "history-greece-citizen",
+          "x": 395,
+          "y": 465,
+          "scale": 1.04,
+          "animation": "idle",
+          "flip": true,
+          "parameters": {
+            "motionClip": "breathe",
+            "motionPhase": 307,
+            "pose": "hold"
+          }
+        },
+        {
+          "id": "history-greece-artisan",
+          "actorId": "life-example-2-a6",
+          "assetId": "history-greece-artisan",
+          "x": 695,
+          "y": 465,
+          "scale": 1.04,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "motionClip": "breathe",
+            "motionPhase": 40,
+            "pose": "hold"
+          }
+        },
+        {
+          "id": "history-greece-amphora",
+          "actorId": "life-example-2-a7",
+          "assetId": "history-greece-amphora",
+          "x": 293,
+          "y": 460,
+          "scale": 0.38,
+          "animation": "idle",
+          "flip": false,
+          "propEvents": [
+            {
+              "type": "pickup",
+              "at": 0.36,
+              "parentId": "life-example-2-a4"
+            },
+            {
+              "type": "use",
+              "at": 0.72
+            },
+            {
+              "type": "stop",
+              "at": 1.32
+            },
+            {
+              "type": "drop",
+              "at": 2.58
+            }
+          ]
+        },
+        {
+          "id": "history-life-vessel",
+          "actorId": "life-example-2-a8",
+          "assetId": "history-life-vessel",
+          "x": 719,
+          "y": 460,
+          "scale": 0.32,
+          "animation": "idle",
+          "flip": false,
+          "propEvents": [
+            {
+              "type": "pickup",
+              "at": 0.54,
+              "parentId": "life-example-2-a6"
+            },
+            {
+              "type": "use",
+              "at": 1.02
+            },
+            {
+              "type": "stop",
+              "at": 2.0999999999999996
+            },
+            {
+              "type": "drop",
+              "at": 2.7
+            }
+          ]
+        }
+      ],
+      "typography": [
+        {
+          "id": "life-title",
+          "type": "label",
+          "text": "Grecia antigua · Taller de alfarería",
+          "space": "screen",
+          "x": 480,
+          "y": 30,
+          "dx": 0,
+          "dy": -80,
+          "size": 23,
+          "rotation": 0,
+          "color": "#f3ead5",
+          "background": "#24383b",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 3,
+          "fade": 0
+        },
+        {
+          "id": "life-limit",
+          "type": "label",
+          "text": "Ilustración sintética · actividades y roles orientativos",
+          "space": "screen",
+          "x": 480,
+          "y": 524,
+          "dx": 0,
+          "dy": -80,
+          "size": 12,
+          "rotation": 0,
+          "color": "#f3ead5",
+          "background": "#24383b",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 3,
+          "fade": 0
+        },
+        {
+          "id": "role-0",
+          "type": "label",
+          "text": "Artesano/a",
+          "space": "world",
+          "x": 265,
+          "y": 490,
+          "target": "life-example-2-a4",
+          "dx": 0,
+          "dy": 24,
+          "size": 13,
+          "rotation": 0,
+          "color": "#f3ead5",
+          "background": "#24383b",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 3,
+          "fade": 0
+        },
+        {
+          "id": "role-1",
+          "type": "label",
+          "text": "Ayudante",
+          "space": "world",
+          "x": 395,
+          "y": 490,
+          "target": "life-example-2-a5",
+          "dx": 0,
+          "dy": 24,
+          "size": 13,
+          "rotation": 0,
+          "color": "#f3ead5",
+          "background": "#24383b",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 3,
+          "fade": 0
+        },
+        {
+          "id": "role-2",
+          "type": "label",
+          "text": "Aprendiz",
+          "space": "world",
+          "x": 695,
+          "y": 490,
+          "target": "life-example-2-a6",
+          "dx": 0,
+          "dy": 24,
+          "size": 13,
+          "rotation": 0,
+          "color": "#f3ead5",
+          "background": "#24383b",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 3,
+          "fade": 0
+        },
+        {
+          "id": "life-step-0",
+          "type": "label",
+          "text": "Preparar",
+          "space": "screen",
+          "x": 480,
+          "y": 62,
+          "dx": 0,
+          "dy": -80,
+          "size": 15,
+          "rotation": 0,
+          "color": "#f3ead5",
+          "background": "#24383b",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 0.36,
+          "fade": 0
+        },
+        {
+          "id": "life-step-1",
+          "type": "label",
+          "text": "Recoger y utilizar",
+          "space": "screen",
+          "x": 480,
+          "y": 62,
+          "dx": 0,
+          "dy": -80,
+          "size": 15,
+          "rotation": 0,
+          "color": "#f3ead5",
+          "background": "#24383b",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0.36,
+          "length": 0.96,
+          "fade": 0
+        },
+        {
+          "id": "life-step-2",
+          "type": "label",
+          "text": "Actividad y pausa",
+          "space": "screen",
+          "x": 480,
+          "y": 62,
+          "dx": 0,
+          "dy": -80,
+          "size": 15,
+          "rotation": 0,
+          "color": "#f3ead5",
+          "background": "#24383b",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 1.32,
+          "length": 1.26,
+          "fade": 0
+        },
+        {
+          "id": "life-step-3",
+          "type": "label",
+          "text": "Soltar",
+          "space": "screen",
+          "x": 480,
+          "y": 62,
+          "dx": 0,
+          "dy": -80,
+          "size": 15,
+          "rotation": 0,
+          "color": "#f3ead5",
+          "background": "#24383b",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 2.58,
+          "length": 0.42000000000000004,
+          "fade": 0
+        }
+      ],
+      "academic": {
+        "discipline": "history",
+        "mode": "illustration",
+        "objective": "Representar actividades cotidianas y roles narrativos mediante actores y objetos editables.",
+        "provenance": "Biblioteca vectorial y coreografías originales de Open Draw Vault.",
+        "topic": "Grecia antigua · Taller de alfarería",
+        "limits": "Composición sintética, no reconstrucción documentada. Los roles no representan clases sociales reales ni distribución demográfica. Los puestos genéricos y gestos son esquemáticos; los soportes de registro no implican una escritura específica.",
+        "sources": [
+          {
+            "kind": "synthetic",
+            "title": "Ilustraciones y actividades originales de Open Draw Vault"
+          }
+        ]
+      },
+      "historicalContext": {
+        "periodId": "greece-classical",
+        "date": {
+          "year": 402,
+          "era": "BCE"
+        }
+      },
+      "atmosphere": false,
+      "lighting": 0
+    },
+    {
+      "sceneId": "life-example-3",
+      "narration": "",
+      "name": "Roma antigua · Intercambio en el mercado",
+      "duration": 3,
+      "background": "culture-rome",
+      "animals": [
+        {
+          "id": "history-architecture-rome-insula",
+          "actorId": "life-example-3-a1",
+          "assetId": "history-architecture-rome-insula",
+          "x": 165,
+          "y": 386,
+          "scale": 1.38,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "history-architecture-rome-basilica",
+          "actorId": "life-example-3-a2",
+          "assetId": "history-architecture-rome-basilica",
+          "x": 795,
+          "y": 386,
+          "scale": 1.38,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "history-life-stall",
+          "actorId": "life-example-3-a3",
+          "assetId": "history-life-stall",
+          "x": 480,
+          "y": 437,
+          "scale": 1.4,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "culture-rome-person-merchant",
+          "actorId": "life-example-3-a4",
+          "assetId": "culture-rome-person-merchant",
+          "x": 265,
+          "y": 465,
+          "scale": 1.04,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "motionClip": "breathe",
+            "motionPhase": 55,
+            "pose": "hold"
+          }
+        },
+        {
+          "id": "culture-rome-person-citizen",
+          "actorId": "life-example-3-a5",
+          "assetId": "culture-rome-person-citizen",
+          "x": 500,
+          "y": 465,
+          "scale": 1.04,
+          "animation": "idle",
+          "flip": true,
+          "parameters": {
+            "motionPhase": 89,
+            "pose": "hold"
+          },
+          "actions": [
+            {
+              "type": "move",
+              "start": 0,
+              "length": 0.96,
+              "x": 370,
+              "y": 465
+            }
+          ]
+        },
+        {
+          "id": "culture-rome-person-artisan",
+          "actorId": "life-example-3-a6",
+          "assetId": "culture-rome-person-artisan",
+          "x": 695,
+          "y": 465,
+          "scale": 1.04,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "motionClip": "breathe",
+            "motionPhase": 108,
+            "pose": "hold"
+          }
+        },
+        {
+          "id": "history-life-basket",
+          "actorId": "life-example-3-a7",
+          "assetId": "history-life-basket",
+          "x": 293,
+          "y": 460,
+          "scale": 0.38,
+          "animation": "idle",
+          "flip": false,
+          "propEvents": [
+            {
+              "type": "pickup",
+              "at": 0.36,
+              "parentId": "life-example-3-a4"
+            },
+            {
+              "type": "use",
+              "at": 0.72
+            },
+            {
+              "type": "stop",
+              "at": 1.32
+            },
+            {
+              "type": "transfer",
+              "at": 1.6800000000000002,
+              "parentId": "life-example-3-a5"
+            },
+            {
+              "type": "drop",
+              "at": 2.58
+            }
+          ]
+        }
+      ],
+      "typography": [
+        {
+          "id": "life-title",
+          "type": "label",
+          "text": "Roma antigua · Intercambio en el mercado",
+          "space": "screen",
+          "x": 480,
+          "y": 30,
+          "dx": 0,
+          "dy": -80,
+          "size": 23,
+          "rotation": 0,
+          "color": "#f3ead5",
+          "background": "#24383b",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 3,
+          "fade": 0
+        },
+        {
+          "id": "life-limit",
+          "type": "label",
+          "text": "Ilustración sintética · actividades y roles orientativos",
+          "space": "screen",
+          "x": 480,
+          "y": 524,
+          "dx": 0,
+          "dy": -80,
+          "size": 12,
+          "rotation": 0,
+          "color": "#f3ead5",
+          "background": "#24383b",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 3,
+          "fade": 0
+        },
+        {
+          "id": "role-0",
+          "type": "label",
+          "text": "Vendedor/a",
+          "space": "world",
+          "x": 265,
+          "y": 490,
+          "target": "life-example-3-a4",
+          "dx": 0,
+          "dy": 24,
+          "size": 13,
+          "rotation": 0,
+          "color": "#f3ead5",
+          "background": "#24383b",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 3,
+          "fade": 0
+        },
+        {
+          "id": "role-1",
+          "type": "label",
+          "text": "Visitante",
+          "space": "world",
+          "x": 500,
+          "y": 490,
+          "target": "life-example-3-a5",
+          "dx": 0,
+          "dy": 24,
+          "size": 13,
+          "rotation": 0,
+          "color": "#f3ead5",
+          "background": "#24383b",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 3,
+          "fade": 0
+        },
+        {
+          "id": "role-2",
+          "type": "label",
+          "text": "Colaborador/a",
+          "space": "world",
+          "x": 695,
+          "y": 490,
+          "target": "life-example-3-a6",
+          "dx": 0,
+          "dy": 24,
+          "size": 13,
+          "rotation": 0,
+          "color": "#f3ead5",
+          "background": "#24383b",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 3,
+          "fade": 0
+        },
+        {
+          "id": "life-step-0",
+          "type": "label",
+          "text": "Preparar",
+          "space": "screen",
+          "x": 480,
+          "y": 62,
+          "dx": 0,
+          "dy": -80,
+          "size": 15,
+          "rotation": 0,
+          "color": "#f3ead5",
+          "background": "#24383b",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 0.36,
+          "fade": 0
+        },
+        {
+          "id": "life-step-1",
+          "type": "label",
+          "text": "Recoger y utilizar",
+          "space": "screen",
+          "x": 480,
+          "y": 62,
+          "dx": 0,
+          "dy": -80,
+          "size": 15,
+          "rotation": 0,
+          "color": "#f3ead5",
+          "background": "#24383b",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0.36,
+          "length": 0.96,
+          "fade": 0
+        },
+        {
+          "id": "life-step-2",
+          "type": "label",
+          "text": "Intercambio",
+          "space": "screen",
+          "x": 480,
+          "y": 62,
+          "dx": 0,
+          "dy": -80,
+          "size": 15,
+          "rotation": 0,
+          "color": "#f3ead5",
+          "background": "#24383b",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 1.32,
+          "length": 1.26,
+          "fade": 0
+        },
+        {
+          "id": "life-step-3",
+          "type": "label",
+          "text": "Soltar",
+          "space": "screen",
+          "x": 480,
+          "y": 62,
+          "dx": 0,
+          "dy": -80,
+          "size": 15,
+          "rotation": 0,
+          "color": "#f3ead5",
+          "background": "#24383b",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 2.58,
+          "length": 0.42000000000000004,
+          "fade": 0
+        }
+      ],
+      "academic": {
+        "discipline": "history",
+        "mode": "illustration",
+        "objective": "Representar actividades cotidianas y roles narrativos mediante actores y objetos editables.",
+        "provenance": "Biblioteca vectorial y coreografías originales de Open Draw Vault.",
+        "topic": "Roma antigua · Intercambio en el mercado",
+        "limits": "Composición sintética, no reconstrucción documentada. Los roles no representan clases sociales reales ni distribución demográfica. Los puestos genéricos y gestos son esquemáticos; los soportes de registro no implican una escritura específica.",
+        "sources": [
+          {
+            "kind": "synthetic",
+            "title": "Ilustraciones y actividades originales de Open Draw Vault"
+          }
+        ]
+      },
+      "historicalContext": {
+        "periodId": "rome-early-empire",
+        "date": {
+          "year": 129,
+          "era": "CE"
+        }
+      },
+      "atmosphere": false,
+      "lighting": 0
+    },
+    {
+      "sceneId": "life-example-4",
+      "narration": "",
+      "name": "Mesoamérica · Registro y aprendizaje",
+      "duration": 3,
+      "background": "culture-meso",
+      "animals": [
+        {
+          "id": "history-architecture-mesoamerica-thatched-house",
+          "actorId": "life-example-4-a1",
+          "assetId": "history-architecture-mesoamerica-thatched-house",
+          "x": 165,
+          "y": 386,
+          "scale": 1.38,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "history-architecture-mesoamerica-thatched-house",
+          "actorId": "life-example-4-a2",
+          "assetId": "history-architecture-mesoamerica-thatched-house",
+          "x": 795,
+          "y": 386,
+          "scale": 1.38,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "history-life-desk",
+          "actorId": "life-example-4-a3",
+          "assetId": "history-life-desk",
+          "x": 480,
+          "y": 437,
+          "scale": 1.4,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "culture-mesoamerica-person-scribe",
+          "actorId": "life-example-4-a4",
+          "assetId": "culture-mesoamerica-person-scribe",
+          "x": 265,
+          "y": 465,
+          "scale": 1.04,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "motionClip": "breathe",
+            "motionPhase": 221,
+            "pose": "hold"
+          }
+        },
+        {
+          "id": "culture-mesoamerica-person-farmer",
+          "actorId": "life-example-4-a5",
+          "assetId": "culture-mesoamerica-person-farmer",
+          "x": 395,
+          "y": 465,
+          "scale": 1.04,
+          "animation": "idle",
+          "flip": true,
+          "parameters": {
+            "motionClip": "breathe",
+            "motionPhase": 41,
+            "pose": "hold"
+          }
+        },
+        {
+          "id": "culture-mesoamerica-person-merchant",
+          "actorId": "life-example-4-a6",
+          "assetId": "culture-mesoamerica-person-merchant",
+          "x": 695,
+          "y": 465,
+          "scale": 1.04,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "motionClip": "breathe",
+            "motionPhase": 305,
+            "pose": "hold"
+          }
+        },
+        {
+          "id": "culture-mesoamerica-prop-codex",
+          "actorId": "life-example-4-a7",
+          "assetId": "culture-mesoamerica-prop-codex",
+          "x": 293,
+          "y": 460,
+          "scale": 0.38,
+          "animation": "idle",
+          "flip": false,
+          "propEvents": [
+            {
+              "type": "pickup",
+              "at": 0.36,
+              "parentId": "life-example-4-a4"
+            },
+            {
+              "type": "use",
+              "at": 0.72
+            },
+            {
+              "type": "stop",
+              "at": 1.32
+            },
+            {
+              "type": "drop",
+              "at": 2.58
+            }
+          ]
+        }
+      ],
+      "typography": [
+        {
+          "id": "life-title",
+          "type": "label",
+          "text": "Mesoamérica · Registro y aprendizaje",
+          "space": "screen",
+          "x": 480,
+          "y": 30,
+          "dx": 0,
+          "dy": -80,
+          "size": 23,
+          "rotation": 0,
+          "color": "#f3ead5",
+          "background": "#24383b",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 3,
+          "fade": 0
+        },
+        {
+          "id": "life-limit",
+          "type": "label",
+          "text": "Ilustración sintética · actividades y roles orientativos",
+          "space": "screen",
+          "x": 480,
+          "y": 524,
+          "dx": 0,
+          "dy": -80,
+          "size": 12,
+          "rotation": 0,
+          "color": "#f3ead5",
+          "background": "#24383b",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 3,
+          "fade": 0
+        },
+        {
+          "id": "role-0",
+          "type": "label",
+          "text": "Responsable de registro",
+          "space": "world",
+          "x": 265,
+          "y": 490,
+          "target": "life-example-4-a4",
+          "dx": 0,
+          "dy": 24,
+          "size": 13,
+          "rotation": 0,
+          "color": "#f3ead5",
+          "background": "#24383b",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 3,
+          "fade": 0
+        },
+        {
+          "id": "role-1",
+          "type": "label",
+          "text": "Aprendiz",
+          "space": "world",
+          "x": 395,
+          "y": 490,
+          "target": "life-example-4-a5",
+          "dx": 0,
+          "dy": 24,
+          "size": 13,
+          "rotation": 0,
+          "color": "#f3ead5",
+          "background": "#24383b",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 3,
+          "fade": 0
+        },
+        {
+          "id": "role-2",
+          "type": "label",
+          "text": "Colaborador/a",
+          "space": "world",
+          "x": 695,
+          "y": 490,
+          "target": "life-example-4-a6",
+          "dx": 0,
+          "dy": 24,
+          "size": 13,
+          "rotation": 0,
+          "color": "#f3ead5",
+          "background": "#24383b",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 3,
+          "fade": 0
+        },
+        {
+          "id": "life-step-0",
+          "type": "label",
+          "text": "Preparar",
+          "space": "screen",
+          "x": 480,
+          "y": 62,
+          "dx": 0,
+          "dy": -80,
+          "size": 15,
+          "rotation": 0,
+          "color": "#f3ead5",
+          "background": "#24383b",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 0.36,
+          "fade": 0
+        },
+        {
+          "id": "life-step-1",
+          "type": "label",
+          "text": "Recoger y utilizar",
+          "space": "screen",
+          "x": 480,
+          "y": 62,
+          "dx": 0,
+          "dy": -80,
+          "size": 15,
+          "rotation": 0,
+          "color": "#f3ead5",
+          "background": "#24383b",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0.36,
+          "length": 0.96,
+          "fade": 0
+        },
+        {
+          "id": "life-step-2",
+          "type": "label",
+          "text": "Actividad y pausa",
+          "space": "screen",
+          "x": 480,
+          "y": 62,
+          "dx": 0,
+          "dy": -80,
+          "size": 15,
+          "rotation": 0,
+          "color": "#f3ead5",
+          "background": "#24383b",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 1.32,
+          "length": 1.26,
+          "fade": 0
+        },
+        {
+          "id": "life-step-3",
+          "type": "label",
+          "text": "Soltar",
+          "space": "screen",
+          "x": 480,
+          "y": 62,
+          "dx": 0,
+          "dy": -80,
+          "size": 15,
+          "rotation": 0,
+          "color": "#f3ead5",
+          "background": "#24383b",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 2.58,
+          "length": 0.42000000000000004,
+          "fade": 0
+        }
+      ],
+      "academic": {
+        "discipline": "history",
+        "mode": "illustration",
+        "objective": "Representar actividades cotidianas y roles narrativos mediante actores y objetos editables.",
+        "provenance": "Biblioteca vectorial y coreografías originales de Open Draw Vault.",
+        "topic": "Mesoamérica · Registro y aprendizaje",
+        "limits": "Composición sintética, no reconstrucción documentada. Los roles no representan clases sociales reales ni distribución demográfica. Los puestos genéricos y gestos son esquemáticos; los soportes de registro no implican una escritura específica.",
+        "sources": [
+          {
+            "kind": "synthetic",
+            "title": "Ilustraciones y actividades originales de Open Draw Vault"
+          }
+        ]
+      },
+      "historicalContext": {
+        "periodId": "mesoamerica-classic",
+        "date": {
+          "year": 575,
+          "era": "CE"
+        }
+      },
+      "atmosphere": false,
+      "lighting": 0
+    },
+    {
+      "sceneId": "life-example-5",
+      "narration": "",
+      "name": "Japón histórico · Preparación doméstica",
+      "duration": 3,
+      "background": "bamboo-forest",
+      "animals": [
+        {
+          "id": "history-architecture-japan-wood-house",
+          "actorId": "life-example-5-a1",
+          "assetId": "history-architecture-japan-wood-house",
+          "x": 165,
+          "y": 386,
+          "scale": 1.38,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "history-architecture-japan-wood-house",
+          "actorId": "life-example-5-a2",
+          "assetId": "history-architecture-japan-wood-house",
+          "x": 795,
+          "y": 386,
+          "scale": 1.38,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "history-life-hearth",
+          "actorId": "life-example-5-a3",
+          "assetId": "history-life-hearth",
+          "x": 480,
+          "y": 437,
+          "scale": 1.4,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "lib-japan-person-artesano",
+          "actorId": "life-example-5-a4",
+          "assetId": "lib-japan-person-artesano",
+          "x": 265,
+          "y": 465,
+          "scale": 1.04,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "motionClip": "breathe",
+            "motionPhase": 187,
+            "pose": "hold"
+          }
+        },
+        {
+          "id": "lib-japan-person-viajero",
+          "actorId": "life-example-5-a5",
+          "assetId": "lib-japan-person-viajero",
+          "x": 395,
+          "y": 465,
+          "scale": 1.04,
+          "animation": "idle",
+          "flip": true,
+          "parameters": {
+            "motionClip": "breathe",
+            "motionPhase": 72,
+            "pose": "hold"
+          }
+        },
+        {
+          "id": "lib-japan-person-agricultor",
+          "actorId": "life-example-5-a6",
+          "assetId": "lib-japan-person-agricultor",
+          "x": 695,
+          "y": 465,
+          "scale": 1.04,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "motionClip": "breathe",
+            "motionPhase": 18,
+            "pose": "hold"
+          }
+        },
+        {
+          "id": "history-life-bowl",
+          "actorId": "life-example-5-a7",
+          "assetId": "history-life-bowl",
+          "x": 293,
+          "y": 460,
+          "scale": 0.38,
+          "animation": "idle",
+          "flip": false,
+          "propEvents": [
+            {
+              "type": "pickup",
+              "at": 0.36,
+              "parentId": "life-example-5-a4"
+            },
+            {
+              "type": "use",
+              "at": 0.72
+            },
+            {
+              "type": "stop",
+              "at": 1.32
+            },
+            {
+              "type": "drop",
+              "at": 2.58
+            }
+          ]
+        },
+        {
+          "id": "history-life-bowl",
+          "actorId": "life-example-5-a8",
+          "assetId": "history-life-bowl",
+          "x": 719,
+          "y": 460,
+          "scale": 0.32,
+          "animation": "idle",
+          "flip": false,
+          "propEvents": [
+            {
+              "type": "pickup",
+              "at": 0.54,
+              "parentId": "life-example-5-a6"
+            },
+            {
+              "type": "use",
+              "at": 1.02
+            },
+            {
+              "type": "stop",
+              "at": 2.0999999999999996
+            },
+            {
+              "type": "drop",
+              "at": 2.7
+            }
+          ]
+        }
+      ],
+      "typography": [
+        {
+          "id": "life-title",
+          "type": "label",
+          "text": "Japón histórico · Preparación doméstica",
+          "space": "screen",
+          "x": 480,
+          "y": 30,
+          "dx": 0,
+          "dy": -80,
+          "size": 23,
+          "rotation": 0,
+          "color": "#f3ead5",
+          "background": "#24383b",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 3,
+          "fade": 0
+        },
+        {
+          "id": "life-limit",
+          "type": "label",
+          "text": "Ilustración sintética · actividades y roles orientativos",
+          "space": "screen",
+          "x": 480,
+          "y": 524,
+          "dx": 0,
+          "dy": -80,
+          "size": 12,
+          "rotation": 0,
+          "color": "#f3ead5",
+          "background": "#24383b",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 3,
+          "fade": 0
+        },
+        {
+          "id": "role-0",
+          "type": "label",
+          "text": "Preparación",
+          "space": "world",
+          "x": 265,
+          "y": 490,
+          "target": "life-example-5-a4",
+          "dx": 0,
+          "dy": 24,
+          "size": 13,
+          "rotation": 0,
+          "color": "#f3ead5",
+          "background": "#24383b",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 3,
+          "fade": 0
+        },
+        {
+          "id": "role-1",
+          "type": "label",
+          "text": "Ayuda doméstica",
+          "space": "world",
+          "x": 395,
+          "y": 490,
+          "target": "life-example-5-a5",
+          "dx": 0,
+          "dy": 24,
+          "size": 13,
+          "rotation": 0,
+          "color": "#f3ead5",
+          "background": "#24383b",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 3,
+          "fade": 0
+        },
+        {
+          "id": "role-2",
+          "type": "label",
+          "text": "Transporte",
+          "space": "world",
+          "x": 695,
+          "y": 490,
+          "target": "life-example-5-a6",
+          "dx": 0,
+          "dy": 24,
+          "size": 13,
+          "rotation": 0,
+          "color": "#f3ead5",
+          "background": "#24383b",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 3,
+          "fade": 0
+        },
+        {
+          "id": "life-step-0",
+          "type": "label",
+          "text": "Preparar",
+          "space": "screen",
+          "x": 480,
+          "y": 62,
+          "dx": 0,
+          "dy": -80,
+          "size": 15,
+          "rotation": 0,
+          "color": "#f3ead5",
+          "background": "#24383b",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 0.36,
+          "fade": 0
+        },
+        {
+          "id": "life-step-1",
+          "type": "label",
+          "text": "Recoger y utilizar",
+          "space": "screen",
+          "x": 480,
+          "y": 62,
+          "dx": 0,
+          "dy": -80,
+          "size": 15,
+          "rotation": 0,
+          "color": "#f3ead5",
+          "background": "#24383b",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0.36,
+          "length": 0.96,
+          "fade": 0
+        },
+        {
+          "id": "life-step-2",
+          "type": "label",
+          "text": "Actividad y pausa",
+          "space": "screen",
+          "x": 480,
+          "y": 62,
+          "dx": 0,
+          "dy": -80,
+          "size": 15,
+          "rotation": 0,
+          "color": "#f3ead5",
+          "background": "#24383b",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 1.32,
+          "length": 1.26,
+          "fade": 0
+        },
+        {
+          "id": "life-step-3",
+          "type": "label",
+          "text": "Soltar",
+          "space": "screen",
+          "x": 480,
+          "y": 62,
+          "dx": 0,
+          "dy": -80,
+          "size": 15,
+          "rotation": 0,
+          "color": "#f3ead5",
+          "background": "#24383b",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 2.58,
+          "length": 0.42000000000000004,
+          "fade": 0
+        }
+      ],
+      "academic": {
+        "discipline": "history",
+        "mode": "illustration",
+        "objective": "Representar actividades cotidianas y roles narrativos mediante actores y objetos editables.",
+        "provenance": "Biblioteca vectorial y coreografías originales de Open Draw Vault.",
+        "topic": "Japón histórico · Preparación doméstica",
+        "limits": "Composición sintética, no reconstrucción documentada. Los roles no representan clases sociales reales ni distribución demográfica. Los puestos genéricos y gestos son esquemáticos; los soportes de registro no implican una escritura específica.",
+        "sources": [
+          {
+            "kind": "synthetic",
+            "title": "Ilustraciones y actividades originales de Open Draw Vault"
+          }
+        ]
+      },
+      "historicalContext": {
+        "periodId": "japan-edo",
+        "date": {
+          "year": 1735,
+          "era": "CE"
+        }
+      },
+      "atmosphere": false,
+      "lighting": 0
+    },
+    {
+      "sceneId": "life-example-6",
+      "narration": "",
+      "name": "Europa medieval · Reunión comunitaria",
+      "duration": 3,
+      "background": "culture-medieval",
+      "animals": [
+        {
+          "id": "history-architecture-medieval-timber-house",
+          "actorId": "life-example-6-a1",
+          "assetId": "history-architecture-medieval-timber-house",
+          "x": 165,
+          "y": 386,
+          "scale": 1.38,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "history-architecture-medieval-market-hall",
+          "actorId": "life-example-6-a2",
+          "assetId": "history-architecture-medieval-market-hall",
+          "x": 795,
+          "y": 386,
+          "scale": 1.38,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "history-life-bench",
+          "actorId": "life-example-6-a3",
+          "assetId": "history-life-bench",
+          "x": 480,
+          "y": 437,
+          "scale": 1.4,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "culture-medieval-person-smith",
+          "actorId": "life-example-6-a4",
+          "assetId": "culture-medieval-person-smith",
+          "x": 265,
+          "y": 465,
+          "scale": 1.04,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "motionClip": "talk",
+            "motionPhase": 76,
+            "pose": "sit"
+          }
+        },
+        {
+          "id": "culture-medieval-person-merchant",
+          "actorId": "life-example-6-a5",
+          "assetId": "culture-medieval-person-merchant",
+          "x": 395,
+          "y": 465,
+          "scale": 1.04,
+          "animation": "idle",
+          "flip": true,
+          "parameters": {
+            "motionClip": "talk",
+            "motionPhase": 67,
+            "pose": "sit"
+          }
+        },
+        {
+          "id": "culture-medieval-person-peasant",
+          "actorId": "life-example-6-a6",
+          "assetId": "culture-medieval-person-peasant",
+          "x": 695,
+          "y": 465,
+          "scale": 1.04,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "motionClip": "talk",
+            "motionPhase": 242,
+            "pose": "sit"
+          }
+        },
+        {
+          "id": "history-life-token",
+          "actorId": "life-example-6-a7",
+          "assetId": "history-life-token",
+          "x": 293,
+          "y": 460,
+          "scale": 0.38,
+          "animation": "idle",
+          "flip": false,
+          "propEvents": [
+            {
+              "type": "pickup",
+              "at": 0.36,
+              "parentId": "life-example-6-a4"
+            },
+            {
+              "type": "use",
+              "at": 0.72
+            },
+            {
+              "type": "stop",
+              "at": 1.32
+            },
+            {
+              "type": "drop",
+              "at": 2.58
+            }
+          ]
+        }
+      ],
+      "typography": [
+        {
+          "id": "life-title",
+          "type": "label",
+          "text": "Europa medieval · Reunión comunitaria",
+          "space": "screen",
+          "x": 480,
+          "y": 30,
+          "dx": 0,
+          "dy": -80,
+          "size": 23,
+          "rotation": 0,
+          "color": "#f3ead5",
+          "background": "#24383b",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 3,
+          "fade": 0
+        },
+        {
+          "id": "life-limit",
+          "type": "label",
+          "text": "Ilustración sintética · actividades y roles orientativos",
+          "space": "screen",
+          "x": 480,
+          "y": 524,
+          "dx": 0,
+          "dy": -80,
+          "size": 12,
+          "rotation": 0,
+          "color": "#f3ead5",
+          "background": "#24383b",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 3,
+          "fade": 0
+        },
+        {
+          "id": "role-0",
+          "type": "label",
+          "text": "Participante A",
+          "space": "world",
+          "x": 265,
+          "y": 490,
+          "target": "life-example-6-a4",
+          "dx": 0,
+          "dy": 24,
+          "size": 13,
+          "rotation": 0,
+          "color": "#f3ead5",
+          "background": "#24383b",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 3,
+          "fade": 0
+        },
+        {
+          "id": "role-1",
+          "type": "label",
+          "text": "Participante B",
+          "space": "world",
+          "x": 395,
+          "y": 490,
+          "target": "life-example-6-a5",
+          "dx": 0,
+          "dy": 24,
+          "size": 13,
+          "rotation": 0,
+          "color": "#f3ead5",
+          "background": "#24383b",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 3,
+          "fade": 0
+        },
+        {
+          "id": "role-2",
+          "type": "label",
+          "text": "Participante C",
+          "space": "world",
+          "x": 695,
+          "y": 490,
+          "target": "life-example-6-a6",
+          "dx": 0,
+          "dy": 24,
+          "size": 13,
+          "rotation": 0,
+          "color": "#f3ead5",
+          "background": "#24383b",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 3,
+          "fade": 0
+        },
+        {
+          "id": "life-step-0",
+          "type": "label",
+          "text": "Preparar",
+          "space": "screen",
+          "x": 480,
+          "y": 62,
+          "dx": 0,
+          "dy": -80,
+          "size": 15,
+          "rotation": 0,
+          "color": "#f3ead5",
+          "background": "#24383b",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 0.36,
+          "fade": 0
+        },
+        {
+          "id": "life-step-1",
+          "type": "label",
+          "text": "Recoger y utilizar",
+          "space": "screen",
+          "x": 480,
+          "y": 62,
+          "dx": 0,
+          "dy": -80,
+          "size": 15,
+          "rotation": 0,
+          "color": "#f3ead5",
+          "background": "#24383b",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0.36,
+          "length": 0.96,
+          "fade": 0
+        },
+        {
+          "id": "life-step-2",
+          "type": "label",
+          "text": "Actividad y pausa",
+          "space": "screen",
+          "x": 480,
+          "y": 62,
+          "dx": 0,
+          "dy": -80,
+          "size": 15,
+          "rotation": 0,
+          "color": "#f3ead5",
+          "background": "#24383b",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 1.32,
+          "length": 1.26,
+          "fade": 0
+        },
+        {
+          "id": "life-step-3",
+          "type": "label",
+          "text": "Soltar",
+          "space": "screen",
+          "x": 480,
+          "y": 62,
+          "dx": 0,
+          "dy": -80,
+          "size": 15,
+          "rotation": 0,
+          "color": "#f3ead5",
+          "background": "#24383b",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 2.58,
+          "length": 0.42000000000000004,
+          "fade": 0
+        }
+      ],
+      "academic": {
+        "discipline": "history",
+        "mode": "illustration",
+        "objective": "Representar actividades cotidianas y roles narrativos mediante actores y objetos editables.",
+        "provenance": "Biblioteca vectorial y coreografías originales de Open Draw Vault.",
+        "topic": "Europa medieval · Reunión comunitaria",
+        "limits": "Composición sintética, no reconstrucción documentada. Los roles no representan clases sociales reales ni distribución demográfica. Los puestos genéricos y gestos son esquemáticos; los soportes de registro no implican una escritura específica.",
+        "sources": [
+          {
+            "kind": "synthetic",
+            "title": "Ilustraciones y actividades originales de Open Draw Vault"
+          }
+        ]
+      },
+      "historicalContext": {
+        "periodId": "medieval-high-medieval",
+        "date": {
+          "year": 1150,
+          "era": "CE"
+        }
+      },
+      "atmosphere": false,
+      "lighting": 0
+    }
+  ]
+}

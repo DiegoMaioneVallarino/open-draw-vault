@@ -628,3 +628,6 @@ Nine cultural contexts (eight reused plus a new nine-asset Greek pack), three se
 
 ### v0.57.2 — Civilizations & Periods
 Optional dated cultural context, 27 approximate profiles, advisory per-actor audit, eight editorial style rules and JSON report. See [documentation](docs/academic/civilizations-periods.md).
+
+### v0.57.3 — Daily Life & Social Structures
+Six illustrative daily-life activities across nine cultures and 27 optional period profiles, twelve new workstation/portable assets, occupation-aware cast selection, temporal object use and market exchange, and a seekable non-destructive scene constructor. See [documentation](docs/academic/daily-life.md) and [extended History roadmap](docs/academic/history-expansion-roadmap.md).
