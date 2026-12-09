@@ -1,12 +1,12 @@
 # History Expansion — extended roadmap (16 builds)
 
-The four original versions remain in place. Twelve incremental minor-release patches expand the phase without renumbering Geopolitics (v0.60+) or other disciplines. The global plan changes from 60 to 72 stages; at v0.57.0, 22 are complete, including 2 of 16 History stages. Physics v0.50–0.51 remains deferred. All future stages are proposals, not implemented functionality.
+The four original versions remain in place. Twelve incremental minor-release patches expand the phase without renumbering Geopolitics (v0.60+) or other disciplines. The global plan changes from 60 to 72 stages; at v0.57.1, 23 are complete, including 3 of 16 History stages. Physics v0.50–0.51 remains deferred. All future stages are proposals, not implemented functionality.
 
 | Version | Name | Deliverable / acceptance criterion |
 |---|---|---|
 | 0.56.0 | Historical Atlas | Done: schematic maps, dated territories, cities, routes, chronology. |
 | 0.57.0 | Ancient & Medieval Worlds | Done: 9 contexts, 3 layouts, editable generated layers, Greek assets. |
-| 0.57.1 | Historical Architecture | New culturally distinct buildings, modular materials, streets and monuments; isolated asset and render tests. |
+| 0.57.1 | Historical Architecture | Done: 36 new architectural resources in nine cultural contexts, four functional roles, editable materials and details, opt-in world composition and gallery. Street networks remain planned for v0.57.5. |
 | 0.57.2 | Civilizations & Periods | Explicit period/region tags, compatibility warnings, era-specific packs; source metadata per profile. |
 | 0.57.3 | Daily Life & Social Structures | Occupations, homes, workshops, markets, schools and social roles; editable scene presets. |
 | 0.57.4 | Clothing, Objects & Technology | Dated costume/equipment families, tools, writing, transportation; compatible attachments. |

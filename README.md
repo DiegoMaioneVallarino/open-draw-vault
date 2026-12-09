@@ -621,3 +621,7 @@ Dated schematic regions, territorial ownership changes, cities, route reveal, BC
 ## v0.57.0 — Ancient & Medieval Worlds
 
 Nine cultural contexts (eight reused plus a new nine-asset Greek pack), three seeded composition layouts, preview and non-destructive insertion of ordinary editable actor layers, pedestrian motion, and nine illustrative demo scenes. See [scene composer](docs/academic/ancient-medieval-worlds.md) and [extended History roadmap](docs/academic/history-expansion-roadmap.md). The roadmap now has 16 History builds, 72 global stages, without renumbering the other disciplines.
+
+## v0.57.1 — Historical Architecture
+
+36 original historical architecture profiles, nine cultural contexts and four functional categories. Individual editable building assets, parametric finishes, optional integration with historical scene composition, and an architecture gallery of nine scenes. See [documentation](docs/academic/historical-architecture.md) and [History roadmap](docs/academic/history-expansion-roadmap.md). All archetypes are stylized illustrations, not verified archaeological reconstructions.
