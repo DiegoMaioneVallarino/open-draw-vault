@@ -593,3 +593,7 @@ Cierre de Statistics Expansion: cinco nuevas modalidades de Data Core (regresió
 ## v0.48.0 — Classical Mechanics
 
 Seis modelos analíticos de mecánica clásica, con parámetros SI, reloj físico por vista, diagramas animados, energía y exportación de 101 muestras a Data Core. Laboratorio de tres escenas. Consulta `docs/academic/classical-mechanics.md` para los supuestos y límites.
+
+## v0.49.0 — Waves & Optics
+
+Seis modelos idealizados: onda transversal, longitudinal, superposición, onda estacionaria, reflexión/refracción y lente delgada convergente. Reloj físico independiente para ondas, exportación de sonda temporal y resultados ópticos a Data Core, cuatro escenas de laboratorio. Consulta `docs/academic/waves-optics.md`.

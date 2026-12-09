@@ -1,0 +1,256 @@
+{
+  "version": 2,
+  "title": "Laboratorio de ondas y óptica",
+  "scenes": [
+    {
+      "sceneId": "propagation",
+      "narration": "",
+      "name": "Propagación de ondas",
+      "duration": 6,
+      "background": "academic-studio",
+      "animals": [],
+      "opticsViews": [
+        {
+          "id": "transverse",
+          "mode": "transverse",
+          "title": "Onda transversal",
+          "params": {
+            "amplitude": 0.4,
+            "wavelength": 2,
+            "frequency": 1,
+            "phase": 0
+          },
+          "x": 15,
+          "y": 15,
+          "width": 460,
+          "height": 510,
+          "start": 0,
+          "length": 6,
+          "seconds": 4,
+          "color": "#83cdb2"
+        },
+        {
+          "id": "longitudinal",
+          "mode": "longitudinal",
+          "title": "Onda longitudinal",
+          "params": {
+            "strain": 0.08,
+            "wavelength": 2,
+            "frequency": 1,
+            "phase": 0
+          },
+          "x": 485,
+          "y": 15,
+          "width": 460,
+          "height": 510,
+          "start": 0,
+          "length": 6,
+          "seconds": 4,
+          "color": "#83cdb2"
+        }
+      ],
+      "academic": {
+        "discipline": "physics",
+        "mode": "illustration",
+        "objective": "Explorar propagación, superposición y óptica geométrica con modelos ideales.",
+        "provenance": "Modelos matemáticos didácticos.",
+        "topic": "Ondas y óptica",
+        "limits": "Ondas sinusoidales unidimensionales sin disipación, óptica geométrica en interfaz plana y lentes delgadas paraxiales. No calcula intensidades Fresnel ni difracción.",
+        "sources": [
+          {
+            "kind": "original",
+            "title": "Modelos ondulatorios y ópticos didácticos",
+            "locator": "Waves & Optics Engine"
+          }
+        ]
+      }
+    },
+    {
+      "sceneId": "superposition",
+      "narration": "",
+      "name": "Superposición y resonancia",
+      "duration": 6,
+      "background": "academic-studio",
+      "animals": [],
+      "opticsViews": [
+        {
+          "id": "interference",
+          "mode": "interference",
+          "title": "Superposición de ondas",
+          "params": {
+            "amplitude": 0.4,
+            "wavelength": 2,
+            "frequency": 1,
+            "phase": 0,
+            "amplitudeB": 0.4,
+            "phaseB": 120
+          },
+          "x": 15,
+          "y": 15,
+          "width": 460,
+          "height": 510,
+          "start": 0,
+          "length": 6,
+          "seconds": 4,
+          "color": "#83cdb2"
+        },
+        {
+          "id": "standing",
+          "mode": "standing",
+          "title": "Onda estacionaria",
+          "params": {
+            "amplitude": 0.4,
+            "stringLength": 4,
+            "harmonic": 3,
+            "speed": 4
+          },
+          "x": 485,
+          "y": 15,
+          "width": 460,
+          "height": 510,
+          "start": 0,
+          "length": 6,
+          "seconds": 4,
+          "color": "#83cdb2"
+        }
+      ],
+      "academic": {
+        "discipline": "physics",
+        "mode": "illustration",
+        "objective": "Explorar propagación, superposición y óptica geométrica con modelos ideales.",
+        "provenance": "Modelos matemáticos didácticos.",
+        "topic": "Ondas y óptica",
+        "limits": "Ondas sinusoidales unidimensionales sin disipación, óptica geométrica en interfaz plana y lentes delgadas paraxiales. No calcula intensidades Fresnel ni difracción.",
+        "sources": [
+          {
+            "kind": "original",
+            "title": "Modelos ondulatorios y ópticos didácticos",
+            "locator": "Waves & Optics Engine"
+          }
+        ]
+      }
+    },
+    {
+      "sceneId": "light",
+      "narration": "",
+      "name": "Óptica geométrica",
+      "duration": 6,
+      "background": "academic-studio",
+      "animals": [],
+      "opticsViews": [
+        {
+          "id": "refraction",
+          "mode": "refraction",
+          "title": "Reflexión y refracción",
+          "params": {
+            "n1": 1,
+            "n2": 1.5,
+            "angle": 48
+          },
+          "x": 15,
+          "y": 15,
+          "width": 460,
+          "height": 510,
+          "start": 0,
+          "length": 6,
+          "seconds": 4,
+          "color": "#83cdb2"
+        },
+        {
+          "id": "lens",
+          "mode": "lens",
+          "title": "Lente delgada convergente",
+          "params": {
+            "focal": 0.2,
+            "objectDistance": 0.45,
+            "objectHeight": 0.06
+          },
+          "x": 485,
+          "y": 15,
+          "width": 460,
+          "height": 510,
+          "start": 0,
+          "length": 6,
+          "seconds": 4,
+          "color": "#83cdb2"
+        }
+      ],
+      "academic": {
+        "discipline": "physics",
+        "mode": "illustration",
+        "objective": "Explorar propagación, superposición y óptica geométrica con modelos ideales.",
+        "provenance": "Modelos matemáticos didácticos.",
+        "topic": "Ondas y óptica",
+        "limits": "Ondas sinusoidales unidimensionales sin disipación, óptica geométrica en interfaz plana y lentes delgadas paraxiales. No calcula intensidades Fresnel ni difracción.",
+        "sources": [
+          {
+            "kind": "original",
+            "title": "Modelos ondulatorios y ópticos didácticos",
+            "locator": "Waves & Optics Engine"
+          }
+        ]
+      }
+    },
+    {
+      "sceneId": "limits",
+      "narration": "",
+      "name": "Casos límite de óptica",
+      "duration": 6,
+      "background": "academic-studio",
+      "animals": [],
+      "opticsViews": [
+        {
+          "id": "tir",
+          "mode": "refraction",
+          "title": "Reflexión y refracción",
+          "params": {
+            "n1": 1.5,
+            "n2": 1,
+            "angle": 55
+          },
+          "x": 15,
+          "y": 15,
+          "width": 460,
+          "height": 510,
+          "start": 0,
+          "length": 6,
+          "seconds": 4,
+          "color": "#83cdb2"
+        },
+        {
+          "id": "virtual",
+          "mode": "lens",
+          "title": "Lente delgada convergente",
+          "params": {
+            "focal": 0.3,
+            "objectDistance": 0.18,
+            "objectHeight": 0.06
+          },
+          "x": 485,
+          "y": 15,
+          "width": 460,
+          "height": 510,
+          "start": 0,
+          "length": 6,
+          "seconds": 4,
+          "color": "#83cdb2"
+        }
+      ],
+      "academic": {
+        "discipline": "physics",
+        "mode": "illustration",
+        "objective": "Explorar propagación, superposición y óptica geométrica con modelos ideales.",
+        "provenance": "Modelos matemáticos didácticos.",
+        "topic": "Ondas y óptica",
+        "limits": "Ondas sinusoidales unidimensionales sin disipación, óptica geométrica en interfaz plana y lentes delgadas paraxiales. No calcula intensidades Fresnel ni difracción.",
+        "sources": [
+          {
+            "kind": "original",
+            "title": "Modelos ondulatorios y ópticos didácticos",
+            "locator": "Waves & Optics Engine"
+          }
+        ]
+      }
+    }
+  ]
+}
