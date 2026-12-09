@@ -678,3 +678,6 @@ Structured script compiler with 12 historical preset families, chapter cards, ex
 ### v0.60.0 — Geographic Systems
 
 Layered maps, thematic numeric indicators, explicit missingness and provenance, Data Core inventory and documentary templates. See `docs/academic/geographic-systems.md` and `docs/academic/geopolitics-roadmap.md`.
+
+### v0.61.0 — Territorial Systems
+Administrative hierarchy of unique leaf identities, profiles, conservative sums and weighted means, explicit missingness, overlap-aware comparisons, fixed framing, Data Core and documentary integration. See `docs/academic/territorial-systems.md`.
