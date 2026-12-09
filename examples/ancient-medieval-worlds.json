@@ -1,0 +1,2238 @@
+{
+  "version": 2,
+  "title": "Atlas de vida antigua y medieval",
+  "scenes": [
+    {
+      "sceneId": "history-egypt",
+      "narration": "",
+      "name": "Egipto antiguo · Plaza ceremonial",
+      "duration": 4,
+      "background": "culture-nile",
+      "animals": [
+        {
+          "id": "culture-egypt-building-4",
+          "actorId": "history-egypt-a1",
+          "assetId": "culture-egypt-building-4",
+          "x": 160,
+          "y": 385,
+          "scale": 1.344,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 1583030258
+          }
+        },
+        {
+          "id": "culture-egypt-building-1",
+          "actorId": "history-egypt-a2",
+          "assetId": "culture-egypt-building-1",
+          "x": 480,
+          "y": 395,
+          "scale": 1.5456,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 435634302
+          }
+        },
+        {
+          "id": "culture-egypt-building-4",
+          "actorId": "history-egypt-a3",
+          "assetId": "culture-egypt-building-4",
+          "x": 800,
+          "y": 385,
+          "scale": 1.344,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 298453522
+          }
+        },
+        {
+          "id": "culture-egypt-prop-papyrus",
+          "actorId": "history-egypt-a4",
+          "assetId": "culture-egypt-prop-papyrus",
+          "x": 183.75,
+          "y": 446,
+          "scale": 0.42667171980254354,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "culture-egypt-prop-papyrus",
+          "actorId": "history-egypt-a5",
+          "assetId": "culture-egypt-prop-papyrus",
+          "x": 381.25,
+          "y": 459,
+          "scale": 0.40392750647850334,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "culture-egypt-prop-papyrus",
+          "actorId": "history-egypt-a6",
+          "assetId": "culture-egypt-prop-papyrus",
+          "x": 578.75,
+          "y": 446,
+          "scale": 0.42973177511710675,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "culture-egypt-prop-papyrus",
+          "actorId": "history-egypt-a7",
+          "assetId": "culture-egypt-prop-papyrus",
+          "x": 776.25,
+          "y": 459,
+          "scale": 0.4347056541079655,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "culture-egypt-person-farmer",
+          "actorId": "history-egypt-a8",
+          "assetId": "culture-egypt-person-farmer",
+          "x": 130,
+          "y": 478,
+          "scale": 0.6949534238898195,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "motionPhase": 62,
+            "motionClip": "walk"
+          },
+          "actions": [
+            {
+              "type": "move",
+              "start": 0,
+              "length": 4,
+              "x": 190,
+              "y": 478
+            }
+          ]
+        },
+        {
+          "id": "culture-egypt-person-artisan",
+          "actorId": "history-egypt-a9",
+          "assetId": "culture-egypt-person-artisan",
+          "x": 270,
+          "y": 499,
+          "scale": 0.722716253658291,
+          "animation": "idle",
+          "flip": true,
+          "parameters": {
+            "motionPhase": 123,
+            "motionClip": "still"
+          }
+        },
+        {
+          "id": "culture-egypt-person-artisan",
+          "actorId": "history-egypt-a10",
+          "assetId": "culture-egypt-person-artisan",
+          "x": 410,
+          "y": 478,
+          "scale": 0.6217014495050535,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "motionPhase": 318,
+            "motionClip": "still"
+          }
+        },
+        {
+          "id": "culture-egypt-person-artisan",
+          "actorId": "history-egypt-a11",
+          "assetId": "culture-egypt-person-artisan",
+          "x": 550,
+          "y": 499,
+          "scale": 0.7482901539187878,
+          "animation": "idle",
+          "flip": true,
+          "parameters": {
+            "motionPhase": 176,
+            "motionClip": "walk"
+          },
+          "actions": [
+            {
+              "type": "move",
+              "start": 0,
+              "length": 4,
+              "x": 490,
+              "y": 499
+            }
+          ]
+        },
+        {
+          "id": "culture-egypt-person-royal",
+          "actorId": "history-egypt-a12",
+          "assetId": "culture-egypt-person-royal",
+          "x": 690,
+          "y": 478,
+          "scale": 0.6083939558593556,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "motionPhase": 251,
+            "motionClip": "still"
+          }
+        },
+        {
+          "id": "culture-egypt-person-artisan",
+          "actorId": "history-egypt-a13",
+          "assetId": "culture-egypt-person-artisan",
+          "x": 830,
+          "y": 499,
+          "scale": 0.6320682113757357,
+          "animation": "idle",
+          "flip": true,
+          "parameters": {
+            "motionPhase": 71,
+            "motionClip": "still"
+          }
+        }
+      ],
+      "typography": [
+        {
+          "id": "history-title",
+          "type": "label",
+          "text": "Egipto antiguo · Plaza ceremonial",
+          "space": "screen",
+          "x": 480,
+          "y": 34,
+          "dx": 0,
+          "dy": -80,
+          "size": 21,
+          "rotation": 0,
+          "color": "#f3ead5",
+          "background": "#24383b",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 4,
+          "fade": 0
+        },
+        {
+          "id": "history-disclaimer",
+          "type": "label",
+          "text": "Ilustración estilizada · no reconstrucción arqueológica",
+          "space": "screen",
+          "x": 480,
+          "y": 524,
+          "dx": 0,
+          "dy": -80,
+          "size": 11,
+          "rotation": 0,
+          "color": "#f3ead5",
+          "background": "#24383b",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 4,
+          "fade": 0
+        }
+      ],
+      "academic": {
+        "discipline": "history",
+        "mode": "illustration",
+        "objective": "Mostrar una composición didáctica de arquitectura, habitantes y cultura material.",
+        "provenance": "Composición generada a partir de recursos vectoriales de Open Draw Vault.",
+        "topic": "Egipto antiguo · Plaza ceremonial",
+        "limits": "Escena sintética inspirada en un contexto cultural amplio. No corresponde a un lugar, una fecha, una población ni una reconstrucción arqueológica documentada. Vestimenta, arquitectura y proporciones son aproximaciones gráficas.",
+        "sources": [
+          {
+            "kind": "synthetic",
+            "title": "Recursos culturales originales de Open Draw Vault"
+          }
+        ]
+      },
+      "atmosphere": false,
+      "lighting": 0
+    },
+    {
+      "sceneId": "history-rome",
+      "narration": "",
+      "name": "Roma antigua · Mercado y oficios",
+      "duration": 4,
+      "background": "culture-rome",
+      "animals": [
+        {
+          "id": "culture-rome-building-4",
+          "actorId": "history-rome-a1",
+          "assetId": "culture-rome-building-4",
+          "x": 160,
+          "y": 385,
+          "scale": 1.344,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 1073643553
+          }
+        },
+        {
+          "id": "culture-rome-building-6",
+          "actorId": "history-rome-a2",
+          "assetId": "culture-rome-building-6",
+          "x": 480,
+          "y": 395,
+          "scale": 1.344,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 1394305388
+          }
+        },
+        {
+          "id": "culture-rome-building-4",
+          "actorId": "history-rome-a3",
+          "assetId": "culture-rome-building-4",
+          "x": 800,
+          "y": 385,
+          "scale": 1.344,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 1526620686
+          }
+        },
+        {
+          "id": "culture-rome-prop-amphora",
+          "actorId": "history-rome-a4",
+          "assetId": "culture-rome-prop-amphora",
+          "x": 183.75,
+          "y": 446,
+          "scale": 0.46612062353640793,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "culture-rome-prop-tablet",
+          "actorId": "history-rome-a5",
+          "assetId": "culture-rome-prop-tablet",
+          "x": 381.25,
+          "y": 459,
+          "scale": 0.42653776427730916,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "culture-rome-prop-coin",
+          "actorId": "history-rome-a6",
+          "assetId": "culture-rome-prop-coin",
+          "x": 578.75,
+          "y": 446,
+          "scale": 0.4594333528727293,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "culture-rome-prop-tablet",
+          "actorId": "history-rome-a7",
+          "assetId": "culture-rome-prop-tablet",
+          "x": 776.25,
+          "y": 459,
+          "scale": 0.4784599546529353,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "culture-rome-person-citizen",
+          "actorId": "history-rome-a8",
+          "assetId": "culture-rome-person-citizen",
+          "x": 130,
+          "y": 478,
+          "scale": 0.7007288856664672,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "motionPhase": 52,
+            "motionClip": "walk"
+          },
+          "actions": [
+            {
+              "type": "move",
+              "start": 0,
+              "length": 4,
+              "x": 190,
+              "y": 478
+            }
+          ]
+        },
+        {
+          "id": "culture-rome-person-senator",
+          "actorId": "history-rome-a9",
+          "assetId": "culture-rome-person-senator",
+          "x": 270,
+          "y": 499,
+          "scale": 0.6512980480561964,
+          "animation": "idle",
+          "flip": true,
+          "parameters": {
+            "motionPhase": 23,
+            "motionClip": "still"
+          }
+        },
+        {
+          "id": "culture-rome-person-citizen",
+          "actorId": "history-rome-a10",
+          "assetId": "culture-rome-person-citizen",
+          "x": 410,
+          "y": 478,
+          "scale": 0.724010783911217,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "motionPhase": 181,
+            "motionClip": "still"
+          }
+        },
+        {
+          "id": "culture-rome-person-merchant",
+          "actorId": "history-rome-a11",
+          "assetId": "culture-rome-person-merchant",
+          "x": 550,
+          "y": 499,
+          "scale": 0.7425173715222626,
+          "animation": "idle",
+          "flip": true,
+          "parameters": {
+            "motionPhase": 178,
+            "motionClip": "walk"
+          },
+          "actions": [
+            {
+              "type": "move",
+              "start": 0,
+              "length": 4,
+              "x": 490,
+              "y": 499
+            }
+          ]
+        },
+        {
+          "id": "culture-rome-person-citizen",
+          "actorId": "history-rome-a12",
+          "assetId": "culture-rome-person-citizen",
+          "x": 690,
+          "y": 478,
+          "scale": 0.7389007180812768,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "motionPhase": 85,
+            "motionClip": "still"
+          }
+        },
+        {
+          "id": "culture-rome-person-artisan",
+          "actorId": "history-rome-a13",
+          "assetId": "culture-rome-person-artisan",
+          "x": 830,
+          "y": 499,
+          "scale": 0.6689245489658787,
+          "animation": "idle",
+          "flip": true,
+          "parameters": {
+            "motionPhase": 168,
+            "motionClip": "still"
+          }
+        }
+      ],
+      "typography": [
+        {
+          "id": "history-title",
+          "type": "label",
+          "text": "Roma antigua · Mercado y oficios",
+          "space": "screen",
+          "x": 480,
+          "y": 34,
+          "dx": 0,
+          "dy": -80,
+          "size": 21,
+          "rotation": 0,
+          "color": "#f3ead5",
+          "background": "#24383b",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 4,
+          "fade": 0
+        },
+        {
+          "id": "history-disclaimer",
+          "type": "label",
+          "text": "Ilustración estilizada · no reconstrucción arqueológica",
+          "space": "screen",
+          "x": 480,
+          "y": 524,
+          "dx": 0,
+          "dy": -80,
+          "size": 11,
+          "rotation": 0,
+          "color": "#f3ead5",
+          "background": "#24383b",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 4,
+          "fade": 0
+        }
+      ],
+      "academic": {
+        "discipline": "history",
+        "mode": "illustration",
+        "objective": "Mostrar una composición didáctica de arquitectura, habitantes y cultura material.",
+        "provenance": "Composición generada a partir de recursos vectoriales de Open Draw Vault.",
+        "topic": "Roma antigua · Mercado y oficios",
+        "limits": "Escena sintética inspirada en un contexto cultural amplio. No corresponde a un lugar, una fecha, una población ni una reconstrucción arqueológica documentada. Vestimenta, arquitectura y proporciones son aproximaciones gráficas.",
+        "sources": [
+          {
+            "kind": "synthetic",
+            "title": "Recursos culturales originales de Open Draw Vault"
+          }
+        ]
+      },
+      "atmosphere": false,
+      "lighting": 0
+    },
+    {
+      "sceneId": "history-mesoamerica",
+      "narration": "",
+      "name": "Mesoamérica · Barrio habitado",
+      "duration": 4,
+      "background": "culture-meso",
+      "animals": [
+        {
+          "id": "culture-mesoamerica-building-4",
+          "actorId": "history-mesoamerica-a1",
+          "assetId": "culture-mesoamerica-building-4",
+          "x": 160,
+          "y": 385,
+          "scale": 1.344,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 848989372
+          }
+        },
+        {
+          "id": "culture-mesoamerica-building-3",
+          "actorId": "history-mesoamerica-a2",
+          "assetId": "culture-mesoamerica-building-3",
+          "x": 480,
+          "y": 395,
+          "scale": 1.344,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 1318107886
+          }
+        },
+        {
+          "id": "culture-mesoamerica-building-4",
+          "actorId": "history-mesoamerica-a3",
+          "assetId": "culture-mesoamerica-building-4",
+          "x": 800,
+          "y": 385,
+          "scale": 1.344,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 574238433
+          }
+        },
+        {
+          "id": "culture-mesoamerica-prop-jar",
+          "actorId": "history-mesoamerica-a4",
+          "assetId": "culture-mesoamerica-prop-jar",
+          "x": 183.75,
+          "y": 446,
+          "scale": 0.3935481212288141,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "culture-mesoamerica-prop-basket",
+          "actorId": "history-mesoamerica-a5",
+          "assetId": "culture-mesoamerica-prop-basket",
+          "x": 381.25,
+          "y": 459,
+          "scale": 0.40694983426481485,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "culture-mesoamerica-prop-codex",
+          "actorId": "history-mesoamerica-a6",
+          "assetId": "culture-mesoamerica-prop-codex",
+          "x": 578.75,
+          "y": 446,
+          "scale": 0.4766960522579029,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "culture-mesoamerica-prop-jar",
+          "actorId": "history-mesoamerica-a7",
+          "assetId": "culture-mesoamerica-prop-jar",
+          "x": 776.25,
+          "y": 459,
+          "scale": 0.39918118824251,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "culture-mesoamerica-person-artisan",
+          "actorId": "history-mesoamerica-a8",
+          "assetId": "culture-mesoamerica-person-artisan",
+          "x": 130,
+          "y": 478,
+          "scale": 0.7087638758006506,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "motionPhase": 210,
+            "motionClip": "walk"
+          },
+          "actions": [
+            {
+              "type": "move",
+              "start": 0,
+              "length": 4,
+              "x": 190,
+              "y": 478
+            }
+          ]
+        },
+        {
+          "id": "culture-mesoamerica-person-farmer",
+          "actorId": "history-mesoamerica-a9",
+          "assetId": "culture-mesoamerica-person-farmer",
+          "x": 270,
+          "y": 499,
+          "scale": 0.6779795190319419,
+          "animation": "idle",
+          "flip": true,
+          "parameters": {
+            "motionPhase": 179,
+            "motionClip": "still"
+          }
+        },
+        {
+          "id": "culture-mesoamerica-person-dignitary",
+          "actorId": "history-mesoamerica-a10",
+          "assetId": "culture-mesoamerica-person-dignitary",
+          "x": 410,
+          "y": 478,
+          "scale": 0.6854729151120409,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "motionPhase": 156,
+            "motionClip": "still"
+          }
+        },
+        {
+          "id": "culture-mesoamerica-person-artisan",
+          "actorId": "history-mesoamerica-a11",
+          "assetId": "culture-mesoamerica-person-artisan",
+          "x": 550,
+          "y": 499,
+          "scale": 0.680811571329832,
+          "animation": "idle",
+          "flip": true,
+          "parameters": {
+            "motionPhase": 22,
+            "motionClip": "walk"
+          },
+          "actions": [
+            {
+              "type": "move",
+              "start": 0,
+              "length": 4,
+              "x": 490,
+              "y": 499
+            }
+          ]
+        },
+        {
+          "id": "culture-mesoamerica-person-merchant",
+          "actorId": "history-mesoamerica-a12",
+          "assetId": "culture-mesoamerica-person-merchant",
+          "x": 690,
+          "y": 478,
+          "scale": 0.6445390870096162,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "motionPhase": 252,
+            "motionClip": "still"
+          }
+        },
+        {
+          "id": "culture-mesoamerica-person-merchant",
+          "actorId": "history-mesoamerica-a13",
+          "assetId": "culture-mesoamerica-person-merchant",
+          "x": 830,
+          "y": 499,
+          "scale": 0.6691386873135343,
+          "animation": "idle",
+          "flip": true,
+          "parameters": {
+            "motionPhase": 336,
+            "motionClip": "still"
+          }
+        }
+      ],
+      "typography": [
+        {
+          "id": "history-title",
+          "type": "label",
+          "text": "Mesoamérica · Barrio habitado",
+          "space": "screen",
+          "x": 480,
+          "y": 34,
+          "dx": 0,
+          "dy": -80,
+          "size": 21,
+          "rotation": 0,
+          "color": "#f3ead5",
+          "background": "#24383b",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 4,
+          "fade": 0
+        },
+        {
+          "id": "history-disclaimer",
+          "type": "label",
+          "text": "Ilustración estilizada · no reconstrucción arqueológica",
+          "space": "screen",
+          "x": 480,
+          "y": 524,
+          "dx": 0,
+          "dy": -80,
+          "size": 11,
+          "rotation": 0,
+          "color": "#f3ead5",
+          "background": "#24383b",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 4,
+          "fade": 0
+        }
+      ],
+      "academic": {
+        "discipline": "history",
+        "mode": "illustration",
+        "objective": "Mostrar una composición didáctica de arquitectura, habitantes y cultura material.",
+        "provenance": "Composición generada a partir de recursos vectoriales de Open Draw Vault.",
+        "topic": "Mesoamérica · Barrio habitado",
+        "limits": "Escena sintética inspirada en un contexto cultural amplio. No corresponde a un lugar, una fecha, una población ni una reconstrucción arqueológica documentada. Vestimenta, arquitectura y proporciones son aproximaciones gráficas.",
+        "sources": [
+          {
+            "kind": "synthetic",
+            "title": "Recursos culturales originales de Open Draw Vault"
+          }
+        ]
+      },
+      "atmosphere": false,
+      "lighting": 0
+    },
+    {
+      "sceneId": "history-medieval",
+      "narration": "",
+      "name": "Europa medieval · Plaza ceremonial",
+      "duration": 4,
+      "background": "culture-medieval",
+      "animals": [
+        {
+          "id": "culture-medieval-building-2",
+          "actorId": "history-medieval-a1",
+          "assetId": "culture-medieval-building-2",
+          "x": 160,
+          "y": 385,
+          "scale": 1.344,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 671753655
+          }
+        },
+        {
+          "id": "culture-medieval-building-1",
+          "actorId": "history-medieval-a2",
+          "assetId": "culture-medieval-building-1",
+          "x": 480,
+          "y": 395,
+          "scale": 1.5456,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 417331016
+          }
+        },
+        {
+          "id": "culture-medieval-building-2",
+          "actorId": "history-medieval-a3",
+          "assetId": "culture-medieval-building-2",
+          "x": 800,
+          "y": 385,
+          "scale": 1.344,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 527019598
+          }
+        },
+        {
+          "id": "culture-medieval-prop-book",
+          "actorId": "history-medieval-a4",
+          "assetId": "culture-medieval-prop-book",
+          "x": 183.75,
+          "y": 446,
+          "scale": 0.4417428284138441,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "culture-medieval-prop-anvil",
+          "actorId": "history-medieval-a5",
+          "assetId": "culture-medieval-prop-anvil",
+          "x": 381.25,
+          "y": 459,
+          "scale": 0.4654384481906891,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "culture-medieval-prop-anvil",
+          "actorId": "history-medieval-a6",
+          "assetId": "culture-medieval-prop-anvil",
+          "x": 578.75,
+          "y": 446,
+          "scale": 0.4634523464785889,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "culture-medieval-prop-anvil",
+          "actorId": "history-medieval-a7",
+          "assetId": "culture-medieval-prop-anvil",
+          "x": 776.25,
+          "y": 459,
+          "scale": 0.3884916684543714,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "culture-medieval-person-peasant",
+          "actorId": "history-medieval-a8",
+          "assetId": "culture-medieval-person-peasant",
+          "x": 130,
+          "y": 478,
+          "scale": 0.6922288010828197,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "motionPhase": 136,
+            "motionClip": "walk"
+          },
+          "actions": [
+            {
+              "type": "move",
+              "start": 0,
+              "length": 4,
+              "x": 190,
+              "y": 478
+            }
+          ]
+        },
+        {
+          "id": "culture-medieval-person-noble",
+          "actorId": "history-medieval-a9",
+          "assetId": "culture-medieval-person-noble",
+          "x": 270,
+          "y": 499,
+          "scale": 0.7242985264048911,
+          "animation": "idle",
+          "flip": true,
+          "parameters": {
+            "motionPhase": 131,
+            "motionClip": "still"
+          }
+        },
+        {
+          "id": "culture-medieval-person-merchant",
+          "actorId": "history-medieval-a10",
+          "assetId": "culture-medieval-person-merchant",
+          "x": 410,
+          "y": 478,
+          "scale": 0.698210519424174,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "motionPhase": 216,
+            "motionClip": "still"
+          }
+        },
+        {
+          "id": "culture-medieval-person-noble",
+          "actorId": "history-medieval-a11",
+          "assetId": "culture-medieval-person-noble",
+          "x": 550,
+          "y": 499,
+          "scale": 0.7170780388405547,
+          "animation": "idle",
+          "flip": true,
+          "parameters": {
+            "motionPhase": 283,
+            "motionClip": "walk"
+          },
+          "actions": [
+            {
+              "type": "move",
+              "start": 0,
+              "length": 4,
+              "x": 490,
+              "y": 499
+            }
+          ]
+        },
+        {
+          "id": "culture-medieval-person-monk",
+          "actorId": "history-medieval-a12",
+          "assetId": "culture-medieval-person-monk",
+          "x": 690,
+          "y": 478,
+          "scale": 0.6849481544340961,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "motionPhase": 248,
+            "motionClip": "still"
+          }
+        },
+        {
+          "id": "culture-medieval-person-merchant",
+          "actorId": "history-medieval-a13",
+          "assetId": "culture-medieval-person-merchant",
+          "x": 830,
+          "y": 499,
+          "scale": 0.6280773545382544,
+          "animation": "idle",
+          "flip": true,
+          "parameters": {
+            "motionPhase": 75,
+            "motionClip": "still"
+          }
+        }
+      ],
+      "typography": [
+        {
+          "id": "history-title",
+          "type": "label",
+          "text": "Europa medieval · Plaza ceremonial",
+          "space": "screen",
+          "x": 480,
+          "y": 34,
+          "dx": 0,
+          "dy": -80,
+          "size": 21,
+          "rotation": 0,
+          "color": "#f3ead5",
+          "background": "#24383b",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 4,
+          "fade": 0
+        },
+        {
+          "id": "history-disclaimer",
+          "type": "label",
+          "text": "Ilustración estilizada · no reconstrucción arqueológica",
+          "space": "screen",
+          "x": 480,
+          "y": 524,
+          "dx": 0,
+          "dy": -80,
+          "size": 11,
+          "rotation": 0,
+          "color": "#f3ead5",
+          "background": "#24383b",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 4,
+          "fade": 0
+        }
+      ],
+      "academic": {
+        "discipline": "history",
+        "mode": "illustration",
+        "objective": "Mostrar una composición didáctica de arquitectura, habitantes y cultura material.",
+        "provenance": "Composición generada a partir de recursos vectoriales de Open Draw Vault.",
+        "topic": "Europa medieval · Plaza ceremonial",
+        "limits": "Escena sintética inspirada en un contexto cultural amplio. No corresponde a un lugar, una fecha, una población ni una reconstrucción arqueológica documentada. Vestimenta, arquitectura y proporciones son aproximaciones gráficas.",
+        "sources": [
+          {
+            "kind": "synthetic",
+            "title": "Recursos culturales originales de Open Draw Vault"
+          }
+        ]
+      },
+      "atmosphere": false,
+      "lighting": 0
+    },
+    {
+      "sceneId": "history-japan",
+      "narration": "",
+      "name": "Japón histórico · Mercado y oficios",
+      "duration": 4,
+      "background": "cherry-garden",
+      "animals": [
+        {
+          "id": "lib-hall-1h0na2m",
+          "actorId": "history-japan-a1",
+          "assetId": "lib-hall-1h0na2m",
+          "x": 160,
+          "y": 385,
+          "scale": 1.344,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 1177188085
+          }
+        },
+        {
+          "id": "lib-pagoda-t5l18g",
+          "actorId": "history-japan-a2",
+          "assetId": "lib-pagoda-t5l18g",
+          "x": 480,
+          "y": 395,
+          "scale": 1.344,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 1521042181
+          }
+        },
+        {
+          "id": "lib-hall-1h0na2m",
+          "actorId": "history-japan-a3",
+          "assetId": "lib-hall-1h0na2m",
+          "x": 800,
+          "y": 385,
+          "scale": 1.344,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 1891435501
+          }
+        },
+        {
+          "id": "lib-table-1f3j78g",
+          "actorId": "history-japan-a4",
+          "assetId": "lib-table-1f3j78g",
+          "x": 183.75,
+          "y": 446,
+          "scale": 0.3843886309256777,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "lib-vessel-pxtnhk",
+          "actorId": "history-japan-a5",
+          "assetId": "lib-vessel-pxtnhk",
+          "x": 381.25,
+          "y": 459,
+          "scale": 0.4372837377199903,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "lib-basket-1v5htbk",
+          "actorId": "history-japan-a6",
+          "assetId": "lib-basket-1v5htbk",
+          "x": 578.75,
+          "y": 446,
+          "scale": 0.41922909693792465,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "lib-basket-1v5htbk",
+          "actorId": "history-japan-a7",
+          "assetId": "lib-basket-1v5htbk",
+          "x": 776.25,
+          "y": 459,
+          "scale": 0.45889393183868377,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "lib-japan-person-agricultor",
+          "actorId": "history-japan-a8",
+          "assetId": "lib-japan-person-agricultor",
+          "x": 130,
+          "y": 478,
+          "scale": 0.6940979824285023,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "motionPhase": 143,
+            "motionClip": "walk"
+          },
+          "actions": [
+            {
+              "type": "move",
+              "start": 0,
+              "length": 4,
+              "x": 190,
+              "y": 478
+            }
+          ]
+        },
+        {
+          "id": "lib-japan-person-artesano",
+          "actorId": "history-japan-a9",
+          "assetId": "lib-japan-person-artesano",
+          "x": 270,
+          "y": 499,
+          "scale": 0.7108382523874752,
+          "animation": "idle",
+          "flip": true,
+          "parameters": {
+            "motionPhase": 306,
+            "motionClip": "still"
+          }
+        },
+        {
+          "id": "lib-japan-person-artesano",
+          "actorId": "history-japan-a10",
+          "assetId": "lib-japan-person-artesano",
+          "x": 410,
+          "y": 478,
+          "scale": 0.6718618187354878,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "motionPhase": 305,
+            "motionClip": "still"
+          }
+        },
+        {
+          "id": "lib-japan-person-agricultor",
+          "actorId": "history-japan-a11",
+          "assetId": "lib-japan-person-agricultor",
+          "x": 550,
+          "y": 499,
+          "scale": 0.7406669755931943,
+          "animation": "idle",
+          "flip": true,
+          "parameters": {
+            "motionPhase": 349,
+            "motionClip": "walk"
+          },
+          "actions": [
+            {
+              "type": "move",
+              "start": 0,
+              "length": 4,
+              "x": 490,
+              "y": 499
+            }
+          ]
+        },
+        {
+          "id": "lib-japan-person-viajero",
+          "actorId": "history-japan-a12",
+          "assetId": "lib-japan-person-viajero",
+          "x": 690,
+          "y": 478,
+          "scale": 0.6302814363618381,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "motionPhase": 50,
+            "motionClip": "still"
+          }
+        },
+        {
+          "id": "lib-japan-person-agricultor",
+          "actorId": "history-japan-a13",
+          "assetId": "lib-japan-person-agricultor",
+          "x": 830,
+          "y": 499,
+          "scale": 0.7431502479943446,
+          "animation": "idle",
+          "flip": true,
+          "parameters": {
+            "motionPhase": 242,
+            "motionClip": "still"
+          }
+        }
+      ],
+      "typography": [
+        {
+          "id": "history-title",
+          "type": "label",
+          "text": "Japón histórico · Mercado y oficios",
+          "space": "screen",
+          "x": 480,
+          "y": 34,
+          "dx": 0,
+          "dy": -80,
+          "size": 21,
+          "rotation": 0,
+          "color": "#f3ead5",
+          "background": "#24383b",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 4,
+          "fade": 0
+        },
+        {
+          "id": "history-disclaimer",
+          "type": "label",
+          "text": "Ilustración estilizada · no reconstrucción arqueológica",
+          "space": "screen",
+          "x": 480,
+          "y": 524,
+          "dx": 0,
+          "dy": -80,
+          "size": 11,
+          "rotation": 0,
+          "color": "#f3ead5",
+          "background": "#24383b",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 4,
+          "fade": 0
+        }
+      ],
+      "academic": {
+        "discipline": "history",
+        "mode": "illustration",
+        "objective": "Mostrar una composición didáctica de arquitectura, habitantes y cultura material.",
+        "provenance": "Composición generada a partir de recursos vectoriales de Open Draw Vault.",
+        "topic": "Japón histórico · Mercado y oficios",
+        "limits": "Escena sintética inspirada en un contexto cultural amplio. No corresponde a un lugar, una fecha, una población ni una reconstrucción arqueológica documentada. Vestimenta, arquitectura y proporciones son aproximaciones gráficas.",
+        "sources": [
+          {
+            "kind": "synthetic",
+            "title": "Recursos culturales originales de Open Draw Vault"
+          }
+        ]
+      },
+      "atmosphere": false,
+      "lighting": 0
+    },
+    {
+      "sceneId": "history-china",
+      "narration": "",
+      "name": "China histórica · Barrio habitado",
+      "duration": 4,
+      "background": "rice-terraces",
+      "animals": [
+        {
+          "id": "lib-hall-1jhnl20",
+          "actorId": "history-china-a1",
+          "assetId": "lib-hall-1jhnl20",
+          "x": 160,
+          "y": 385,
+          "scale": 1.344,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 1604688585
+          }
+        },
+        {
+          "id": "lib-pagoda-iet186",
+          "actorId": "history-china-a2",
+          "assetId": "lib-pagoda-iet186",
+          "x": 480,
+          "y": 395,
+          "scale": 1.344,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 422311840
+          }
+        },
+        {
+          "id": "lib-hall-1jhnl20",
+          "actorId": "history-china-a3",
+          "assetId": "lib-hall-1jhnl20",
+          "x": 800,
+          "y": 385,
+          "scale": 1.344,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 379357947
+          }
+        },
+        {
+          "id": "lib-book-4v20wp",
+          "actorId": "history-china-a4",
+          "assetId": "lib-book-4v20wp",
+          "x": 183.75,
+          "y": 446,
+          "scale": 0.38458309217356146,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "lib-vessel-zopuhd",
+          "actorId": "history-china-a5",
+          "assetId": "lib-vessel-zopuhd",
+          "x": 381.25,
+          "y": 459,
+          "scale": 0.4612380412593484,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "lib-cabinet-1880rz8",
+          "actorId": "history-china-a6",
+          "assetId": "lib-cabinet-1880rz8",
+          "x": 578.75,
+          "y": 446,
+          "scale": 0.46265712251886726,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "lib-vessel-zopuhd",
+          "actorId": "history-china-a7",
+          "assetId": "lib-vessel-zopuhd",
+          "x": 776.25,
+          "y": 459,
+          "scale": 0.4415094152512029,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "lib-china-person-mercader",
+          "actorId": "history-china-a8",
+          "assetId": "lib-china-person-mercader",
+          "x": 130,
+          "y": 478,
+          "scale": 0.6548321237554774,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "motionPhase": 64,
+            "motionClip": "walk"
+          },
+          "actions": [
+            {
+              "type": "move",
+              "start": 0,
+              "length": 4,
+              "x": 190,
+              "y": 478
+            }
+          ]
+        },
+        {
+          "id": "lib-china-person-artesano",
+          "actorId": "history-china-a9",
+          "assetId": "lib-china-person-artesano",
+          "x": 270,
+          "y": 499,
+          "scale": 0.6633409255533479,
+          "animation": "idle",
+          "flip": true,
+          "parameters": {
+            "motionPhase": 220,
+            "motionClip": "still"
+          }
+        },
+        {
+          "id": "lib-china-person-mercader",
+          "actorId": "history-china-a10",
+          "assetId": "lib-china-person-mercader",
+          "x": 410,
+          "y": 478,
+          "scale": 0.7246414730208925,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "motionPhase": 70,
+            "motionClip": "still"
+          }
+        },
+        {
+          "id": "lib-china-person-dignatario",
+          "actorId": "history-china-a11",
+          "assetId": "lib-china-person-dignatario",
+          "x": 550,
+          "y": 499,
+          "scale": 0.6319755440577864,
+          "animation": "idle",
+          "flip": true,
+          "parameters": {
+            "motionPhase": 326,
+            "motionClip": "walk"
+          },
+          "actions": [
+            {
+              "type": "move",
+              "start": 0,
+              "length": 4,
+              "x": 490,
+              "y": 499
+            }
+          ]
+        },
+        {
+          "id": "lib-china-person-agricultor",
+          "actorId": "history-china-a12",
+          "assetId": "lib-china-person-agricultor",
+          "x": 690,
+          "y": 478,
+          "scale": 0.6236446051974781,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "motionPhase": 36,
+            "motionClip": "still"
+          }
+        },
+        {
+          "id": "lib-china-person-viajero",
+          "actorId": "history-china-a13",
+          "assetId": "lib-china-person-viajero",
+          "x": 830,
+          "y": 499,
+          "scale": 0.7207314972183667,
+          "animation": "idle",
+          "flip": true,
+          "parameters": {
+            "motionPhase": 354,
+            "motionClip": "still"
+          }
+        }
+      ],
+      "typography": [
+        {
+          "id": "history-title",
+          "type": "label",
+          "text": "China histórica · Barrio habitado",
+          "space": "screen",
+          "x": 480,
+          "y": 34,
+          "dx": 0,
+          "dy": -80,
+          "size": 21,
+          "rotation": 0,
+          "color": "#f3ead5",
+          "background": "#24383b",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 4,
+          "fade": 0
+        },
+        {
+          "id": "history-disclaimer",
+          "type": "label",
+          "text": "Ilustración estilizada · no reconstrucción arqueológica",
+          "space": "screen",
+          "x": 480,
+          "y": 524,
+          "dx": 0,
+          "dy": -80,
+          "size": 11,
+          "rotation": 0,
+          "color": "#f3ead5",
+          "background": "#24383b",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 4,
+          "fade": 0
+        }
+      ],
+      "academic": {
+        "discipline": "history",
+        "mode": "illustration",
+        "objective": "Mostrar una composición didáctica de arquitectura, habitantes y cultura material.",
+        "provenance": "Composición generada a partir de recursos vectoriales de Open Draw Vault.",
+        "topic": "China histórica · Barrio habitado",
+        "limits": "Escena sintética inspirada en un contexto cultural amplio. No corresponde a un lugar, una fecha, una población ni una reconstrucción arqueológica documentada. Vestimenta, arquitectura y proporciones son aproximaciones gráficas.",
+        "sources": [
+          {
+            "kind": "synthetic",
+            "title": "Recursos culturales originales de Open Draw Vault"
+          }
+        ]
+      },
+      "atmosphere": false,
+      "lighting": 0
+    },
+    {
+      "sceneId": "history-andes",
+      "narration": "",
+      "name": "Andes prehispánicos · Plaza ceremonial",
+      "duration": 4,
+      "background": "alpine",
+      "animals": [
+        {
+          "id": "lib-hall-4f0u0g",
+          "actorId": "history-andes-a1",
+          "assetId": "lib-hall-4f0u0g",
+          "x": 160,
+          "y": 385,
+          "scale": 1.344,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 515245860
+          }
+        },
+        {
+          "id": "lib-terrace-tf73vu",
+          "actorId": "history-andes-a2",
+          "assetId": "lib-terrace-tf73vu",
+          "x": 480,
+          "y": 395,
+          "scale": 1.5456,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 174842127
+          }
+        },
+        {
+          "id": "lib-hall-4f0u0g",
+          "actorId": "history-andes-a3",
+          "assetId": "lib-hall-4f0u0g",
+          "x": 800,
+          "y": 385,
+          "scale": 1.344,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 606403924
+          }
+        },
+        {
+          "id": "lib-vessel-bowua2",
+          "actorId": "history-andes-a4",
+          "assetId": "lib-vessel-bowua2",
+          "x": 183.75,
+          "y": 446,
+          "scale": 0.4197063249256462,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "lib-root-gfmkvg",
+          "actorId": "history-andes-a5",
+          "assetId": "lib-root-gfmkvg",
+          "x": 381.25,
+          "y": 459,
+          "scale": 0.4084867127193138,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "lib-bag-6h9uyf",
+          "actorId": "history-andes-a6",
+          "assetId": "lib-bag-6h9uyf",
+          "x": 578.75,
+          "y": 446,
+          "scale": 0.4462463110405952,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "lib-vessel-bowua2",
+          "actorId": "history-andes-a7",
+          "assetId": "lib-vessel-bowua2",
+          "x": 776.25,
+          "y": 459,
+          "scale": 0.3851618611905724,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "lib-andes-person-viajero",
+          "actorId": "history-andes-a8",
+          "assetId": "lib-andes-person-viajero",
+          "x": 130,
+          "y": 478,
+          "scale": 0.6034091387176886,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "motionPhase": 326,
+            "motionClip": "walk"
+          },
+          "actions": [
+            {
+              "type": "move",
+              "start": 0,
+              "length": 4,
+              "x": 190,
+              "y": 478
+            }
+          ]
+        },
+        {
+          "id": "lib-andes-person-mercader",
+          "actorId": "history-andes-a9",
+          "assetId": "lib-andes-person-mercader",
+          "x": 270,
+          "y": 499,
+          "scale": 0.6693280741455965,
+          "animation": "idle",
+          "flip": true,
+          "parameters": {
+            "motionPhase": 208,
+            "motionClip": "still"
+          }
+        },
+        {
+          "id": "lib-andes-person-viajero",
+          "actorId": "history-andes-a10",
+          "assetId": "lib-andes-person-viajero",
+          "x": 410,
+          "y": 478,
+          "scale": 0.7161122666671872,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "motionPhase": 7,
+            "motionClip": "still"
+          }
+        },
+        {
+          "id": "lib-andes-person-artesano",
+          "actorId": "history-andes-a11",
+          "assetId": "lib-andes-person-artesano",
+          "x": 550,
+          "y": 499,
+          "scale": 0.7417318723280913,
+          "animation": "idle",
+          "flip": true,
+          "parameters": {
+            "motionPhase": 74,
+            "motionClip": "walk"
+          },
+          "actions": [
+            {
+              "type": "move",
+              "start": 0,
+              "length": 4,
+              "x": 490,
+              "y": 499
+            }
+          ]
+        },
+        {
+          "id": "lib-andes-person-agricultor",
+          "actorId": "history-andes-a12",
+          "assetId": "lib-andes-person-agricultor",
+          "x": 690,
+          "y": 478,
+          "scale": 0.6137195050134323,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "motionPhase": 19,
+            "motionClip": "still"
+          }
+        },
+        {
+          "id": "lib-andes-person-dignatario",
+          "actorId": "history-andes-a13",
+          "assetId": "lib-andes-person-dignatario",
+          "x": 830,
+          "y": 499,
+          "scale": 0.6758176708244719,
+          "animation": "idle",
+          "flip": true,
+          "parameters": {
+            "motionPhase": 307,
+            "motionClip": "still"
+          }
+        }
+      ],
+      "typography": [
+        {
+          "id": "history-title",
+          "type": "label",
+          "text": "Andes prehispánicos · Plaza ceremonial",
+          "space": "screen",
+          "x": 480,
+          "y": 34,
+          "dx": 0,
+          "dy": -80,
+          "size": 21,
+          "rotation": 0,
+          "color": "#f3ead5",
+          "background": "#24383b",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 4,
+          "fade": 0
+        },
+        {
+          "id": "history-disclaimer",
+          "type": "label",
+          "text": "Ilustración estilizada · no reconstrucción arqueológica",
+          "space": "screen",
+          "x": 480,
+          "y": 524,
+          "dx": 0,
+          "dy": -80,
+          "size": 11,
+          "rotation": 0,
+          "color": "#f3ead5",
+          "background": "#24383b",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 4,
+          "fade": 0
+        }
+      ],
+      "academic": {
+        "discipline": "history",
+        "mode": "illustration",
+        "objective": "Mostrar una composición didáctica de arquitectura, habitantes y cultura material.",
+        "provenance": "Composición generada a partir de recursos vectoriales de Open Draw Vault.",
+        "topic": "Andes prehispánicos · Plaza ceremonial",
+        "limits": "Escena sintética inspirada en un contexto cultural amplio. No corresponde a un lugar, una fecha, una población ni una reconstrucción arqueológica documentada. Vestimenta, arquitectura y proporciones son aproximaciones gráficas.",
+        "sources": [
+          {
+            "kind": "synthetic",
+            "title": "Recursos culturales originales de Open Draw Vault"
+          }
+        ]
+      },
+      "atmosphere": false,
+      "lighting": 0
+    },
+    {
+      "sceneId": "history-mesopotamia",
+      "narration": "",
+      "name": "Mesopotamia antigua · Mercado y oficios",
+      "duration": 4,
+      "background": "oasis",
+      "animals": [
+        {
+          "id": "lib-hall-1f508wk",
+          "actorId": "history-mesopotamia-a1",
+          "assetId": "lib-hall-1f508wk",
+          "x": 160,
+          "y": 385,
+          "scale": 1.344,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 1816592774
+          }
+        },
+        {
+          "id": "lib-terrace-257w9c",
+          "actorId": "history-mesopotamia-a2",
+          "assetId": "lib-terrace-257w9c",
+          "x": 480,
+          "y": 395,
+          "scale": 1.344,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 914548612
+          }
+        },
+        {
+          "id": "lib-hall-1f508wk",
+          "actorId": "history-mesopotamia-a3",
+          "assetId": "lib-hall-1f508wk",
+          "x": 800,
+          "y": 385,
+          "scale": 1.344,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 1420366563
+          }
+        },
+        {
+          "id": "lib-vessel-2buzjm",
+          "actorId": "history-mesopotamia-a4",
+          "assetId": "lib-vessel-2buzjm",
+          "x": 183.75,
+          "y": 446,
+          "scale": 0.4689850486535579,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "lib-bench-121xivt",
+          "actorId": "history-mesopotamia-a5",
+          "assetId": "lib-bench-121xivt",
+          "x": 381.25,
+          "y": 459,
+          "scale": 0.45862057455349714,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "lib-basket-t4f1pk",
+          "actorId": "history-mesopotamia-a6",
+          "assetId": "lib-basket-t4f1pk",
+          "x": 578.75,
+          "y": 446,
+          "scale": 0.4676674742437899,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "lib-basket-t4f1pk",
+          "actorId": "history-mesopotamia-a7",
+          "assetId": "lib-basket-t4f1pk",
+          "x": 776.25,
+          "y": 459,
+          "scale": 0.44159562831744553,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "lib-mesopotamia-person-viajero",
+          "actorId": "history-mesopotamia-a8",
+          "assetId": "lib-mesopotamia-person-viajero",
+          "x": 130,
+          "y": 478,
+          "scale": 0.7295999290421604,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "motionPhase": 204,
+            "motionClip": "walk"
+          },
+          "actions": [
+            {
+              "type": "move",
+              "start": 0,
+              "length": 4,
+              "x": 190,
+              "y": 478
+            }
+          ]
+        },
+        {
+          "id": "lib-mesopotamia-person-dignatario",
+          "actorId": "history-mesopotamia-a9",
+          "assetId": "lib-mesopotamia-person-dignatario",
+          "x": 270,
+          "y": 499,
+          "scale": 0.6053479402209632,
+          "animation": "idle",
+          "flip": true,
+          "parameters": {
+            "motionPhase": 74,
+            "motionClip": "still"
+          }
+        },
+        {
+          "id": "lib-mesopotamia-person-dignatario",
+          "actorId": "history-mesopotamia-a10",
+          "assetId": "lib-mesopotamia-person-dignatario",
+          "x": 410,
+          "y": 478,
+          "scale": 0.6873943992890418,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "motionPhase": 179,
+            "motionClip": "still"
+          }
+        },
+        {
+          "id": "lib-mesopotamia-person-dignatario",
+          "actorId": "history-mesopotamia-a11",
+          "assetId": "lib-mesopotamia-person-dignatario",
+          "x": 550,
+          "y": 499,
+          "scale": 0.7404980645980686,
+          "animation": "idle",
+          "flip": true,
+          "parameters": {
+            "motionPhase": 259,
+            "motionClip": "walk"
+          },
+          "actions": [
+            {
+              "type": "move",
+              "start": 0,
+              "length": 4,
+              "x": 490,
+              "y": 499
+            }
+          ]
+        },
+        {
+          "id": "lib-mesopotamia-person-dignatario",
+          "actorId": "history-mesopotamia-a12",
+          "assetId": "lib-mesopotamia-person-dignatario",
+          "x": 690,
+          "y": 478,
+          "scale": 0.6698131504585035,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "motionPhase": 106,
+            "motionClip": "still"
+          }
+        },
+        {
+          "id": "lib-mesopotamia-person-agricultor",
+          "actorId": "history-mesopotamia-a13",
+          "assetId": "lib-mesopotamia-person-agricultor",
+          "x": 830,
+          "y": 499,
+          "scale": 0.7190227973624133,
+          "animation": "idle",
+          "flip": true,
+          "parameters": {
+            "motionPhase": 291,
+            "motionClip": "still"
+          }
+        }
+      ],
+      "typography": [
+        {
+          "id": "history-title",
+          "type": "label",
+          "text": "Mesopotamia antigua · Mercado y oficios",
+          "space": "screen",
+          "x": 480,
+          "y": 34,
+          "dx": 0,
+          "dy": -80,
+          "size": 21,
+          "rotation": 0,
+          "color": "#f3ead5",
+          "background": "#24383b",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 4,
+          "fade": 0
+        },
+        {
+          "id": "history-disclaimer",
+          "type": "label",
+          "text": "Ilustración estilizada · no reconstrucción arqueológica",
+          "space": "screen",
+          "x": 480,
+          "y": 524,
+          "dx": 0,
+          "dy": -80,
+          "size": 11,
+          "rotation": 0,
+          "color": "#f3ead5",
+          "background": "#24383b",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 4,
+          "fade": 0
+        }
+      ],
+      "academic": {
+        "discipline": "history",
+        "mode": "illustration",
+        "objective": "Mostrar una composición didáctica de arquitectura, habitantes y cultura material.",
+        "provenance": "Composición generada a partir de recursos vectoriales de Open Draw Vault.",
+        "topic": "Mesopotamia antigua · Mercado y oficios",
+        "limits": "Escena sintética inspirada en un contexto cultural amplio. No corresponde a un lugar, una fecha, una población ni una reconstrucción arqueológica documentada. Vestimenta, arquitectura y proporciones son aproximaciones gráficas.",
+        "sources": [
+          {
+            "kind": "synthetic",
+            "title": "Recursos culturales originales de Open Draw Vault"
+          }
+        ]
+      },
+      "atmosphere": false,
+      "lighting": 0
+    },
+    {
+      "sceneId": "history-greece",
+      "narration": "",
+      "name": "Grecia antigua · Barrio habitado",
+      "duration": 4,
+      "background": "culture-rome",
+      "animals": [
+        {
+          "id": "history-greece-house",
+          "actorId": "history-greece-a1",
+          "assetId": "history-greece-house",
+          "x": 160,
+          "y": 385,
+          "scale": 1.344,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 231146701
+          }
+        },
+        {
+          "id": "history-greece-stoa",
+          "actorId": "history-greece-a2",
+          "assetId": "history-greece-stoa",
+          "x": 480,
+          "y": 395,
+          "scale": 1.344,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 820448207
+          }
+        },
+        {
+          "id": "history-greece-house",
+          "actorId": "history-greece-a3",
+          "assetId": "history-greece-house",
+          "x": 800,
+          "y": 385,
+          "scale": 1.344,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "seed": 1291087587
+          }
+        },
+        {
+          "id": "history-greece-lyre",
+          "actorId": "history-greece-a4",
+          "assetId": "history-greece-lyre",
+          "x": 183.75,
+          "y": 446,
+          "scale": 0.4139135276619345,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "history-greece-amphora",
+          "actorId": "history-greece-a5",
+          "assetId": "history-greece-amphora",
+          "x": 381.25,
+          "y": 459,
+          "scale": 0.47912052946165207,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "history-greece-lyre",
+          "actorId": "history-greece-a6",
+          "assetId": "history-greece-lyre",
+          "x": 578.75,
+          "y": 446,
+          "scale": 0.43689283586107197,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "history-greece-amphora",
+          "actorId": "history-greece-a7",
+          "assetId": "history-greece-amphora",
+          "x": 776.25,
+          "y": 459,
+          "scale": 0.39995877085719256,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "history-greece-citizen",
+          "actorId": "history-greece-a8",
+          "assetId": "history-greece-citizen",
+          "x": 130,
+          "y": 478,
+          "scale": 0.7390356781426817,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "motionPhase": 137,
+            "motionClip": "walk"
+          },
+          "actions": [
+            {
+              "type": "move",
+              "start": 0,
+              "length": 4,
+              "x": 190,
+              "y": 478
+            }
+          ]
+        },
+        {
+          "id": "history-greece-citizen",
+          "actorId": "history-greece-a9",
+          "assetId": "history-greece-citizen",
+          "x": 270,
+          "y": 499,
+          "scale": 0.7379240357782691,
+          "animation": "idle",
+          "flip": true,
+          "parameters": {
+            "motionPhase": 269,
+            "motionClip": "still"
+          }
+        },
+        {
+          "id": "history-greece-merchant",
+          "actorId": "history-greece-a10",
+          "assetId": "history-greece-merchant",
+          "x": 410,
+          "y": 478,
+          "scale": 0.7284372397349216,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "motionPhase": 350,
+            "motionClip": "still"
+          }
+        },
+        {
+          "id": "history-greece-artisan",
+          "actorId": "history-greece-a11",
+          "assetId": "history-greece-artisan",
+          "x": 550,
+          "y": 499,
+          "scale": 0.6454507870366797,
+          "animation": "idle",
+          "flip": true,
+          "parameters": {
+            "motionPhase": 197,
+            "motionClip": "walk"
+          },
+          "actions": [
+            {
+              "type": "move",
+              "start": 0,
+              "length": 4,
+              "x": 490,
+              "y": 499
+            }
+          ]
+        },
+        {
+          "id": "history-greece-citizen",
+          "actorId": "history-greece-a12",
+          "assetId": "history-greece-citizen",
+          "x": 690,
+          "y": 478,
+          "scale": 0.6269763512536883,
+          "animation": "idle",
+          "flip": false,
+          "parameters": {
+            "motionPhase": 293,
+            "motionClip": "still"
+          }
+        },
+        {
+          "id": "history-greece-citizen",
+          "actorId": "history-greece-a13",
+          "assetId": "history-greece-citizen",
+          "x": 830,
+          "y": 499,
+          "scale": 0.6078137042582966,
+          "animation": "idle",
+          "flip": true,
+          "parameters": {
+            "motionPhase": 280,
+            "motionClip": "still"
+          }
+        }
+      ],
+      "typography": [
+        {
+          "id": "history-title",
+          "type": "label",
+          "text": "Grecia antigua · Barrio habitado",
+          "space": "screen",
+          "x": 480,
+          "y": 34,
+          "dx": 0,
+          "dy": -80,
+          "size": 21,
+          "rotation": 0,
+          "color": "#f3ead5",
+          "background": "#24383b",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 4,
+          "fade": 0
+        },
+        {
+          "id": "history-disclaimer",
+          "type": "label",
+          "text": "Ilustración estilizada · no reconstrucción arqueológica",
+          "space": "screen",
+          "x": 480,
+          "y": 524,
+          "dx": 0,
+          "dy": -80,
+          "size": 11,
+          "rotation": 0,
+          "color": "#f3ead5",
+          "background": "#24383b",
+          "family": "sans-serif",
+          "align": "middle",
+          "bold": true,
+          "start": 0,
+          "length": 4,
+          "fade": 0
+        }
+      ],
+      "academic": {
+        "discipline": "history",
+        "mode": "illustration",
+        "objective": "Mostrar una composición didáctica de arquitectura, habitantes y cultura material.",
+        "provenance": "Composición generada a partir de recursos vectoriales de Open Draw Vault.",
+        "topic": "Grecia antigua · Barrio habitado",
+        "limits": "Escena sintética inspirada en un contexto cultural amplio. No corresponde a un lugar, una fecha, una población ni una reconstrucción arqueológica documentada. Vestimenta, arquitectura y proporciones son aproximaciones gráficas.",
+        "sources": [
+          {
+            "kind": "synthetic",
+            "title": "Recursos culturales originales de Open Draw Vault"
+          }
+        ]
+      },
+      "atmosphere": false,
+      "lighting": 0
+    }
+  ]
+}

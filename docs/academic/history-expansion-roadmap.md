@@ -1,0 +1,24 @@
+# History Expansion — extended roadmap (16 builds)
+
+The four original versions remain in place. Twelve incremental minor-release patches expand the phase without renumbering Geopolitics (v0.60+) or other disciplines. The global plan changes from 60 to 72 stages; at v0.57.0, 22 are complete, including 2 of 16 History stages. Physics v0.50–0.51 remains deferred. All future stages are proposals, not implemented functionality.
+
+| Version | Name | Deliverable / acceptance criterion |
+|---|---|---|
+| 0.56.0 | Historical Atlas | Done: schematic maps, dated territories, cities, routes, chronology. |
+| 0.57.0 | Ancient & Medieval Worlds | Done: 9 contexts, 3 layouts, editable generated layers, Greek assets. |
+| 0.57.1 | Historical Architecture | New culturally distinct buildings, modular materials, streets and monuments; isolated asset and render tests. |
+| 0.57.2 | Civilizations & Periods | Explicit period/region tags, compatibility warnings, era-specific packs; source metadata per profile. |
+| 0.57.3 | Daily Life & Social Structures | Occupations, homes, workshops, markets, schools and social roles; editable scene presets. |
+| 0.57.4 | Clothing, Objects & Technology | Dated costume/equipment families, tools, writing, transportation; compatible attachments. |
+| 0.57.5 | Ancient & Medieval City Builder | Districts, gates, water, farms, roads; layered layouts, reproducible seed and editable actors. |
+| 0.58.0 | Modern & Industrial Worlds | Factories, rail, urbanization and modern scenes. |
+| 0.58.1 | Trade & Migration | Networks, goods, flows, routes and uncertainty; dated quantities only with declared sources. |
+| 0.58.2 | Historical Institutions | Governance, religion, education and economies; institutional diagrams without flattening cultural diversity. |
+| 0.58.3 | Historical Conflict & Consequences | High-level historical campaign maps, diplomatic changes, displacement and civilian impacts; non-operational visual history. |
+| 0.59.0 | Historical Evolution | Multi-period scenes, dated transitions and before/after comparison. |
+| 0.59.1 | Geographic Atlas Import | Import licensed GeoJSON, coordinate projection and simplification; source/license preserved. |
+| 0.59.2 | Temporal Territory Engine | Dated polygon versions, disputed boundaries and uncertainty; no invented interpolation of political control. |
+| 0.59.3 | Historical Evidence & Documentary Sources | Claim-level citations, dates, uncertainty and contradictions; prevent illustrations from appearing as evidence. |
+| 0.59.4 | Documentary Scene Pipeline | Structured scene input, shot sequence, chapter titles, subtitles, audio hooks and MP4; integration contract for external research engines. |
+
+Exit criteria: reproducible scenes; author can edit actors and temporal states; source and license attribution; distinction between sourced reconstructions and synthetic illustration; documented assumptions; tests and representative MP4 export. YouTube workflow requires human factual review. No automatic acquisition or publication is implied.

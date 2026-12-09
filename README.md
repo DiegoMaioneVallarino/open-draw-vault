@@ -617,3 +617,7 @@ Six modes: schematic stellar sequences, synthetic H–R diagram with calculated 
 ## v0.56.0 — Historical Atlas
 
 Dated schematic regions, territorial ownership changes, cities, route reveal, BCE/CE chronology and event labels. Scene-local JSON editing and chronological Data Core export. The bundled demonstration is fictional; historical reconstructions require author-provided provenance. See `docs/academic/historical-atlas.md`.
+
+## v0.57.0 — Ancient & Medieval Worlds
+
+Nine cultural contexts (eight reused plus a new nine-asset Greek pack), three seeded composition layouts, preview and non-destructive insertion of ordinary editable actor layers, pedestrian motion, and nine illustrative demo scenes. See [scene composer](docs/academic/ancient-medieval-worlds.md) and [extended History roadmap](docs/academic/history-expansion-roadmap.md). The roadmap now has 16 History builds, 72 global stages, without renumbering the other disciplines.
