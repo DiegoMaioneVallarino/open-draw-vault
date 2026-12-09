@@ -662,3 +662,7 @@ Three fictional settlement states with shared geography, persistent building IDs
 ### v0.59.1 — Geographic Atlas Import
 
 GeoJSON WGS84 import, six geometry types, three projections, Natural Earth low-resolution example, source/license metadata and Data Core inventory. See docs/academic/geographic-atlas.md.
+
+### v0.59.2 — Temporal Territory Engine
+
+Dated WGS84 polygon versions, explicit uncertainty, stable framing, comparisons and Data Core. See `docs/academic/temporal-territory.md`.

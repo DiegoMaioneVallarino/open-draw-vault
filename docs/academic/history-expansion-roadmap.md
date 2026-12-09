@@ -1,6 +1,6 @@
 # History Expansion — extended roadmap (16 builds)
 
-The four original versions remain in place. Twelve incremental minor-release patches expand the phase without renumbering Geopolitics (v0.60+) or other disciplines. The global plan changes from 60 to 72 stages; at v0.59.1, 33 are complete, including 13 of 16 History stages. Physics v0.50–0.51 remains deferred. All future stages are proposals, not implemented functionality.
+The four original versions remain in place. Twelve incremental minor-release patches expand the phase without renumbering Geopolitics (v0.60+) or other disciplines. The global plan changes from 60 to 72 stages; at v0.59.2, 34 are complete, including 14 of 16 History stages. Physics v0.50–0.51 remains deferred. All future stages are proposals, not implemented functionality.
 
 | Version | Name | Deliverable / acceptance criterion |
 |---|---|---|
@@ -17,7 +17,7 @@ The four original versions remain in place. Twelve incremental minor-release pat
 | 0.58.3 | Historical Conflict & Consequences | Done: retrospective schematic region administration and civilian condition states, dated agreements, displacement episodes with unknown counts preserved, aid and explicit recovery, provenance, layer filters, Data Core and three fictional scenes. No combat simulation. |
 | 0.59.0 | Historical Evolution | Done: three synthetic dated snapshots, shared settlement and surviving building identities, separate terrain worlds, two perspectives, industrial variants, side-by-side comparison, JSON diff and dissolves. |
 | 0.59.1 | Geographic Atlas Import | Done: bounded GeoJSON import, three projections, source/license metadata, Natural Earth example and Data Core inventory. Topology-preserving simplification deferred. |
-| 0.59.2 | Temporal Territory Engine | Dated polygon versions, disputed boundaries and uncertainty; no invented interpolation of political control. |
+| 0.59.2 | Temporal Territory Engine | Done: dated WGS84 polygon versions, explicit disputed/unknown/absent states and record gaps, fixed framing, three projections, comparison reports and Data Core provenance. No interpolation or topology reconciliation. |
 | 0.59.3 | Historical Evidence & Documentary Sources | Claim-level citations, dates, uncertainty and contradictions; prevent illustrations from appearing as evidence. |
 | 0.59.4 | Documentary Scene Pipeline | Structured scene input, shot sequence, chapter titles, subtitles, audio hooks and MP4; integration contract for external research engines. |
 

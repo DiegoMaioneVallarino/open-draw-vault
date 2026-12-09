@@ -1,0 +1,1449 @@
+{
+  "version": 2,
+  "title": "Territorios a través del tiempo",
+  "scenes": [
+    {
+      "sceneId": "territory-start",
+      "narration": "",
+      "name": "Administración inicial y disputa",
+      "duration": 4,
+      "background": "academic-studio",
+      "animals": [],
+      "territoryViews": [
+        {
+          "id": "territory",
+          "title": "Administración inicial y disputa",
+          "width": 930,
+          "height": 510,
+          "x": 15,
+          "y": 15,
+          "start": 0,
+          "length": 4,
+          "projection": "equirectangular",
+          "model": {
+            "kind": "synthetic",
+            "source": "Ejemplo ficticio original · coordenadas y fechas inventadas.",
+            "license": "Ejemplo original · uso con el proyecto",
+            "from": {
+              "year": 100,
+              "era": "CE"
+            },
+            "to": {
+              "year": 180,
+              "era": "CE"
+            },
+            "entities": [
+              {
+                "id": "west",
+                "name": "Liga oeste",
+                "color": "#ad8261"
+              },
+              {
+                "id": "east",
+                "name": "Consejo este",
+                "color": "#658f9c"
+              },
+              {
+                "id": "south",
+                "name": "Comunidad austral",
+                "color": "#749574"
+              }
+            ],
+            "regions": [
+              {
+                "id": "west",
+                "name": "Costa occidental"
+              },
+              {
+                "id": "valley",
+                "name": "Valle central"
+              },
+              {
+                "id": "east",
+                "name": "Altiplano oriental"
+              },
+              {
+                "id": "south",
+                "name": "Tierras australes"
+              },
+              {
+                "id": "island",
+                "name": "Isla exterior"
+              }
+            ],
+            "versions": [
+              {
+                "id": "e1",
+                "region": "east",
+                "from": {
+                  "year": 100,
+                  "era": "CE"
+                },
+                "to": null,
+                "status": "administered",
+                "owner": "east",
+                "claims": [],
+                "certainty": "synthetic",
+                "boundary": "specified",
+                "source": "Ejemplo ficticio original · coordenadas y fechas inventadas.",
+                "geometry": {
+                  "type": "Polygon",
+                  "coordinates": [
+                    [
+                      [
+                        1,
+                        43
+                      ],
+                      [
+                        10,
+                        41
+                      ],
+                      [
+                        12,
+                        35
+                      ],
+                      [
+                        5,
+                        33
+                      ],
+                      [
+                        0,
+                        38
+                      ],
+                      [
+                        1,
+                        43
+                      ]
+                    ]
+                  ]
+                }
+              },
+              {
+                "id": "i1",
+                "region": "island",
+                "from": {
+                  "year": 100,
+                  "era": "CE"
+                },
+                "to": {
+                  "year": 135,
+                  "era": "CE"
+                },
+                "status": "absent",
+                "owner": null,
+                "claims": [],
+                "certainty": "synthetic",
+                "boundary": "specified",
+                "source": "Ejemplo ficticio original · coordenadas y fechas inventadas.",
+                "geometry": null
+              },
+              {
+                "id": "s1",
+                "region": "south",
+                "from": {
+                  "year": 100,
+                  "era": "CE"
+                },
+                "to": {
+                  "year": 140,
+                  "era": "CE"
+                },
+                "status": "administered",
+                "owner": "south",
+                "claims": [],
+                "certainty": "synthetic",
+                "boundary": "specified",
+                "source": "Ejemplo ficticio original · coordenadas y fechas inventadas.",
+                "geometry": {
+                  "type": "Polygon",
+                  "coordinates": [
+                    [
+                      [
+                        -3,
+                        38
+                      ],
+                      [
+                        0,
+                        38
+                      ],
+                      [
+                        5,
+                        33
+                      ],
+                      [
+                        -8,
+                        34
+                      ],
+                      [
+                        -3,
+                        38
+                      ]
+                    ]
+                  ]
+                }
+              },
+              {
+                "id": "v1",
+                "region": "valley",
+                "from": {
+                  "year": 100,
+                  "era": "CE"
+                },
+                "to": {
+                  "year": 125,
+                  "era": "CE"
+                },
+                "status": "administered",
+                "owner": "west",
+                "claims": [],
+                "certainty": "synthetic",
+                "boundary": "specified",
+                "source": "Ejemplo ficticio original · coordenadas y fechas inventadas.",
+                "geometry": {
+                  "type": "Polygon",
+                  "coordinates": [
+                    [
+                      [
+                        -5,
+                        43
+                      ],
+                      [
+                        1,
+                        43
+                      ],
+                      [
+                        0,
+                        38
+                      ],
+                      [
+                        -3,
+                        38
+                      ],
+                      [
+                        -5,
+                        43
+                      ]
+                    ]
+                  ]
+                }
+              },
+              {
+                "id": "w1",
+                "region": "west",
+                "from": {
+                  "year": 100,
+                  "era": "CE"
+                },
+                "to": null,
+                "status": "administered",
+                "owner": "west",
+                "claims": [],
+                "certainty": "synthetic",
+                "boundary": "specified",
+                "source": "Ejemplo ficticio original · coordenadas y fechas inventadas.",
+                "geometry": {
+                  "type": "Polygon",
+                  "coordinates": [
+                    [
+                      [
+                        -12,
+                        42
+                      ],
+                      [
+                        -5,
+                        43
+                      ],
+                      [
+                        -3,
+                        38
+                      ],
+                      [
+                        -8,
+                        34
+                      ],
+                      [
+                        -13,
+                        36
+                      ],
+                      [
+                        -12,
+                        42
+                      ]
+                    ]
+                  ]
+                }
+              },
+              {
+                "id": "v2",
+                "region": "valley",
+                "from": {
+                  "year": 125,
+                  "era": "CE"
+                },
+                "to": {
+                  "year": 150,
+                  "era": "CE"
+                },
+                "status": "disputed",
+                "owner": null,
+                "claims": [
+                  "east",
+                  "west"
+                ],
+                "certainty": "synthetic",
+                "boundary": "approximate",
+                "source": "Ejemplo ficticio original · coordenadas y fechas inventadas.",
+                "geometry": {
+                  "type": "Polygon",
+                  "coordinates": [
+                    [
+                      [
+                        -5,
+                        43
+                      ],
+                      [
+                        1,
+                        43
+                      ],
+                      [
+                        0,
+                        38
+                      ],
+                      [
+                        -3,
+                        38
+                      ],
+                      [
+                        -5,
+                        43
+                      ]
+                    ]
+                  ]
+                }
+              },
+              {
+                "id": "s2",
+                "region": "south",
+                "from": {
+                  "year": 150,
+                  "era": "CE"
+                },
+                "to": null,
+                "status": "unknown",
+                "owner": null,
+                "claims": [],
+                "certainty": "synthetic",
+                "boundary": "approximate",
+                "source": "Ejemplo ficticio original · coordenadas y fechas inventadas.",
+                "geometry": {
+                  "type": "Polygon",
+                  "coordinates": [
+                    [
+                      [
+                        -3,
+                        38
+                      ],
+                      [
+                        -2,
+                        36
+                      ],
+                      [
+                        0,
+                        38
+                      ],
+                      [
+                        5,
+                        33
+                      ],
+                      [
+                        -8,
+                        34
+                      ],
+                      [
+                        -3,
+                        38
+                      ]
+                    ]
+                  ]
+                }
+              },
+              {
+                "id": "v3",
+                "region": "valley",
+                "from": {
+                  "year": 150,
+                  "era": "CE"
+                },
+                "to": null,
+                "status": "administered",
+                "owner": "east",
+                "claims": [],
+                "certainty": "synthetic",
+                "boundary": "specified",
+                "source": "Ejemplo ficticio original · coordenadas y fechas inventadas.",
+                "geometry": {
+                  "type": "Polygon",
+                  "coordinates": [
+                    [
+                      [
+                        -5,
+                        43
+                      ],
+                      [
+                        1,
+                        43
+                      ],
+                      [
+                        0,
+                        38
+                      ],
+                      [
+                        -2,
+                        36
+                      ],
+                      [
+                        -3,
+                        38
+                      ],
+                      [
+                        -5,
+                        43
+                      ]
+                    ]
+                  ]
+                }
+              },
+              {
+                "id": "i2",
+                "region": "island",
+                "from": {
+                  "year": 155,
+                  "era": "CE"
+                },
+                "to": null,
+                "status": "administered",
+                "owner": "south",
+                "claims": [],
+                "certainty": "synthetic",
+                "boundary": "specified",
+                "source": "Ejemplo ficticio original · coordenadas y fechas inventadas.",
+                "geometry": {
+                  "type": "Polygon",
+                  "coordinates": [
+                    [
+                      [
+                        8,
+                        30
+                      ],
+                      [
+                        11,
+                        30
+                      ],
+                      [
+                        12,
+                        28
+                      ],
+                      [
+                        9,
+                        27
+                      ],
+                      [
+                        8,
+                        30
+                      ]
+                    ]
+                  ]
+                }
+              }
+            ]
+          },
+          "from": {
+            "year": 100,
+            "era": "CE"
+          },
+          "to": {
+            "year": 130,
+            "era": "CE"
+          },
+          "highlight": "valley"
+        }
+      ],
+      "academic": {
+        "discipline": "history",
+        "mode": "illustration",
+        "objective": "Comparar versiones territoriales discretas y distinguir disputas de administración.",
+        "provenance": "Ejemplo ficticio original · coordenadas y fechas inventadas.",
+        "topic": "Administración inicial y disputa",
+        "limits": "Caso ficticio; no reconstruye fronteras reales, no interpola control ni resuelve superposiciones.",
+        "sources": [
+          {
+            "kind": "synthetic",
+            "title": "Ejemplo ficticio original · coordenadas y fechas inventadas."
+          }
+        ]
+      }
+    },
+    {
+      "sceneId": "territory-gap",
+      "narration": "",
+      "name": "Intervalos sin registro",
+      "duration": 4,
+      "background": "academic-studio",
+      "animals": [],
+      "territoryViews": [
+        {
+          "id": "territory",
+          "title": "Intervalos sin registro",
+          "width": 930,
+          "height": 510,
+          "x": 15,
+          "y": 15,
+          "start": 0,
+          "length": 4,
+          "projection": "equirectangular",
+          "model": {
+            "kind": "synthetic",
+            "source": "Ejemplo ficticio original · coordenadas y fechas inventadas.",
+            "license": "Ejemplo original · uso con el proyecto",
+            "from": {
+              "year": 100,
+              "era": "CE"
+            },
+            "to": {
+              "year": 180,
+              "era": "CE"
+            },
+            "entities": [
+              {
+                "id": "west",
+                "name": "Liga oeste",
+                "color": "#ad8261"
+              },
+              {
+                "id": "east",
+                "name": "Consejo este",
+                "color": "#658f9c"
+              },
+              {
+                "id": "south",
+                "name": "Comunidad austral",
+                "color": "#749574"
+              }
+            ],
+            "regions": [
+              {
+                "id": "west",
+                "name": "Costa occidental"
+              },
+              {
+                "id": "valley",
+                "name": "Valle central"
+              },
+              {
+                "id": "east",
+                "name": "Altiplano oriental"
+              },
+              {
+                "id": "south",
+                "name": "Tierras australes"
+              },
+              {
+                "id": "island",
+                "name": "Isla exterior"
+              }
+            ],
+            "versions": [
+              {
+                "id": "e1",
+                "region": "east",
+                "from": {
+                  "year": 100,
+                  "era": "CE"
+                },
+                "to": null,
+                "status": "administered",
+                "owner": "east",
+                "claims": [],
+                "certainty": "synthetic",
+                "boundary": "specified",
+                "source": "Ejemplo ficticio original · coordenadas y fechas inventadas.",
+                "geometry": {
+                  "type": "Polygon",
+                  "coordinates": [
+                    [
+                      [
+                        1,
+                        43
+                      ],
+                      [
+                        10,
+                        41
+                      ],
+                      [
+                        12,
+                        35
+                      ],
+                      [
+                        5,
+                        33
+                      ],
+                      [
+                        0,
+                        38
+                      ],
+                      [
+                        1,
+                        43
+                      ]
+                    ]
+                  ]
+                }
+              },
+              {
+                "id": "i1",
+                "region": "island",
+                "from": {
+                  "year": 100,
+                  "era": "CE"
+                },
+                "to": {
+                  "year": 135,
+                  "era": "CE"
+                },
+                "status": "absent",
+                "owner": null,
+                "claims": [],
+                "certainty": "synthetic",
+                "boundary": "specified",
+                "source": "Ejemplo ficticio original · coordenadas y fechas inventadas.",
+                "geometry": null
+              },
+              {
+                "id": "s1",
+                "region": "south",
+                "from": {
+                  "year": 100,
+                  "era": "CE"
+                },
+                "to": {
+                  "year": 140,
+                  "era": "CE"
+                },
+                "status": "administered",
+                "owner": "south",
+                "claims": [],
+                "certainty": "synthetic",
+                "boundary": "specified",
+                "source": "Ejemplo ficticio original · coordenadas y fechas inventadas.",
+                "geometry": {
+                  "type": "Polygon",
+                  "coordinates": [
+                    [
+                      [
+                        -3,
+                        38
+                      ],
+                      [
+                        0,
+                        38
+                      ],
+                      [
+                        5,
+                        33
+                      ],
+                      [
+                        -8,
+                        34
+                      ],
+                      [
+                        -3,
+                        38
+                      ]
+                    ]
+                  ]
+                }
+              },
+              {
+                "id": "v1",
+                "region": "valley",
+                "from": {
+                  "year": 100,
+                  "era": "CE"
+                },
+                "to": {
+                  "year": 125,
+                  "era": "CE"
+                },
+                "status": "administered",
+                "owner": "west",
+                "claims": [],
+                "certainty": "synthetic",
+                "boundary": "specified",
+                "source": "Ejemplo ficticio original · coordenadas y fechas inventadas.",
+                "geometry": {
+                  "type": "Polygon",
+                  "coordinates": [
+                    [
+                      [
+                        -5,
+                        43
+                      ],
+                      [
+                        1,
+                        43
+                      ],
+                      [
+                        0,
+                        38
+                      ],
+                      [
+                        -3,
+                        38
+                      ],
+                      [
+                        -5,
+                        43
+                      ]
+                    ]
+                  ]
+                }
+              },
+              {
+                "id": "w1",
+                "region": "west",
+                "from": {
+                  "year": 100,
+                  "era": "CE"
+                },
+                "to": null,
+                "status": "administered",
+                "owner": "west",
+                "claims": [],
+                "certainty": "synthetic",
+                "boundary": "specified",
+                "source": "Ejemplo ficticio original · coordenadas y fechas inventadas.",
+                "geometry": {
+                  "type": "Polygon",
+                  "coordinates": [
+                    [
+                      [
+                        -12,
+                        42
+                      ],
+                      [
+                        -5,
+                        43
+                      ],
+                      [
+                        -3,
+                        38
+                      ],
+                      [
+                        -8,
+                        34
+                      ],
+                      [
+                        -13,
+                        36
+                      ],
+                      [
+                        -12,
+                        42
+                      ]
+                    ]
+                  ]
+                }
+              },
+              {
+                "id": "v2",
+                "region": "valley",
+                "from": {
+                  "year": 125,
+                  "era": "CE"
+                },
+                "to": {
+                  "year": 150,
+                  "era": "CE"
+                },
+                "status": "disputed",
+                "owner": null,
+                "claims": [
+                  "east",
+                  "west"
+                ],
+                "certainty": "synthetic",
+                "boundary": "approximate",
+                "source": "Ejemplo ficticio original · coordenadas y fechas inventadas.",
+                "geometry": {
+                  "type": "Polygon",
+                  "coordinates": [
+                    [
+                      [
+                        -5,
+                        43
+                      ],
+                      [
+                        1,
+                        43
+                      ],
+                      [
+                        0,
+                        38
+                      ],
+                      [
+                        -3,
+                        38
+                      ],
+                      [
+                        -5,
+                        43
+                      ]
+                    ]
+                  ]
+                }
+              },
+              {
+                "id": "s2",
+                "region": "south",
+                "from": {
+                  "year": 150,
+                  "era": "CE"
+                },
+                "to": null,
+                "status": "unknown",
+                "owner": null,
+                "claims": [],
+                "certainty": "synthetic",
+                "boundary": "approximate",
+                "source": "Ejemplo ficticio original · coordenadas y fechas inventadas.",
+                "geometry": {
+                  "type": "Polygon",
+                  "coordinates": [
+                    [
+                      [
+                        -3,
+                        38
+                      ],
+                      [
+                        -2,
+                        36
+                      ],
+                      [
+                        0,
+                        38
+                      ],
+                      [
+                        5,
+                        33
+                      ],
+                      [
+                        -8,
+                        34
+                      ],
+                      [
+                        -3,
+                        38
+                      ]
+                    ]
+                  ]
+                }
+              },
+              {
+                "id": "v3",
+                "region": "valley",
+                "from": {
+                  "year": 150,
+                  "era": "CE"
+                },
+                "to": null,
+                "status": "administered",
+                "owner": "east",
+                "claims": [],
+                "certainty": "synthetic",
+                "boundary": "specified",
+                "source": "Ejemplo ficticio original · coordenadas y fechas inventadas.",
+                "geometry": {
+                  "type": "Polygon",
+                  "coordinates": [
+                    [
+                      [
+                        -5,
+                        43
+                      ],
+                      [
+                        1,
+                        43
+                      ],
+                      [
+                        0,
+                        38
+                      ],
+                      [
+                        -2,
+                        36
+                      ],
+                      [
+                        -3,
+                        38
+                      ],
+                      [
+                        -5,
+                        43
+                      ]
+                    ]
+                  ]
+                }
+              },
+              {
+                "id": "i2",
+                "region": "island",
+                "from": {
+                  "year": 155,
+                  "era": "CE"
+                },
+                "to": null,
+                "status": "administered",
+                "owner": "south",
+                "claims": [],
+                "certainty": "synthetic",
+                "boundary": "specified",
+                "source": "Ejemplo ficticio original · coordenadas y fechas inventadas.",
+                "geometry": {
+                  "type": "Polygon",
+                  "coordinates": [
+                    [
+                      [
+                        8,
+                        30
+                      ],
+                      [
+                        11,
+                        30
+                      ],
+                      [
+                        12,
+                        28
+                      ],
+                      [
+                        9,
+                        27
+                      ],
+                      [
+                        8,
+                        30
+                      ]
+                    ]
+                  ]
+                }
+              }
+            ]
+          },
+          "from": {
+            "year": 130,
+            "era": "CE"
+          },
+          "to": {
+            "year": 149,
+            "era": "CE"
+          },
+          "highlight": "valley"
+        }
+      ],
+      "academic": {
+        "discipline": "history",
+        "mode": "illustration",
+        "objective": "Comparar versiones territoriales discretas y distinguir disputas de administración.",
+        "provenance": "Ejemplo ficticio original · coordenadas y fechas inventadas.",
+        "topic": "Intervalos sin registro",
+        "limits": "Caso ficticio; no reconstruye fronteras reales, no interpola control ni resuelve superposiciones.",
+        "sources": [
+          {
+            "kind": "synthetic",
+            "title": "Ejemplo ficticio original · coordenadas y fechas inventadas."
+          }
+        ]
+      }
+    },
+    {
+      "sceneId": "territory-end",
+      "narration": "",
+      "name": "Cambio de geometría y administración",
+      "duration": 4,
+      "background": "academic-studio",
+      "animals": [],
+      "territoryViews": [
+        {
+          "id": "territory",
+          "title": "Cambio de geometría y administración",
+          "width": 930,
+          "height": 510,
+          "x": 15,
+          "y": 15,
+          "start": 0,
+          "length": 4,
+          "projection": "equirectangular",
+          "model": {
+            "kind": "synthetic",
+            "source": "Ejemplo ficticio original · coordenadas y fechas inventadas.",
+            "license": "Ejemplo original · uso con el proyecto",
+            "from": {
+              "year": 100,
+              "era": "CE"
+            },
+            "to": {
+              "year": 180,
+              "era": "CE"
+            },
+            "entities": [
+              {
+                "id": "west",
+                "name": "Liga oeste",
+                "color": "#ad8261"
+              },
+              {
+                "id": "east",
+                "name": "Consejo este",
+                "color": "#658f9c"
+              },
+              {
+                "id": "south",
+                "name": "Comunidad austral",
+                "color": "#749574"
+              }
+            ],
+            "regions": [
+              {
+                "id": "west",
+                "name": "Costa occidental"
+              },
+              {
+                "id": "valley",
+                "name": "Valle central"
+              },
+              {
+                "id": "east",
+                "name": "Altiplano oriental"
+              },
+              {
+                "id": "south",
+                "name": "Tierras australes"
+              },
+              {
+                "id": "island",
+                "name": "Isla exterior"
+              }
+            ],
+            "versions": [
+              {
+                "id": "e1",
+                "region": "east",
+                "from": {
+                  "year": 100,
+                  "era": "CE"
+                },
+                "to": null,
+                "status": "administered",
+                "owner": "east",
+                "claims": [],
+                "certainty": "synthetic",
+                "boundary": "specified",
+                "source": "Ejemplo ficticio original · coordenadas y fechas inventadas.",
+                "geometry": {
+                  "type": "Polygon",
+                  "coordinates": [
+                    [
+                      [
+                        1,
+                        43
+                      ],
+                      [
+                        10,
+                        41
+                      ],
+                      [
+                        12,
+                        35
+                      ],
+                      [
+                        5,
+                        33
+                      ],
+                      [
+                        0,
+                        38
+                      ],
+                      [
+                        1,
+                        43
+                      ]
+                    ]
+                  ]
+                }
+              },
+              {
+                "id": "i1",
+                "region": "island",
+                "from": {
+                  "year": 100,
+                  "era": "CE"
+                },
+                "to": {
+                  "year": 135,
+                  "era": "CE"
+                },
+                "status": "absent",
+                "owner": null,
+                "claims": [],
+                "certainty": "synthetic",
+                "boundary": "specified",
+                "source": "Ejemplo ficticio original · coordenadas y fechas inventadas.",
+                "geometry": null
+              },
+              {
+                "id": "s1",
+                "region": "south",
+                "from": {
+                  "year": 100,
+                  "era": "CE"
+                },
+                "to": {
+                  "year": 140,
+                  "era": "CE"
+                },
+                "status": "administered",
+                "owner": "south",
+                "claims": [],
+                "certainty": "synthetic",
+                "boundary": "specified",
+                "source": "Ejemplo ficticio original · coordenadas y fechas inventadas.",
+                "geometry": {
+                  "type": "Polygon",
+                  "coordinates": [
+                    [
+                      [
+                        -3,
+                        38
+                      ],
+                      [
+                        0,
+                        38
+                      ],
+                      [
+                        5,
+                        33
+                      ],
+                      [
+                        -8,
+                        34
+                      ],
+                      [
+                        -3,
+                        38
+                      ]
+                    ]
+                  ]
+                }
+              },
+              {
+                "id": "v1",
+                "region": "valley",
+                "from": {
+                  "year": 100,
+                  "era": "CE"
+                },
+                "to": {
+                  "year": 125,
+                  "era": "CE"
+                },
+                "status": "administered",
+                "owner": "west",
+                "claims": [],
+                "certainty": "synthetic",
+                "boundary": "specified",
+                "source": "Ejemplo ficticio original · coordenadas y fechas inventadas.",
+                "geometry": {
+                  "type": "Polygon",
+                  "coordinates": [
+                    [
+                      [
+                        -5,
+                        43
+                      ],
+                      [
+                        1,
+                        43
+                      ],
+                      [
+                        0,
+                        38
+                      ],
+                      [
+                        -3,
+                        38
+                      ],
+                      [
+                        -5,
+                        43
+                      ]
+                    ]
+                  ]
+                }
+              },
+              {
+                "id": "w1",
+                "region": "west",
+                "from": {
+                  "year": 100,
+                  "era": "CE"
+                },
+                "to": null,
+                "status": "administered",
+                "owner": "west",
+                "claims": [],
+                "certainty": "synthetic",
+                "boundary": "specified",
+                "source": "Ejemplo ficticio original · coordenadas y fechas inventadas.",
+                "geometry": {
+                  "type": "Polygon",
+                  "coordinates": [
+                    [
+                      [
+                        -12,
+                        42
+                      ],
+                      [
+                        -5,
+                        43
+                      ],
+                      [
+                        -3,
+                        38
+                      ],
+                      [
+                        -8,
+                        34
+                      ],
+                      [
+                        -13,
+                        36
+                      ],
+                      [
+                        -12,
+                        42
+                      ]
+                    ]
+                  ]
+                }
+              },
+              {
+                "id": "v2",
+                "region": "valley",
+                "from": {
+                  "year": 125,
+                  "era": "CE"
+                },
+                "to": {
+                  "year": 150,
+                  "era": "CE"
+                },
+                "status": "disputed",
+                "owner": null,
+                "claims": [
+                  "east",
+                  "west"
+                ],
+                "certainty": "synthetic",
+                "boundary": "approximate",
+                "source": "Ejemplo ficticio original · coordenadas y fechas inventadas.",
+                "geometry": {
+                  "type": "Polygon",
+                  "coordinates": [
+                    [
+                      [
+                        -5,
+                        43
+                      ],
+                      [
+                        1,
+                        43
+                      ],
+                      [
+                        0,
+                        38
+                      ],
+                      [
+                        -3,
+                        38
+                      ],
+                      [
+                        -5,
+                        43
+                      ]
+                    ]
+                  ]
+                }
+              },
+              {
+                "id": "s2",
+                "region": "south",
+                "from": {
+                  "year": 150,
+                  "era": "CE"
+                },
+                "to": null,
+                "status": "unknown",
+                "owner": null,
+                "claims": [],
+                "certainty": "synthetic",
+                "boundary": "approximate",
+                "source": "Ejemplo ficticio original · coordenadas y fechas inventadas.",
+                "geometry": {
+                  "type": "Polygon",
+                  "coordinates": [
+                    [
+                      [
+                        -3,
+                        38
+                      ],
+                      [
+                        -2,
+                        36
+                      ],
+                      [
+                        0,
+                        38
+                      ],
+                      [
+                        5,
+                        33
+                      ],
+                      [
+                        -8,
+                        34
+                      ],
+                      [
+                        -3,
+                        38
+                      ]
+                    ]
+                  ]
+                }
+              },
+              {
+                "id": "v3",
+                "region": "valley",
+                "from": {
+                  "year": 150,
+                  "era": "CE"
+                },
+                "to": null,
+                "status": "administered",
+                "owner": "east",
+                "claims": [],
+                "certainty": "synthetic",
+                "boundary": "specified",
+                "source": "Ejemplo ficticio original · coordenadas y fechas inventadas.",
+                "geometry": {
+                  "type": "Polygon",
+                  "coordinates": [
+                    [
+                      [
+                        -5,
+                        43
+                      ],
+                      [
+                        1,
+                        43
+                      ],
+                      [
+                        0,
+                        38
+                      ],
+                      [
+                        -2,
+                        36
+                      ],
+                      [
+                        -3,
+                        38
+                      ],
+                      [
+                        -5,
+                        43
+                      ]
+                    ]
+                  ]
+                }
+              },
+              {
+                "id": "i2",
+                "region": "island",
+                "from": {
+                  "year": 155,
+                  "era": "CE"
+                },
+                "to": null,
+                "status": "administered",
+                "owner": "south",
+                "claims": [],
+                "certainty": "synthetic",
+                "boundary": "specified",
+                "source": "Ejemplo ficticio original · coordenadas y fechas inventadas.",
+                "geometry": {
+                  "type": "Polygon",
+                  "coordinates": [
+                    [
+                      [
+                        8,
+                        30
+                      ],
+                      [
+                        11,
+                        30
+                      ],
+                      [
+                        12,
+                        28
+                      ],
+                      [
+                        9,
+                        27
+                      ],
+                      [
+                        8,
+                        30
+                      ]
+                    ]
+                  ]
+                }
+              }
+            ]
+          },
+          "from": {
+            "year": 150,
+            "era": "CE"
+          },
+          "to": {
+            "year": 180,
+            "era": "CE"
+          },
+          "highlight": "valley"
+        }
+      ],
+      "academic": {
+        "discipline": "history",
+        "mode": "illustration",
+        "objective": "Comparar versiones territoriales discretas y distinguir disputas de administración.",
+        "provenance": "Ejemplo ficticio original · coordenadas y fechas inventadas.",
+        "topic": "Cambio de geometría y administración",
+        "limits": "Caso ficticio; no reconstruye fronteras reales, no interpola control ni resuelve superposiciones.",
+        "sources": [
+          {
+            "kind": "synthetic",
+            "title": "Ejemplo ficticio original · coordenadas y fechas inventadas."
+          }
+        ]
+      }
+    }
+  ]
+}
