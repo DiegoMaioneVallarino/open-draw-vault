@@ -1,0 +1,771 @@
+{
+  "version": 2,
+  "title": "Consecuencias de un conflicto ficticio",
+  "scenes": [
+    {
+      "sceneId": "conflict-all",
+      "narration": "",
+      "name": "Conflicto y consecuencias",
+      "duration": 4,
+      "background": "academic-studio",
+      "animals": [],
+      "conflictViews": [
+        {
+          "id": "conflict",
+          "title": "Conflicto y consecuencias",
+          "x": 15,
+          "y": 15,
+          "width": 930,
+          "height": 510,
+          "start": 0,
+          "length": 4,
+          "filter": "all",
+          "model": {
+            "kind": "synthetic",
+            "source": "Ejemplo ficticio original · regiones, fechas y cantidades inventadas.",
+            "from": {
+              "year": 100,
+              "era": "CE"
+            },
+            "to": {
+              "year": 160,
+              "era": "CE"
+            },
+            "factions": [
+              {
+                "id": "west",
+                "name": "Liga occidental",
+                "color": "#ad8261"
+              },
+              {
+                "id": "east",
+                "name": "Consejo oriental",
+                "color": "#658f9c"
+              }
+            ],
+            "regions": [
+              {
+                "id": "coast",
+                "name": "Costa",
+                "points": [
+                  [
+                    60,
+                    110
+                  ],
+                  [
+                    320,
+                    60
+                  ],
+                  [
+                    420,
+                    270
+                  ],
+                  [
+                    290,
+                    480
+                  ],
+                  [
+                    80,
+                    420
+                  ]
+                ],
+                "owner": "west"
+              },
+              {
+                "id": "valley",
+                "name": "Valle",
+                "points": [
+                  [
+                    320,
+                    60
+                  ],
+                  [
+                    650,
+                    80
+                  ],
+                  [
+                    700,
+                    300
+                  ],
+                  [
+                    560,
+                    520
+                  ],
+                  [
+                    290,
+                    480
+                  ],
+                  [
+                    420,
+                    270
+                  ]
+                ],
+                "owner": "west"
+              },
+              {
+                "id": "east",
+                "name": "Altiplano",
+                "points": [
+                  [
+                    650,
+                    80
+                  ],
+                  [
+                    920,
+                    130
+                  ],
+                  [
+                    940,
+                    400
+                  ],
+                  [
+                    560,
+                    520
+                  ],
+                  [
+                    700,
+                    300
+                  ]
+                ],
+                "owner": "east"
+              }
+            ],
+            "events": [
+              {
+                "id": "damage",
+                "name": "Daños en viviendas del valle",
+                "kind": "damage",
+                "date": {
+                  "year": 112,
+                  "era": "CE"
+                },
+                "certainty": "synthetic",
+                "source": "Ejemplo ficticio original · regiones, fechas y cantidades inventadas.",
+                "region": "valley",
+                "condition": "damaged"
+              },
+              {
+                "id": "control",
+                "name": "Cambio de administración",
+                "kind": "territory",
+                "date": {
+                  "year": 115,
+                  "era": "CE"
+                },
+                "certainty": "synthetic",
+                "source": "Ejemplo ficticio original · regiones, fechas y cantidades inventadas.",
+                "region": "valley",
+                "owner": "east"
+              },
+              {
+                "id": "flight",
+                "name": "Desplazamiento hacia la costa",
+                "kind": "displacement",
+                "date": {
+                  "year": 117,
+                  "era": "CE"
+                },
+                "certainty": "synthetic",
+                "source": "Ejemplo ficticio original · regiones, fechas y cantidades inventadas.",
+                "origin": "valley",
+                "destination": "coast",
+                "people": 420
+              },
+              {
+                "id": "unknown",
+                "name": "Desplazamiento sin cuantificar",
+                "kind": "displacement",
+                "date": {
+                  "year": 119,
+                  "era": "CE"
+                },
+                "certainty": "synthetic",
+                "source": "Ejemplo ficticio original · regiones, fechas y cantidades inventadas.",
+                "origin": "valley",
+                "destination": "east",
+                "people": null
+              },
+              {
+                "id": "agreement",
+                "name": "Acuerdo de cese de hostilidades",
+                "kind": "agreement",
+                "date": {
+                  "year": 125,
+                  "era": "CE"
+                },
+                "certainty": "synthetic",
+                "source": "Ejemplo ficticio original · regiones, fechas y cantidades inventadas.",
+                "parties": [
+                  "west",
+                  "east"
+                ]
+              },
+              {
+                "id": "relief",
+                "name": "Distribución de ayuda civil",
+                "kind": "relief",
+                "date": {
+                  "year": 128,
+                  "era": "CE"
+                },
+                "certainty": "synthetic",
+                "source": "Ejemplo ficticio original · regiones, fechas y cantidades inventadas.",
+                "region": "coast"
+              },
+              {
+                "id": "repair",
+                "name": "Inicio de reconstrucción",
+                "kind": "recovery",
+                "date": {
+                  "year": 135,
+                  "era": "CE"
+                },
+                "certainty": "synthetic",
+                "source": "Ejemplo ficticio original · regiones, fechas y cantidades inventadas.",
+                "region": "valley",
+                "condition": "recovering"
+              },
+              {
+                "id": "restore",
+                "name": "Restauración registrada",
+                "kind": "recovery",
+                "date": {
+                  "year": 152,
+                  "era": "CE"
+                },
+                "certainty": "synthetic",
+                "source": "Ejemplo ficticio original · regiones, fechas y cantidades inventadas.",
+                "region": "valley",
+                "condition": "restored"
+              }
+            ]
+          }
+        }
+      ],
+      "academic": {
+        "discipline": "history",
+        "mode": "illustration",
+        "objective": "Distinguir cambios administrativos, acuerdos y consecuencias civiles.",
+        "provenance": "Ejemplo ficticio original · regiones, fechas y cantidades inventadas.",
+        "topic": "Conflicto y consecuencias",
+        "limits": "Caso ficticio. No simula combate, causalidad ni recorridos reales; las cantidades son episodios, no personas únicas.",
+        "sources": [
+          {
+            "kind": "synthetic",
+            "title": "Ejemplo ficticio original · regiones, fechas y cantidades inventadas."
+          }
+        ]
+      }
+    },
+    {
+      "sceneId": "conflict-people",
+      "narration": "",
+      "name": "Desplazamiento y ayuda civil",
+      "duration": 4,
+      "background": "academic-studio",
+      "animals": [],
+      "conflictViews": [
+        {
+          "id": "conflict",
+          "title": "Desplazamiento y ayuda civil",
+          "x": 15,
+          "y": 15,
+          "width": 930,
+          "height": 510,
+          "start": 0,
+          "length": 4,
+          "filter": "humanitarian",
+          "model": {
+            "kind": "synthetic",
+            "source": "Ejemplo ficticio original · regiones, fechas y cantidades inventadas.",
+            "from": {
+              "year": 100,
+              "era": "CE"
+            },
+            "to": {
+              "year": 160,
+              "era": "CE"
+            },
+            "factions": [
+              {
+                "id": "west",
+                "name": "Liga occidental",
+                "color": "#ad8261"
+              },
+              {
+                "id": "east",
+                "name": "Consejo oriental",
+                "color": "#658f9c"
+              }
+            ],
+            "regions": [
+              {
+                "id": "coast",
+                "name": "Costa",
+                "points": [
+                  [
+                    60,
+                    110
+                  ],
+                  [
+                    320,
+                    60
+                  ],
+                  [
+                    420,
+                    270
+                  ],
+                  [
+                    290,
+                    480
+                  ],
+                  [
+                    80,
+                    420
+                  ]
+                ],
+                "owner": "west"
+              },
+              {
+                "id": "valley",
+                "name": "Valle",
+                "points": [
+                  [
+                    320,
+                    60
+                  ],
+                  [
+                    650,
+                    80
+                  ],
+                  [
+                    700,
+                    300
+                  ],
+                  [
+                    560,
+                    520
+                  ],
+                  [
+                    290,
+                    480
+                  ],
+                  [
+                    420,
+                    270
+                  ]
+                ],
+                "owner": "west"
+              },
+              {
+                "id": "east",
+                "name": "Altiplano",
+                "points": [
+                  [
+                    650,
+                    80
+                  ],
+                  [
+                    920,
+                    130
+                  ],
+                  [
+                    940,
+                    400
+                  ],
+                  [
+                    560,
+                    520
+                  ],
+                  [
+                    700,
+                    300
+                  ]
+                ],
+                "owner": "east"
+              }
+            ],
+            "events": [
+              {
+                "id": "damage",
+                "name": "Daños en viviendas del valle",
+                "kind": "damage",
+                "date": {
+                  "year": 112,
+                  "era": "CE"
+                },
+                "certainty": "synthetic",
+                "source": "Ejemplo ficticio original · regiones, fechas y cantidades inventadas.",
+                "region": "valley",
+                "condition": "damaged"
+              },
+              {
+                "id": "control",
+                "name": "Cambio de administración",
+                "kind": "territory",
+                "date": {
+                  "year": 115,
+                  "era": "CE"
+                },
+                "certainty": "synthetic",
+                "source": "Ejemplo ficticio original · regiones, fechas y cantidades inventadas.",
+                "region": "valley",
+                "owner": "east"
+              },
+              {
+                "id": "flight",
+                "name": "Desplazamiento hacia la costa",
+                "kind": "displacement",
+                "date": {
+                  "year": 117,
+                  "era": "CE"
+                },
+                "certainty": "synthetic",
+                "source": "Ejemplo ficticio original · regiones, fechas y cantidades inventadas.",
+                "origin": "valley",
+                "destination": "coast",
+                "people": 420
+              },
+              {
+                "id": "unknown",
+                "name": "Desplazamiento sin cuantificar",
+                "kind": "displacement",
+                "date": {
+                  "year": 119,
+                  "era": "CE"
+                },
+                "certainty": "synthetic",
+                "source": "Ejemplo ficticio original · regiones, fechas y cantidades inventadas.",
+                "origin": "valley",
+                "destination": "east",
+                "people": null
+              },
+              {
+                "id": "agreement",
+                "name": "Acuerdo de cese de hostilidades",
+                "kind": "agreement",
+                "date": {
+                  "year": 125,
+                  "era": "CE"
+                },
+                "certainty": "synthetic",
+                "source": "Ejemplo ficticio original · regiones, fechas y cantidades inventadas.",
+                "parties": [
+                  "west",
+                  "east"
+                ]
+              },
+              {
+                "id": "relief",
+                "name": "Distribución de ayuda civil",
+                "kind": "relief",
+                "date": {
+                  "year": 128,
+                  "era": "CE"
+                },
+                "certainty": "synthetic",
+                "source": "Ejemplo ficticio original · regiones, fechas y cantidades inventadas.",
+                "region": "coast"
+              },
+              {
+                "id": "repair",
+                "name": "Inicio de reconstrucción",
+                "kind": "recovery",
+                "date": {
+                  "year": 135,
+                  "era": "CE"
+                },
+                "certainty": "synthetic",
+                "source": "Ejemplo ficticio original · regiones, fechas y cantidades inventadas.",
+                "region": "valley",
+                "condition": "recovering"
+              },
+              {
+                "id": "restore",
+                "name": "Restauración registrada",
+                "kind": "recovery",
+                "date": {
+                  "year": 152,
+                  "era": "CE"
+                },
+                "certainty": "synthetic",
+                "source": "Ejemplo ficticio original · regiones, fechas y cantidades inventadas.",
+                "region": "valley",
+                "condition": "restored"
+              }
+            ]
+          }
+        }
+      ],
+      "academic": {
+        "discipline": "history",
+        "mode": "illustration",
+        "objective": "Distinguir cambios administrativos, acuerdos y consecuencias civiles.",
+        "provenance": "Ejemplo ficticio original · regiones, fechas y cantidades inventadas.",
+        "topic": "Desplazamiento y ayuda civil",
+        "limits": "Caso ficticio. No simula combate, causalidad ni recorridos reales; las cantidades son episodios, no personas únicas.",
+        "sources": [
+          {
+            "kind": "synthetic",
+            "title": "Ejemplo ficticio original · regiones, fechas y cantidades inventadas."
+          }
+        ]
+      }
+    },
+    {
+      "sceneId": "conflict-recovery",
+      "narration": "",
+      "name": "Daños y reconstrucción",
+      "duration": 4,
+      "background": "academic-studio",
+      "animals": [],
+      "conflictViews": [
+        {
+          "id": "conflict",
+          "title": "Daños y reconstrucción",
+          "x": 15,
+          "y": 15,
+          "width": 930,
+          "height": 510,
+          "start": 0,
+          "length": 4,
+          "filter": "recovery",
+          "model": {
+            "kind": "synthetic",
+            "source": "Ejemplo ficticio original · regiones, fechas y cantidades inventadas.",
+            "from": {
+              "year": 100,
+              "era": "CE"
+            },
+            "to": {
+              "year": 160,
+              "era": "CE"
+            },
+            "factions": [
+              {
+                "id": "west",
+                "name": "Liga occidental",
+                "color": "#ad8261"
+              },
+              {
+                "id": "east",
+                "name": "Consejo oriental",
+                "color": "#658f9c"
+              }
+            ],
+            "regions": [
+              {
+                "id": "coast",
+                "name": "Costa",
+                "points": [
+                  [
+                    60,
+                    110
+                  ],
+                  [
+                    320,
+                    60
+                  ],
+                  [
+                    420,
+                    270
+                  ],
+                  [
+                    290,
+                    480
+                  ],
+                  [
+                    80,
+                    420
+                  ]
+                ],
+                "owner": "west"
+              },
+              {
+                "id": "valley",
+                "name": "Valle",
+                "points": [
+                  [
+                    320,
+                    60
+                  ],
+                  [
+                    650,
+                    80
+                  ],
+                  [
+                    700,
+                    300
+                  ],
+                  [
+                    560,
+                    520
+                  ],
+                  [
+                    290,
+                    480
+                  ],
+                  [
+                    420,
+                    270
+                  ]
+                ],
+                "owner": "west"
+              },
+              {
+                "id": "east",
+                "name": "Altiplano",
+                "points": [
+                  [
+                    650,
+                    80
+                  ],
+                  [
+                    920,
+                    130
+                  ],
+                  [
+                    940,
+                    400
+                  ],
+                  [
+                    560,
+                    520
+                  ],
+                  [
+                    700,
+                    300
+                  ]
+                ],
+                "owner": "east"
+              }
+            ],
+            "events": [
+              {
+                "id": "damage",
+                "name": "Daños en viviendas del valle",
+                "kind": "damage",
+                "date": {
+                  "year": 112,
+                  "era": "CE"
+                },
+                "certainty": "synthetic",
+                "source": "Ejemplo ficticio original · regiones, fechas y cantidades inventadas.",
+                "region": "valley",
+                "condition": "damaged"
+              },
+              {
+                "id": "control",
+                "name": "Cambio de administración",
+                "kind": "territory",
+                "date": {
+                  "year": 115,
+                  "era": "CE"
+                },
+                "certainty": "synthetic",
+                "source": "Ejemplo ficticio original · regiones, fechas y cantidades inventadas.",
+                "region": "valley",
+                "owner": "east"
+              },
+              {
+                "id": "flight",
+                "name": "Desplazamiento hacia la costa",
+                "kind": "displacement",
+                "date": {
+                  "year": 117,
+                  "era": "CE"
+                },
+                "certainty": "synthetic",
+                "source": "Ejemplo ficticio original · regiones, fechas y cantidades inventadas.",
+                "origin": "valley",
+                "destination": "coast",
+                "people": 420
+              },
+              {
+                "id": "unknown",
+                "name": "Desplazamiento sin cuantificar",
+                "kind": "displacement",
+                "date": {
+                  "year": 119,
+                  "era": "CE"
+                },
+                "certainty": "synthetic",
+                "source": "Ejemplo ficticio original · regiones, fechas y cantidades inventadas.",
+                "origin": "valley",
+                "destination": "east",
+                "people": null
+              },
+              {
+                "id": "agreement",
+                "name": "Acuerdo de cese de hostilidades",
+                "kind": "agreement",
+                "date": {
+                  "year": 125,
+                  "era": "CE"
+                },
+                "certainty": "synthetic",
+                "source": "Ejemplo ficticio original · regiones, fechas y cantidades inventadas.",
+                "parties": [
+                  "west",
+                  "east"
+                ]
+              },
+              {
+                "id": "relief",
+                "name": "Distribución de ayuda civil",
+                "kind": "relief",
+                "date": {
+                  "year": 128,
+                  "era": "CE"
+                },
+                "certainty": "synthetic",
+                "source": "Ejemplo ficticio original · regiones, fechas y cantidades inventadas.",
+                "region": "coast"
+              },
+              {
+                "id": "repair",
+                "name": "Inicio de reconstrucción",
+                "kind": "recovery",
+                "date": {
+                  "year": 135,
+                  "era": "CE"
+                },
+                "certainty": "synthetic",
+                "source": "Ejemplo ficticio original · regiones, fechas y cantidades inventadas.",
+                "region": "valley",
+                "condition": "recovering"
+              },
+              {
+                "id": "restore",
+                "name": "Restauración registrada",
+                "kind": "recovery",
+                "date": {
+                  "year": 152,
+                  "era": "CE"
+                },
+                "certainty": "synthetic",
+                "source": "Ejemplo ficticio original · regiones, fechas y cantidades inventadas.",
+                "region": "valley",
+                "condition": "restored"
+              }
+            ]
+          }
+        }
+      ],
+      "academic": {
+        "discipline": "history",
+        "mode": "illustration",
+        "objective": "Distinguir cambios administrativos, acuerdos y consecuencias civiles.",
+        "provenance": "Ejemplo ficticio original · regiones, fechas y cantidades inventadas.",
+        "topic": "Daños y reconstrucción",
+        "limits": "Caso ficticio. No simula combate, causalidad ni recorridos reales; las cantidades son episodios, no personas únicas.",
+        "sources": [
+          {
+            "kind": "synthetic",
+            "title": "Ejemplo ficticio original · regiones, fechas y cantidades inventadas."
+          }
+        ]
+      }
+    }
+  ]
+}

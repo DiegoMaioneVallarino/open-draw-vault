@@ -650,3 +650,7 @@ Dated directed networks, three flow categories, optional rates, accumulated tota
 ### v0.58.2 — Historical Institutions
 
 Six institutional categories and six qualitative directed relations, dated node and link lifetimes, optional scene overlays, filters, provenance, Data Core and three fictional demonstration scenes. See `docs/academic/historical-institutions.md`.
+
+### v0.58.3 — Historical Conflict & Consequences
+
+Adds a retrospective event-based schematic atlas of administrative changes, agreements, civilian damage, displacement, relief and recovery. Explicit evidence metadata, unknown quantities, layer filtering, Data Core and three documentary scenes. See `docs/academic/historical-conflict.md`.
