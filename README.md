@@ -658,3 +658,7 @@ Adds a retrospective event-based schematic atlas of administrative changes, agre
 ### v0.59.0 — Historical Evolution
 
 Three fictional settlement states with shared geography, persistent building IDs, independent terrain worlds, two perspectives, industrial variants, before/after draft previews, JSON change reports and cinematic transitions. See `docs/academic/historical-evolution.md`.
+
+### v0.59.1 — Geographic Atlas Import
+
+GeoJSON WGS84 import, six geometry types, three projections, Natural Earth low-resolution example, source/license metadata and Data Core inventory. See docs/academic/geographic-atlas.md.
