@@ -1,0 +1,461 @@
+{
+  "name": "Regiones de Puerto Claro · ficticio",
+  "source": "Geometrías ficticias originales; sin correspondencia territorial.",
+  "license": "Ilustración original",
+  "base": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "id": "coast",
+        "properties": {
+          "name": "Costa",
+          "group": "Litoral"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                -10,
+                6
+              ],
+              [
+                -6,
+                8
+              ],
+              [
+                -4,
+                3
+              ],
+              [
+                -8,
+                0
+              ],
+              [
+                -11,
+                2
+              ],
+              [
+                -10,
+                6
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "id": "north",
+        "properties": {
+          "name": "Altiplano",
+          "group": "Interior"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                -6,
+                8
+              ],
+              [
+                0,
+                9
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                -4,
+                3
+              ],
+              [
+                -6,
+                8
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "id": "east",
+        "properties": {
+          "name": "Sierra",
+          "group": "Interior"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                0,
+                9
+              ],
+              [
+                7,
+                7
+              ],
+              [
+                10,
+                2
+              ],
+              [
+                5,
+                0
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                0,
+                9
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "id": "valley",
+        "properties": {
+          "name": "Valle",
+          "group": "Cuenca"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                -8,
+                0
+              ],
+              [
+                -4,
+                3
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                -4
+              ],
+              [
+                -4,
+                -7
+              ],
+              [
+                -9,
+                -5
+              ],
+              [
+                -8,
+                0
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "id": "south",
+        "properties": {
+          "name": "Llanura",
+          "group": "Cuenca"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                0,
+                1
+              ],
+              [
+                5,
+                0
+              ],
+              [
+                10,
+                2
+              ],
+              [
+                9,
+                -5
+              ],
+              [
+                1,
+                -4
+              ],
+              [
+                0,
+                1
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "id": "isle",
+        "properties": {
+          "name": "Isla",
+          "group": "Litoral"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                11,
+                -3
+              ],
+              [
+                14,
+                -2
+              ],
+              [
+                15,
+                -5
+              ],
+              [
+                12,
+                -7
+              ],
+              [
+                11,
+                -3
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "centers",
+      "name": "Centros regionales",
+      "color": "#efd08d",
+      "source": "Posiciones ficticias",
+      "license": "Ilustración original",
+      "geo": {
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "type": "Feature",
+            "id": "c1",
+            "properties": {
+              "name": "Puerto",
+              "group": "Nodos"
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -8,
+                4
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "id": "c2",
+            "properties": {
+              "name": "Centro",
+              "group": "Nodos"
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -2,
+                5
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "id": "c3",
+            "properties": {
+              "name": "Mercado",
+              "group": "Nodos"
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -3,
+                -3
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "id": "c4",
+            "properties": {
+              "name": "Estación",
+              "group": "Nodos"
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                5,
+                -2
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "connections",
+      "name": "Conexiones ilustrativas",
+      "color": "#f0c2a4",
+      "source": "Conexiones ficticias, no infraestructura real",
+      "license": "Ilustración original",
+      "geo": {
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "type": "Feature",
+            "id": "r1",
+            "properties": {
+              "name": "Eje oeste",
+              "group": "Red"
+            },
+            "geometry": {
+              "type": "LineString",
+              "coordinates": [
+                [
+                  -8,
+                  4
+                ],
+                [
+                  -2,
+                  5
+                ],
+                [
+                  -3,
+                  -3
+                ],
+                [
+                  5,
+                  -2
+                ]
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "id": "r2",
+            "properties": {
+              "name": "Eje este",
+              "group": "Red"
+            },
+            "geometry": {
+              "type": "LineString",
+              "coordinates": [
+                [
+                  5,
+                  -2
+                ],
+                [
+                  6,
+                  4
+                ],
+                [
+                  -2,
+                  5
+                ]
+              ]
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "indicators": [
+    {
+      "id": "density",
+      "name": "Densidad de población",
+      "unit": "hab./km²",
+      "period": "Año ficticio 1",
+      "source": "Ejemplo sintético original",
+      "nature": "synthetic",
+      "breaks": [
+        20,
+        50,
+        100,
+        200
+      ],
+      "values": [
+        {
+          "feature": "coast",
+          "value": 135
+        },
+        {
+          "feature": "north",
+          "value": 42
+        },
+        {
+          "feature": "east",
+          "value": null
+        },
+        {
+          "feature": "valley",
+          "value": 220
+        },
+        {
+          "feature": "south",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": "access",
+      "name": "Acceso a servicios",
+      "unit": "%",
+      "period": "Año ficticio 1",
+      "source": "Ejemplo sintético original",
+      "nature": "synthetic",
+      "breaks": [
+        25,
+        50,
+        75
+      ],
+      "values": [
+        {
+          "feature": "coast",
+          "value": 80
+        },
+        {
+          "feature": "north",
+          "value": 45
+        },
+        {
+          "feature": "east",
+          "value": 15
+        },
+        {
+          "feature": "valley",
+          "value": 62
+        },
+        {
+          "feature": "south",
+          "value": 32
+        }
+      ]
+    }
+  ]
+}

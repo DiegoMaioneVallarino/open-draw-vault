@@ -674,3 +674,7 @@ Claim-level provenance with source roles, locators, licenses, dates, explicit ed
 ### v0.59.4 — Documentary Scene Pipeline
 
 Structured script compiler with 12 historical preset families, chapter cards, explicit shots, editable project JSON, claim-level source metadata, structural audit, SRT and optional supplied PCM. Includes a 51-second fictional teaching documentary. See `docs/academic/documentary-pipeline.md` and `examples/documentary-script.json`. History Expansion complete (16/16); academic roadmap 36/72. No automatic research, speech synthesis or publishing.
+
+### v0.60.0 — Geographic Systems
+
+Layered maps, thematic numeric indicators, explicit missingness and provenance, Data Core inventory and documentary templates. See `docs/academic/geographic-systems.md` and `docs/academic/geopolitics-roadmap.md`.
