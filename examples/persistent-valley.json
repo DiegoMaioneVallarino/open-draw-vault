@@ -1,0 +1,658 @@
+{
+  "version": 2,
+  "title": "Tres épocas del valle",
+  "scenes": [
+    {
+      "sceneId": "valley-origin",
+      "narration": "",
+      "name": "El asentamiento inicial",
+      "duration": 5,
+      "background": "savanna",
+      "animals": [
+        {
+          "id": "building-house",
+          "actorId": "house",
+          "assetId": "building-house",
+          "x": 365,
+          "y": 170,
+          "scale": 2,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "building-workshop",
+          "actorId": "workshop",
+          "assetId": "building-workshop",
+          "x": 650,
+          "y": 210,
+          "scale": 2,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "person-custom-traveler",
+          "actorId": "traveler",
+          "assetId": "person-custom-traveler",
+          "x": 260,
+          "y": 280,
+          "scale": 1.5,
+          "animation": "idle",
+          "flip": false,
+          "actions": [
+            {
+              "type": "move",
+              "start": 0,
+              "length": 4,
+              "x": 490,
+              "y": 280
+            }
+          ]
+        }
+      ],
+      "worldId": "valley",
+      "objectStates": [
+        {
+          "id": "wear-house",
+          "actorId": "house",
+          "state": "worn",
+          "trigger": {
+            "kind": "time",
+            "at": 4
+          }
+        }
+      ],
+      "construction": [
+        {
+          "id": "build-workshop",
+          "actorId": "workshop",
+          "type": "build",
+          "start": 0,
+          "length": 4
+        }
+      ],
+      "spatial": {
+        "view": "top",
+        "yaw": 0,
+        "terrain": {
+          "features": [
+            {
+              "id": "river",
+              "type": "river",
+              "points": [
+                {
+                  "x": 115,
+                  "y": 0
+                },
+                {
+                  "x": 170,
+                  "y": 150
+                },
+                {
+                  "x": 105,
+                  "y": 310
+                },
+                {
+                  "x": 175,
+                  "y": 540
+                }
+              ],
+              "color": "#76aebd",
+              "width": 38
+            },
+            {
+              "id": "road",
+              "type": "road",
+              "points": [
+                {
+                  "x": 240,
+                  "y": 0
+                },
+                {
+                  "x": 240,
+                  "y": 275
+                },
+                {
+                  "x": 960,
+                  "y": 275
+                }
+              ],
+              "color": "#d7c2a0",
+              "width": 28
+            },
+            {
+              "id": "fields",
+              "type": "field",
+              "points": [
+                {
+                  "x": 550,
+                  "y": 330
+                },
+                {
+                  "x": 910,
+                  "y": 330
+                },
+                {
+                  "x": 910,
+                  "y": 500
+                },
+                {
+                  "x": 550,
+                  "y": 500
+                }
+              ],
+              "color": "#b7b476",
+              "width": 1
+            },
+            {
+              "id": "forest",
+              "type": "forest",
+              "points": [
+                {
+                  "x": 650,
+                  "y": 15
+                },
+                {
+                  "x": 940,
+                  "y": 15
+                },
+                {
+                  "x": 940,
+                  "y": 170
+                },
+                {
+                  "x": 650,
+                  "y": 170
+                }
+              ],
+              "color": "#61875d",
+              "width": 1
+            }
+          ],
+          "baseColor": "#98b587"
+        }
+      }
+    },
+    {
+      "sceneId": "valley-growth",
+      "narration": "",
+      "name": "El valle crece",
+      "duration": 5,
+      "background": "savanna",
+      "animals": [
+        {
+          "id": "building-house",
+          "actorId": "house",
+          "assetId": "building-house",
+          "x": 365,
+          "y": 170,
+          "scale": 2,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "building-workshop",
+          "actorId": "workshop",
+          "assetId": "building-workshop",
+          "x": 650,
+          "y": 210,
+          "scale": 2,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "person-custom-traveler",
+          "actorId": "traveler",
+          "assetId": "person-custom-traveler",
+          "x": 490,
+          "y": 280,
+          "scale": 1.5,
+          "animation": "idle",
+          "flip": false,
+          "actions": [
+            {
+              "type": "move",
+              "start": 0,
+              "length": 5,
+              "x": 760,
+              "y": 280
+            }
+          ]
+        },
+        {
+          "id": "building-house",
+          "actorId": "house-two",
+          "assetId": "building-house",
+          "x": 780,
+          "y": 190,
+          "scale": 1.7,
+          "animation": "idle",
+          "flip": false
+        }
+      ],
+      "worldId": "valley",
+      "objectStates": [
+        {
+          "id": "initial-1",
+          "actorId": "house",
+          "state": "worn",
+          "trigger": {
+            "kind": "time",
+            "at": 0
+          }
+        },
+        {
+          "id": "restore-house",
+          "actorId": "house",
+          "state": "repaired",
+          "trigger": {
+            "kind": "time",
+            "at": 3
+          }
+        }
+      ],
+      "construction": [
+        {
+          "id": "build-house-two",
+          "actorId": "house-two",
+          "type": "build",
+          "start": 0,
+          "length": 3
+        },
+        {
+          "id": "remove-workshop",
+          "actorId": "workshop",
+          "type": "dismantle",
+          "start": 3,
+          "length": 2
+        }
+      ],
+      "spatial": {
+        "view": "top",
+        "yaw": 0,
+        "terrain": {
+          "features": [
+            {
+              "id": "river",
+              "type": "river",
+              "points": [
+                {
+                  "x": 115,
+                  "y": 0
+                },
+                {
+                  "x": 170,
+                  "y": 150
+                },
+                {
+                  "x": 105,
+                  "y": 310
+                },
+                {
+                  "x": 175,
+                  "y": 540
+                }
+              ],
+              "color": "#76aebd",
+              "width": 38
+            },
+            {
+              "id": "road",
+              "type": "road",
+              "points": [
+                {
+                  "x": 240,
+                  "y": 0
+                },
+                {
+                  "x": 240,
+                  "y": 275
+                },
+                {
+                  "x": 960,
+                  "y": 275
+                }
+              ],
+              "color": "#d7c2a0",
+              "width": 28
+            },
+            {
+              "id": "fields",
+              "type": "field",
+              "points": [
+                {
+                  "x": 550,
+                  "y": 330
+                },
+                {
+                  "x": 910,
+                  "y": 330
+                },
+                {
+                  "x": 910,
+                  "y": 500
+                },
+                {
+                  "x": 550,
+                  "y": 500
+                }
+              ],
+              "color": "#b7b476",
+              "width": 1
+            },
+            {
+              "id": "forest",
+              "type": "forest",
+              "points": [
+                {
+                  "x": 650,
+                  "y": 15
+                },
+                {
+                  "x": 940,
+                  "y": 15
+                },
+                {
+                  "x": 940,
+                  "y": 170
+                },
+                {
+                  "x": 650,
+                  "y": 170
+                }
+              ],
+              "color": "#61875d",
+              "width": 1
+            }
+          ],
+          "baseColor": "#98b587"
+        }
+      }
+    },
+    {
+      "sceneId": "valley-restored",
+      "narration": "",
+      "name": "Una nueva etapa",
+      "duration": 5,
+      "background": "savanna",
+      "animals": [
+        {
+          "id": "building-house",
+          "actorId": "house",
+          "assetId": "building-house",
+          "x": 365,
+          "y": 170,
+          "scale": 2,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "building-workshop",
+          "actorId": "workshop",
+          "assetId": "building-workshop",
+          "x": 650,
+          "y": 210,
+          "scale": 2,
+          "animation": "idle",
+          "flip": false,
+          "constructionInitial": "cleared"
+        },
+        {
+          "id": "person-custom-traveler",
+          "actorId": "traveler",
+          "assetId": "person-custom-traveler",
+          "x": 760,
+          "y": 280,
+          "scale": 1.5,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "building-house",
+          "actorId": "house-two",
+          "assetId": "building-house",
+          "x": 780,
+          "y": 190,
+          "scale": 1.7,
+          "animation": "idle",
+          "flip": false
+        },
+        {
+          "id": "building-house",
+          "actorId": "house-three",
+          "assetId": "building-house",
+          "x": 470,
+          "y": 420,
+          "scale": 1.8,
+          "animation": "idle",
+          "flip": false
+        }
+      ],
+      "worldId": "valley",
+      "objectStates": [
+        {
+          "id": "initial-1",
+          "actorId": "house",
+          "state": "repaired",
+          "trigger": {
+            "kind": "time",
+            "at": 0
+          }
+        }
+      ],
+      "construction": [
+        {
+          "id": "new-house",
+          "actorId": "house-three",
+          "type": "build",
+          "start": 0,
+          "length": 4
+        }
+      ],
+      "spatial": {
+        "view": "oblique",
+        "yaw": 0,
+        "terrain": {
+          "features": [
+            {
+              "id": "river",
+              "type": "river",
+              "points": [
+                {
+                  "x": 115,
+                  "y": 0
+                },
+                {
+                  "x": 170,
+                  "y": 150
+                },
+                {
+                  "x": 105,
+                  "y": 310
+                },
+                {
+                  "x": 175,
+                  "y": 540
+                }
+              ],
+              "color": "#76aebd",
+              "width": 38
+            },
+            {
+              "id": "road",
+              "type": "road",
+              "points": [
+                {
+                  "x": 240,
+                  "y": 0
+                },
+                {
+                  "x": 240,
+                  "y": 275
+                },
+                {
+                  "x": 960,
+                  "y": 275
+                }
+              ],
+              "color": "#d7c2a0",
+              "width": 28
+            },
+            {
+              "id": "fields",
+              "type": "field",
+              "points": [
+                {
+                  "x": 550,
+                  "y": 330
+                },
+                {
+                  "x": 910,
+                  "y": 330
+                },
+                {
+                  "x": 910,
+                  "y": 500
+                },
+                {
+                  "x": 550,
+                  "y": 500
+                }
+              ],
+              "color": "#b7b476",
+              "width": 1
+            },
+            {
+              "id": "forest",
+              "type": "forest",
+              "points": [
+                {
+                  "x": 650,
+                  "y": 15
+                },
+                {
+                  "x": 940,
+                  "y": 15
+                },
+                {
+                  "x": 940,
+                  "y": 170
+                },
+                {
+                  "x": 650,
+                  "y": 170
+                }
+              ],
+              "color": "#61875d",
+              "width": 1
+            }
+          ],
+          "baseColor": "#98b587"
+        }
+      }
+    }
+  ],
+  "worlds": [
+    {
+      "id": "valley",
+      "name": "Valle del río",
+      "background": "savanna",
+      "terrain": {
+        "features": [
+          {
+            "id": "river",
+            "type": "river",
+            "points": [
+              {
+                "x": 115,
+                "y": 0
+              },
+              {
+                "x": 170,
+                "y": 150
+              },
+              {
+                "x": 105,
+                "y": 310
+              },
+              {
+                "x": 175,
+                "y": 540
+              }
+            ],
+            "color": "#76aebd",
+            "width": 38
+          },
+          {
+            "id": "road",
+            "type": "road",
+            "points": [
+              {
+                "x": 240,
+                "y": 0
+              },
+              {
+                "x": 240,
+                "y": 275
+              },
+              {
+                "x": 960,
+                "y": 275
+              }
+            ],
+            "color": "#d7c2a0",
+            "width": 28
+          },
+          {
+            "id": "fields",
+            "type": "field",
+            "points": [
+              {
+                "x": 550,
+                "y": 330
+              },
+              {
+                "x": 910,
+                "y": 330
+              },
+              {
+                "x": 910,
+                "y": 500
+              },
+              {
+                "x": 550,
+                "y": 500
+              }
+            ],
+            "color": "#b7b476",
+            "width": 1
+          },
+          {
+            "id": "forest",
+            "type": "forest",
+            "points": [
+              {
+                "x": 650,
+                "y": 15
+              },
+              {
+                "x": 940,
+                "y": 15
+              },
+              {
+                "x": 940,
+                "y": 170
+              },
+              {
+                "x": 650,
+                "y": 170
+              }
+            ],
+            "color": "#61875d",
+            "width": 1
+          }
+        ],
+        "baseColor": "#98b587"
+      }
+    }
+  ]
+}
