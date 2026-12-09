@@ -1,0 +1,714 @@
+{
+  "version": 2,
+  "title": "Cómo conocemos la historia",
+  "scenes": [
+    {
+      "sceneId": "evidence-market",
+      "narration": "",
+      "name": "Afirmación con apoyo declarado",
+      "duration": 3,
+      "background": "academic-studio",
+      "animals": [],
+      "evidenceViews": [
+        {
+          "id": "evidence",
+          "title": "Afirmación con apoyo declarado",
+          "model": {
+            "kind": "synthetic",
+            "title": "Archivo de Puerto Claro",
+            "limits": "Ejercicio ficticio. Documentos, fechas y afirmaciones inventados. No constituye evidencia histórica.",
+            "sources": [
+              {
+                "id": "register",
+                "title": "Registro del mercado",
+                "kind": "primary",
+                "author": "Escribanía ficticia",
+                "date": {
+                  "year": 1450,
+                  "era": "CE"
+                },
+                "locator": "Archivo ficticio / registro 12",
+                "license": "Ejemplo original ficticio · uso con el proyecto",
+                "note": ""
+              },
+              {
+                "id": "survey",
+                "title": "Inventario de estructuras",
+                "kind": "material",
+                "author": "Equipo ficticio de excavación",
+                "date": null,
+                "locator": "Archivo ficticio / plano 3",
+                "license": "Ejemplo original ficticio · uso con el proyecto",
+                "note": ""
+              },
+              {
+                "id": "study",
+                "title": "Estudio de cronología urbana",
+                "kind": "secondary",
+                "author": "Investigación ficticia",
+                "date": null,
+                "locator": "Archivo ficticio / estudio 2",
+                "license": "Ejemplo original ficticio · uso con el proyecto",
+                "note": ""
+              },
+              {
+                "id": "drawing",
+                "title": "Ilustración del asentamiento",
+                "kind": "reconstruction",
+                "author": "Open Draw Vault",
+                "date": null,
+                "locator": "Escena ilustrativa original",
+                "license": "Ejemplo original ficticio · uso con el proyecto",
+                "note": ""
+              }
+            ],
+            "claims": [
+              {
+                "id": "market",
+                "statement": "El registro de 1450 menciona un mercado en el asentamiento.",
+                "kind": "fact",
+                "certainty": "declared",
+                "from": {
+                  "year": 1450,
+                  "era": "CE"
+                },
+                "to": null,
+                "note": ""
+              },
+              {
+                "id": "bridge",
+                "statement": "El puente se habría construido antes de 1450.",
+                "kind": "interpretation",
+                "certainty": "uncertain",
+                "from": {
+                  "year": 1400,
+                  "era": "CE"
+                },
+                "to": {
+                  "year": 1450,
+                  "era": "CE"
+                },
+                "note": ""
+              },
+              {
+                "id": "population",
+                "statement": "El asentamiento habría alcanzado cinco mil habitantes.",
+                "kind": "estimate",
+                "certainty": "hypothesis",
+                "from": {
+                  "year": 1450,
+                  "era": "CE"
+                },
+                "to": null,
+                "note": ""
+              },
+              {
+                "id": "appearance",
+                "statement": "La imagen del mercado representa una posible composición visual del asentamiento.",
+                "kind": "illustration",
+                "certainty": "uncertain",
+                "from": null,
+                "to": null,
+                "note": ""
+              }
+            ],
+            "links": [
+              {
+                "id": "market-register",
+                "source": "register",
+                "claim": "market",
+                "stance": "support",
+                "locator": "Folio ficticio 12, línea 4",
+                "note": "El registro menciona el mercado; no describe su forma."
+              },
+              {
+                "id": "market-drawing",
+                "source": "drawing",
+                "claim": "market",
+                "stance": "context",
+                "locator": "Escena ilustrativa",
+                "note": "Ayuda a imaginar el espacio. No acredita el hecho."
+              },
+              {
+                "id": "bridge-survey",
+                "source": "survey",
+                "claim": "bridge",
+                "stance": "support",
+                "locator": "Plano ficticio 3, sector B",
+                "note": "La interpretación propuesta sitúa el puente antes de 1450."
+              },
+              {
+                "id": "bridge-study",
+                "source": "study",
+                "claim": "bridge",
+                "stance": "challenge",
+                "locator": "Capítulo ficticio 2, sección 4",
+                "note": "Propone una datación posterior y cuestiona la atribución."
+              },
+              {
+                "id": "appearance-drawing",
+                "source": "drawing",
+                "claim": "appearance",
+                "stance": "context",
+                "locator": "Escena ilustrativa",
+                "note": "Composición gráfica original, sin valor probatorio."
+              }
+            ]
+          },
+          "focus": "market",
+          "width": 930,
+          "height": 510,
+          "x": 15,
+          "y": 15,
+          "start": 0,
+          "length": 3
+        }
+      ],
+      "academic": {
+        "discipline": "history",
+        "mode": "illustration",
+        "objective": "Distinguir vínculos de apoyo, objeciones y contexto de una afirmación.",
+        "provenance": "Ejemplo original ficticio",
+        "topic": "Afirmación con apoyo declarado",
+        "limits": "Ejercicio ficticio. Documentos, fechas y afirmaciones inventados. No constituye evidencia histórica.",
+        "sources": [
+          {
+            "kind": "synthetic",
+            "title": "Archivo ficticio de Puerto Claro"
+          }
+        ]
+      }
+    },
+    {
+      "sceneId": "evidence-bridge",
+      "narration": "",
+      "name": "Interpretaciones contrapuestas",
+      "duration": 3,
+      "background": "academic-studio",
+      "animals": [],
+      "evidenceViews": [
+        {
+          "id": "evidence",
+          "title": "Interpretaciones contrapuestas",
+          "model": {
+            "kind": "synthetic",
+            "title": "Archivo de Puerto Claro",
+            "limits": "Ejercicio ficticio. Documentos, fechas y afirmaciones inventados. No constituye evidencia histórica.",
+            "sources": [
+              {
+                "id": "register",
+                "title": "Registro del mercado",
+                "kind": "primary",
+                "author": "Escribanía ficticia",
+                "date": {
+                  "year": 1450,
+                  "era": "CE"
+                },
+                "locator": "Archivo ficticio / registro 12",
+                "license": "Ejemplo original ficticio · uso con el proyecto",
+                "note": ""
+              },
+              {
+                "id": "survey",
+                "title": "Inventario de estructuras",
+                "kind": "material",
+                "author": "Equipo ficticio de excavación",
+                "date": null,
+                "locator": "Archivo ficticio / plano 3",
+                "license": "Ejemplo original ficticio · uso con el proyecto",
+                "note": ""
+              },
+              {
+                "id": "study",
+                "title": "Estudio de cronología urbana",
+                "kind": "secondary",
+                "author": "Investigación ficticia",
+                "date": null,
+                "locator": "Archivo ficticio / estudio 2",
+                "license": "Ejemplo original ficticio · uso con el proyecto",
+                "note": ""
+              },
+              {
+                "id": "drawing",
+                "title": "Ilustración del asentamiento",
+                "kind": "reconstruction",
+                "author": "Open Draw Vault",
+                "date": null,
+                "locator": "Escena ilustrativa original",
+                "license": "Ejemplo original ficticio · uso con el proyecto",
+                "note": ""
+              }
+            ],
+            "claims": [
+              {
+                "id": "market",
+                "statement": "El registro de 1450 menciona un mercado en el asentamiento.",
+                "kind": "fact",
+                "certainty": "declared",
+                "from": {
+                  "year": 1450,
+                  "era": "CE"
+                },
+                "to": null,
+                "note": ""
+              },
+              {
+                "id": "bridge",
+                "statement": "El puente se habría construido antes de 1450.",
+                "kind": "interpretation",
+                "certainty": "uncertain",
+                "from": {
+                  "year": 1400,
+                  "era": "CE"
+                },
+                "to": {
+                  "year": 1450,
+                  "era": "CE"
+                },
+                "note": ""
+              },
+              {
+                "id": "population",
+                "statement": "El asentamiento habría alcanzado cinco mil habitantes.",
+                "kind": "estimate",
+                "certainty": "hypothesis",
+                "from": {
+                  "year": 1450,
+                  "era": "CE"
+                },
+                "to": null,
+                "note": ""
+              },
+              {
+                "id": "appearance",
+                "statement": "La imagen del mercado representa una posible composición visual del asentamiento.",
+                "kind": "illustration",
+                "certainty": "uncertain",
+                "from": null,
+                "to": null,
+                "note": ""
+              }
+            ],
+            "links": [
+              {
+                "id": "market-register",
+                "source": "register",
+                "claim": "market",
+                "stance": "support",
+                "locator": "Folio ficticio 12, línea 4",
+                "note": "El registro menciona el mercado; no describe su forma."
+              },
+              {
+                "id": "market-drawing",
+                "source": "drawing",
+                "claim": "market",
+                "stance": "context",
+                "locator": "Escena ilustrativa",
+                "note": "Ayuda a imaginar el espacio. No acredita el hecho."
+              },
+              {
+                "id": "bridge-survey",
+                "source": "survey",
+                "claim": "bridge",
+                "stance": "support",
+                "locator": "Plano ficticio 3, sector B",
+                "note": "La interpretación propuesta sitúa el puente antes de 1450."
+              },
+              {
+                "id": "bridge-study",
+                "source": "study",
+                "claim": "bridge",
+                "stance": "challenge",
+                "locator": "Capítulo ficticio 2, sección 4",
+                "note": "Propone una datación posterior y cuestiona la atribución."
+              },
+              {
+                "id": "appearance-drawing",
+                "source": "drawing",
+                "claim": "appearance",
+                "stance": "context",
+                "locator": "Escena ilustrativa",
+                "note": "Composición gráfica original, sin valor probatorio."
+              }
+            ]
+          },
+          "focus": "bridge",
+          "width": 930,
+          "height": 510,
+          "x": 15,
+          "y": 15,
+          "start": 0,
+          "length": 3
+        }
+      ],
+      "academic": {
+        "discipline": "history",
+        "mode": "illustration",
+        "objective": "Distinguir vínculos de apoyo, objeciones y contexto de una afirmación.",
+        "provenance": "Ejemplo original ficticio",
+        "topic": "Interpretaciones contrapuestas",
+        "limits": "Ejercicio ficticio. Documentos, fechas y afirmaciones inventados. No constituye evidencia histórica.",
+        "sources": [
+          {
+            "kind": "synthetic",
+            "title": "Archivo ficticio de Puerto Claro"
+          }
+        ]
+      }
+    },
+    {
+      "sceneId": "evidence-population",
+      "narration": "",
+      "name": "Estimación sin apoyo registrado",
+      "duration": 3,
+      "background": "academic-studio",
+      "animals": [],
+      "evidenceViews": [
+        {
+          "id": "evidence",
+          "title": "Estimación sin apoyo registrado",
+          "model": {
+            "kind": "synthetic",
+            "title": "Archivo de Puerto Claro",
+            "limits": "Ejercicio ficticio. Documentos, fechas y afirmaciones inventados. No constituye evidencia histórica.",
+            "sources": [
+              {
+                "id": "register",
+                "title": "Registro del mercado",
+                "kind": "primary",
+                "author": "Escribanía ficticia",
+                "date": {
+                  "year": 1450,
+                  "era": "CE"
+                },
+                "locator": "Archivo ficticio / registro 12",
+                "license": "Ejemplo original ficticio · uso con el proyecto",
+                "note": ""
+              },
+              {
+                "id": "survey",
+                "title": "Inventario de estructuras",
+                "kind": "material",
+                "author": "Equipo ficticio de excavación",
+                "date": null,
+                "locator": "Archivo ficticio / plano 3",
+                "license": "Ejemplo original ficticio · uso con el proyecto",
+                "note": ""
+              },
+              {
+                "id": "study",
+                "title": "Estudio de cronología urbana",
+                "kind": "secondary",
+                "author": "Investigación ficticia",
+                "date": null,
+                "locator": "Archivo ficticio / estudio 2",
+                "license": "Ejemplo original ficticio · uso con el proyecto",
+                "note": ""
+              },
+              {
+                "id": "drawing",
+                "title": "Ilustración del asentamiento",
+                "kind": "reconstruction",
+                "author": "Open Draw Vault",
+                "date": null,
+                "locator": "Escena ilustrativa original",
+                "license": "Ejemplo original ficticio · uso con el proyecto",
+                "note": ""
+              }
+            ],
+            "claims": [
+              {
+                "id": "market",
+                "statement": "El registro de 1450 menciona un mercado en el asentamiento.",
+                "kind": "fact",
+                "certainty": "declared",
+                "from": {
+                  "year": 1450,
+                  "era": "CE"
+                },
+                "to": null,
+                "note": ""
+              },
+              {
+                "id": "bridge",
+                "statement": "El puente se habría construido antes de 1450.",
+                "kind": "interpretation",
+                "certainty": "uncertain",
+                "from": {
+                  "year": 1400,
+                  "era": "CE"
+                },
+                "to": {
+                  "year": 1450,
+                  "era": "CE"
+                },
+                "note": ""
+              },
+              {
+                "id": "population",
+                "statement": "El asentamiento habría alcanzado cinco mil habitantes.",
+                "kind": "estimate",
+                "certainty": "hypothesis",
+                "from": {
+                  "year": 1450,
+                  "era": "CE"
+                },
+                "to": null,
+                "note": ""
+              },
+              {
+                "id": "appearance",
+                "statement": "La imagen del mercado representa una posible composición visual del asentamiento.",
+                "kind": "illustration",
+                "certainty": "uncertain",
+                "from": null,
+                "to": null,
+                "note": ""
+              }
+            ],
+            "links": [
+              {
+                "id": "market-register",
+                "source": "register",
+                "claim": "market",
+                "stance": "support",
+                "locator": "Folio ficticio 12, línea 4",
+                "note": "El registro menciona el mercado; no describe su forma."
+              },
+              {
+                "id": "market-drawing",
+                "source": "drawing",
+                "claim": "market",
+                "stance": "context",
+                "locator": "Escena ilustrativa",
+                "note": "Ayuda a imaginar el espacio. No acredita el hecho."
+              },
+              {
+                "id": "bridge-survey",
+                "source": "survey",
+                "claim": "bridge",
+                "stance": "support",
+                "locator": "Plano ficticio 3, sector B",
+                "note": "La interpretación propuesta sitúa el puente antes de 1450."
+              },
+              {
+                "id": "bridge-study",
+                "source": "study",
+                "claim": "bridge",
+                "stance": "challenge",
+                "locator": "Capítulo ficticio 2, sección 4",
+                "note": "Propone una datación posterior y cuestiona la atribución."
+              },
+              {
+                "id": "appearance-drawing",
+                "source": "drawing",
+                "claim": "appearance",
+                "stance": "context",
+                "locator": "Escena ilustrativa",
+                "note": "Composición gráfica original, sin valor probatorio."
+              }
+            ]
+          },
+          "focus": "population",
+          "width": 930,
+          "height": 510,
+          "x": 15,
+          "y": 15,
+          "start": 0,
+          "length": 3
+        }
+      ],
+      "academic": {
+        "discipline": "history",
+        "mode": "illustration",
+        "objective": "Distinguir vínculos de apoyo, objeciones y contexto de una afirmación.",
+        "provenance": "Ejemplo original ficticio",
+        "topic": "Estimación sin apoyo registrado",
+        "limits": "Ejercicio ficticio. Documentos, fechas y afirmaciones inventados. No constituye evidencia histórica.",
+        "sources": [
+          {
+            "kind": "synthetic",
+            "title": "Archivo ficticio de Puerto Claro"
+          }
+        ]
+      }
+    },
+    {
+      "sceneId": "evidence-appearance",
+      "narration": "",
+      "name": "Ilustrar no equivale a demostrar",
+      "duration": 3,
+      "background": "academic-studio",
+      "animals": [],
+      "evidenceViews": [
+        {
+          "id": "evidence",
+          "title": "Ilustrar no equivale a demostrar",
+          "model": {
+            "kind": "synthetic",
+            "title": "Archivo de Puerto Claro",
+            "limits": "Ejercicio ficticio. Documentos, fechas y afirmaciones inventados. No constituye evidencia histórica.",
+            "sources": [
+              {
+                "id": "register",
+                "title": "Registro del mercado",
+                "kind": "primary",
+                "author": "Escribanía ficticia",
+                "date": {
+                  "year": 1450,
+                  "era": "CE"
+                },
+                "locator": "Archivo ficticio / registro 12",
+                "license": "Ejemplo original ficticio · uso con el proyecto",
+                "note": ""
+              },
+              {
+                "id": "survey",
+                "title": "Inventario de estructuras",
+                "kind": "material",
+                "author": "Equipo ficticio de excavación",
+                "date": null,
+                "locator": "Archivo ficticio / plano 3",
+                "license": "Ejemplo original ficticio · uso con el proyecto",
+                "note": ""
+              },
+              {
+                "id": "study",
+                "title": "Estudio de cronología urbana",
+                "kind": "secondary",
+                "author": "Investigación ficticia",
+                "date": null,
+                "locator": "Archivo ficticio / estudio 2",
+                "license": "Ejemplo original ficticio · uso con el proyecto",
+                "note": ""
+              },
+              {
+                "id": "drawing",
+                "title": "Ilustración del asentamiento",
+                "kind": "reconstruction",
+                "author": "Open Draw Vault",
+                "date": null,
+                "locator": "Escena ilustrativa original",
+                "license": "Ejemplo original ficticio · uso con el proyecto",
+                "note": ""
+              }
+            ],
+            "claims": [
+              {
+                "id": "market",
+                "statement": "El registro de 1450 menciona un mercado en el asentamiento.",
+                "kind": "fact",
+                "certainty": "declared",
+                "from": {
+                  "year": 1450,
+                  "era": "CE"
+                },
+                "to": null,
+                "note": ""
+              },
+              {
+                "id": "bridge",
+                "statement": "El puente se habría construido antes de 1450.",
+                "kind": "interpretation",
+                "certainty": "uncertain",
+                "from": {
+                  "year": 1400,
+                  "era": "CE"
+                },
+                "to": {
+                  "year": 1450,
+                  "era": "CE"
+                },
+                "note": ""
+              },
+              {
+                "id": "population",
+                "statement": "El asentamiento habría alcanzado cinco mil habitantes.",
+                "kind": "estimate",
+                "certainty": "hypothesis",
+                "from": {
+                  "year": 1450,
+                  "era": "CE"
+                },
+                "to": null,
+                "note": ""
+              },
+              {
+                "id": "appearance",
+                "statement": "La imagen del mercado representa una posible composición visual del asentamiento.",
+                "kind": "illustration",
+                "certainty": "uncertain",
+                "from": null,
+                "to": null,
+                "note": ""
+              }
+            ],
+            "links": [
+              {
+                "id": "market-register",
+                "source": "register",
+                "claim": "market",
+                "stance": "support",
+                "locator": "Folio ficticio 12, línea 4",
+                "note": "El registro menciona el mercado; no describe su forma."
+              },
+              {
+                "id": "market-drawing",
+                "source": "drawing",
+                "claim": "market",
+                "stance": "context",
+                "locator": "Escena ilustrativa",
+                "note": "Ayuda a imaginar el espacio. No acredita el hecho."
+              },
+              {
+                "id": "bridge-survey",
+                "source": "survey",
+                "claim": "bridge",
+                "stance": "support",
+                "locator": "Plano ficticio 3, sector B",
+                "note": "La interpretación propuesta sitúa el puente antes de 1450."
+              },
+              {
+                "id": "bridge-study",
+                "source": "study",
+                "claim": "bridge",
+                "stance": "challenge",
+                "locator": "Capítulo ficticio 2, sección 4",
+                "note": "Propone una datación posterior y cuestiona la atribución."
+              },
+              {
+                "id": "appearance-drawing",
+                "source": "drawing",
+                "claim": "appearance",
+                "stance": "context",
+                "locator": "Escena ilustrativa",
+                "note": "Composición gráfica original, sin valor probatorio."
+              }
+            ]
+          },
+          "focus": "appearance",
+          "width": 930,
+          "height": 510,
+          "x": 15,
+          "y": 15,
+          "start": 0,
+          "length": 3
+        }
+      ],
+      "academic": {
+        "discipline": "history",
+        "mode": "illustration",
+        "objective": "Distinguir vínculos de apoyo, objeciones y contexto de una afirmación.",
+        "provenance": "Ejemplo original ficticio",
+        "topic": "Ilustrar no equivale a demostrar",
+        "limits": "Ejercicio ficticio. Documentos, fechas y afirmaciones inventados. No constituye evidencia histórica.",
+        "sources": [
+          {
+            "kind": "synthetic",
+            "title": "Archivo ficticio de Puerto Claro"
+          }
+        ]
+      }
+    }
+  ]
+}

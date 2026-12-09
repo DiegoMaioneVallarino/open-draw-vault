@@ -666,3 +666,7 @@ GeoJSON WGS84 import, six geometry types, three projections, Natural Earth low-r
 ### v0.59.2 — Temporal Territory Engine
 
 Dated WGS84 polygon versions, explicit uncertainty, stable framing, comparisons and Data Core. See `docs/academic/temporal-territory.md`.
+
+### v0.59.3 — Historical Evidence & Documentary Sources
+
+Claim-level provenance with source roles, locators, licenses, dates, explicit editorial uncertainty, supporting/challenging/context links, structural audits and four illustrated fictional teaching shots. Reconstructions may only be contextual links. The editor provides JSON import, claim focus and Data Core export. This is not automated fact checking. See `docs/academic/historical-evidence.md`.
