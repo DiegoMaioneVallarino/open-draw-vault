@@ -570,3 +570,11 @@ Ten discipline templates, independent project-local scene snapshots, structured 
 ## v0.44.0 — Statistical Graphics
 
 Five new linked data views: histogram, Tukey box plot, descriptive summary, two-column comparison, empirical CDF. Sample statistics, R7 quantiles, missing-value handling and animated sample reveal. See [documentation](docs/academic/statistical-graphics.md) and `examples/statistical-graphics-lab.json`.
+
+## v0.45.0 — Probability Engine
+
+- Siete distribuciones: normal, uniforme continua, exponencial, binomial, Poisson, Bernoulli y dado uniforme.
+- Densidades y masas teóricas, esperanza, varianza, experimentos sembrados (hasta 2048 ensayos), frecuencias relativas y árboles condicionales de dos etapas.
+- Exportación de muestras simuladas a Data Core (primeras 256 observaciones), persistencia, revelado temporal y exportación MP4.
+- Panel de probabilidad integrado en propiedades de escena y demostración de tres escenas.
+- Documentación: [Probability Engine](docs/academic/probability-engine.md).

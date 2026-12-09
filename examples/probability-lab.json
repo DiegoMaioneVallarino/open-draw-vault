@@ -1,0 +1,237 @@
+{
+  "version": 2,
+  "title": "Laboratorio de probabilidad",
+  "scenes": [
+    {
+      "sceneId": "continuous",
+      "narration": "",
+      "name": "Distribuciones continuas",
+      "duration": 6,
+      "background": "academic-studio",
+      "animals": [],
+      "probabilityViews": [
+        {
+          "id": "normal",
+          "mode": "distribution",
+          "title": "Normal · media y dispersión",
+          "x": 15,
+          "y": 15,
+          "width": 460,
+          "height": 250,
+          "start": 0,
+          "length": 6,
+          "color": "#8fb9dc",
+          "distribution": {
+            "kind": "normal",
+            "a": 0,
+            "b": 1
+          }
+        },
+        {
+          "id": "exponential",
+          "mode": "distribution",
+          "title": "Exponencial · tiempos de espera",
+          "x": 485,
+          "y": 15,
+          "width": 460,
+          "height": 250,
+          "start": 0,
+          "length": 6,
+          "color": "#83cdb2",
+          "distribution": {
+            "kind": "exponential",
+            "a": 1.5
+          }
+        },
+        {
+          "id": "uniform",
+          "mode": "distribution",
+          "title": "Uniforme continua",
+          "x": 15,
+          "y": 275,
+          "width": 460,
+          "height": 250,
+          "start": 0,
+          "length": 6,
+          "color": "#83cdb2",
+          "distribution": {
+            "kind": "uniform",
+            "a": 0,
+            "b": 10
+          }
+        },
+        {
+          "id": "normal-sim",
+          "mode": "experiment",
+          "title": "Normal · teoría frente a frecuencia",
+          "x": 485,
+          "y": 275,
+          "width": 460,
+          "height": 250,
+          "start": 0,
+          "length": 6,
+          "color": "#83cdb2",
+          "distribution": {
+            "kind": "normal",
+            "a": 0,
+            "b": 1
+          },
+          "seed": 214,
+          "trials": 512,
+          "bins": 8
+        }
+      ],
+      "academic": {
+        "discipline": "statistics",
+        "mode": "illustration",
+        "objective": "Comparar modelos teóricos, frecuencias simuladas y probabilidades condicionales.",
+        "provenance": "Modelos y simulaciones sintéticos.",
+        "topic": "Probabilidad y experimentos",
+        "limits": "Modelos idealizados, simulación pseudoaleatoria reproducible; no constituyen evidencia experimental.",
+        "sources": [
+          {
+            "kind": "synthetic",
+            "title": "Modelos matemáticos y simulaciones originales",
+            "locator": "Probability Engine"
+          }
+        ]
+      }
+    },
+    {
+      "sceneId": "discrete",
+      "narration": "",
+      "name": "Distribuciones discretas",
+      "duration": 6,
+      "background": "academic-studio",
+      "animals": [],
+      "probabilityViews": [
+        {
+          "id": "binomial",
+          "mode": "distribution",
+          "title": "Binomial · diez ensayos",
+          "x": 15,
+          "y": 15,
+          "width": 460,
+          "height": 250,
+          "start": 0,
+          "length": 6,
+          "color": "#83cdb2",
+          "distribution": {
+            "kind": "binomial",
+            "a": 10,
+            "b": 0.4
+          }
+        },
+        {
+          "id": "poisson",
+          "mode": "distribution",
+          "title": "Poisson · eventos por intervalo",
+          "x": 485,
+          "y": 15,
+          "width": 460,
+          "height": 250,
+          "start": 0,
+          "length": 6,
+          "color": "#8fb9dc",
+          "distribution": {
+            "kind": "poisson",
+            "a": 4
+          }
+        },
+        {
+          "id": "dice",
+          "mode": "experiment",
+          "title": "Dado · resultados observados",
+          "x": 15,
+          "y": 275,
+          "width": 460,
+          "height": 250,
+          "start": 0,
+          "length": 6,
+          "color": "#83cdb2",
+          "distribution": {
+            "kind": "dice",
+            "a": 6
+          },
+          "seed": 45,
+          "trials": 600,
+          "bins": 12
+        },
+        {
+          "id": "bernoulli",
+          "mode": "experiment",
+          "title": "Bernoulli · éxito / fracaso",
+          "x": 485,
+          "y": 275,
+          "width": 460,
+          "height": 250,
+          "start": 0,
+          "length": 6,
+          "color": "#83cdb2",
+          "distribution": {
+            "kind": "bernoulli",
+            "a": 0.65
+          },
+          "seed": 123,
+          "trials": 256,
+          "bins": 12
+        }
+      ],
+      "academic": {
+        "discipline": "statistics",
+        "mode": "illustration",
+        "objective": "Comparar modelos teóricos, frecuencias simuladas y probabilidades condicionales.",
+        "provenance": "Modelos y simulaciones sintéticos.",
+        "topic": "Probabilidad y experimentos",
+        "limits": "Modelos idealizados, simulación pseudoaleatoria reproducible; no constituyen evidencia experimental.",
+        "sources": [
+          {
+            "kind": "synthetic",
+            "title": "Modelos matemáticos y simulaciones originales",
+            "locator": "Probability Engine"
+          }
+        ]
+      }
+    },
+    {
+      "sceneId": "conditional",
+      "narration": "",
+      "name": "Probabilidad condicional",
+      "duration": 6,
+      "background": "academic-studio",
+      "animals": [],
+      "probabilityViews": [
+        {
+          "id": "tree",
+          "mode": "tree",
+          "title": "Árbol de dos acontecimientos",
+          "x": 15,
+          "y": 15,
+          "width": 930,
+          "height": 510,
+          "start": 0,
+          "length": 6,
+          "color": "#83cdb2",
+          "p": 0.4,
+          "pGivenSuccess": 0.75,
+          "pGivenFailure": 0.25
+        }
+      ],
+      "academic": {
+        "discipline": "statistics",
+        "mode": "illustration",
+        "objective": "Comparar modelos teóricos, frecuencias simuladas y probabilidades condicionales.",
+        "provenance": "Modelos y simulaciones sintéticos.",
+        "topic": "Probabilidad y experimentos",
+        "limits": "Modelos idealizados, simulación pseudoaleatoria reproducible; no constituyen evidencia experimental.",
+        "sources": [
+          {
+            "kind": "synthetic",
+            "title": "Modelos matemáticos y simulaciones originales",
+            "locator": "Probability Engine"
+          }
+        ]
+      }
+    }
+  ]
+}
