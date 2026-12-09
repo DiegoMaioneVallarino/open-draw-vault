@@ -1,0 +1,462 @@
+{
+  "version": 2,
+  "title": "Atlas histórico: ejemplo ficticio",
+  "scenes": [
+    {
+      "sceneId": "atlas",
+      "narration": "",
+      "name": "De las ligas a la confederación",
+      "duration": 8,
+      "background": "academic-studio",
+      "animals": [],
+      "atlasViews": [
+        {
+          "id": "atlas",
+          "title": "De las ligas a la confederación",
+          "x": 15,
+          "y": 15,
+          "width": 930,
+          "height": 510,
+          "start": 0,
+          "length": 8,
+          "map": {
+            "kind": "schematic",
+            "source": "Ejemplo ficticio original · fronteras y fechas inventadas, no georreferenciado.",
+            "from": {
+              "year": 120,
+              "era": "BCE"
+            },
+            "to": {
+              "year": 80,
+              "era": "CE"
+            },
+            "factions": [
+              {
+                "id": "west",
+                "name": "Liga del Oeste",
+                "color": "#ad8261"
+              },
+              {
+                "id": "east",
+                "name": "Reino del Este",
+                "color": "#658f9c"
+              },
+              {
+                "id": "union",
+                "name": "Confederación",
+                "color": "#749574"
+              }
+            ],
+            "regions": [
+              {
+                "id": "coast",
+                "name": "Costa occidental",
+                "points": [
+                  [
+                    85,
+                    95
+                  ],
+                  [
+                    270,
+                    65
+                  ],
+                  [
+                    350,
+                    170
+                  ],
+                  [
+                    310,
+                    315
+                  ],
+                  [
+                    170,
+                    350
+                  ],
+                  [
+                    75,
+                    230
+                  ]
+                ],
+                "owner": "west",
+                "changes": [
+                  {
+                    "date": {
+                      "year": 20,
+                      "era": "BCE"
+                    },
+                    "owner": "union"
+                  }
+                ]
+              },
+              {
+                "id": "north",
+                "name": "Altiplano",
+                "points": [
+                  [
+                    270,
+                    65
+                  ],
+                  [
+                    500,
+                    42
+                  ],
+                  [
+                    620,
+                    115
+                  ],
+                  [
+                    550,
+                    250
+                  ],
+                  [
+                    350,
+                    170
+                  ]
+                ],
+                "owner": "east",
+                "changes": [
+                  {
+                    "date": {
+                      "year": 40,
+                      "era": "BCE"
+                    },
+                    "owner": "west"
+                  },
+                  {
+                    "date": {
+                      "year": 20,
+                      "era": "BCE"
+                    },
+                    "owner": "union"
+                  }
+                ]
+              },
+              {
+                "id": "valley",
+                "name": "Valle central",
+                "points": [
+                  [
+                    350,
+                    170
+                  ],
+                  [
+                    550,
+                    250
+                  ],
+                  [
+                    640,
+                    380
+                  ],
+                  [
+                    470,
+                    480
+                  ],
+                  [
+                    310,
+                    315
+                  ]
+                ],
+                "owner": "west",
+                "changes": [
+                  {
+                    "date": {
+                      "year": 20,
+                      "era": "BCE"
+                    },
+                    "owner": "union"
+                  }
+                ]
+              },
+              {
+                "id": "east",
+                "name": "Llanura oriental",
+                "points": [
+                  [
+                    620,
+                    115
+                  ],
+                  [
+                    860,
+                    90
+                  ],
+                  [
+                    940,
+                    230
+                  ],
+                  [
+                    810,
+                    400
+                  ],
+                  [
+                    640,
+                    380
+                  ],
+                  [
+                    550,
+                    250
+                  ]
+                ],
+                "owner": "east",
+                "changes": [
+                  {
+                    "date": {
+                      "year": 25,
+                      "era": "CE"
+                    },
+                    "owner": "union"
+                  }
+                ]
+              },
+              {
+                "id": "south",
+                "name": "Península sur",
+                "points": [
+                  [
+                    170,
+                    350
+                  ],
+                  [
+                    310,
+                    315
+                  ],
+                  [
+                    470,
+                    480
+                  ],
+                  [
+                    395,
+                    565
+                  ],
+                  [
+                    215,
+                    490
+                  ]
+                ],
+                "owner": null,
+                "changes": [
+                  {
+                    "date": {
+                      "year": 5,
+                      "era": "CE"
+                    },
+                    "owner": "union"
+                  }
+                ]
+              }
+            ],
+            "cities": [
+              {
+                "id": "port",
+                "name": "Puerto Claro",
+                "point": [
+                  143,
+                  222
+                ],
+                "from": {
+                  "year": 120,
+                  "era": "BCE"
+                },
+                "to": {
+                  "year": 80,
+                  "era": "CE"
+                }
+              },
+              {
+                "id": "hill",
+                "name": "Ciudad Alta",
+                "point": [
+                  462,
+                  121
+                ],
+                "from": {
+                  "year": 120,
+                  "era": "BCE"
+                },
+                "to": {
+                  "year": 80,
+                  "era": "CE"
+                }
+              },
+              {
+                "id": "market",
+                "name": "Mercado del Río",
+                "point": [
+                  465,
+                  352
+                ],
+                "from": {
+                  "year": 60,
+                  "era": "BCE"
+                },
+                "to": {
+                  "year": 80,
+                  "era": "CE"
+                }
+              },
+              {
+                "id": "eastport",
+                "name": "Puerto del Este",
+                "point": [
+                  822,
+                  254
+                ],
+                "from": {
+                  "year": 120,
+                  "era": "BCE"
+                },
+                "to": {
+                  "year": 80,
+                  "era": "CE"
+                }
+              },
+              {
+                "id": "southtown",
+                "name": "Villa Sur",
+                "point": [
+                  290,
+                  472
+                ],
+                "from": {
+                  "year": 5,
+                  "era": "CE"
+                },
+                "to": {
+                  "year": 80,
+                  "era": "CE"
+                }
+              }
+            ],
+            "routes": [
+              {
+                "id": "trade",
+                "name": "Ruta comercial",
+                "points": [
+                  [
+                    143,
+                    222
+                  ],
+                  [
+                    240,
+                    270
+                  ],
+                  [
+                    465,
+                    352
+                  ],
+                  [
+                    650,
+                    300
+                  ],
+                  [
+                    822,
+                    254
+                  ]
+                ],
+                "from": {
+                  "year": 100,
+                  "era": "BCE"
+                },
+                "to": {
+                  "year": 60,
+                  "era": "BCE"
+                },
+                "color": "#efd08d"
+              },
+              {
+                "id": "southway",
+                "name": "Ruta migratoria",
+                "points": [
+                  [
+                    465,
+                    352
+                  ],
+                  [
+                    382,
+                    418
+                  ],
+                  [
+                    290,
+                    472
+                  ]
+                ],
+                "from": {
+                  "year": 18,
+                  "era": "BCE"
+                },
+                "to": {
+                  "year": 5,
+                  "era": "CE"
+                },
+                "color": "#a8e0c6"
+              }
+            ],
+            "events": [
+              {
+                "id": "trade",
+                "name": "Apertura de la ruta comercial",
+                "date": {
+                  "year": 100,
+                  "era": "BCE"
+                }
+              },
+              {
+                "id": "market",
+                "name": "Fundación del mercado del río",
+                "date": {
+                  "year": 60,
+                  "era": "BCE"
+                }
+              },
+              {
+                "id": "north",
+                "name": "Cambio de administración del altiplano",
+                "date": {
+                  "year": 40,
+                  "era": "BCE"
+                }
+              },
+              {
+                "id": "union",
+                "name": "Fundación de la confederación",
+                "date": {
+                  "year": 20,
+                  "era": "BCE"
+                }
+              },
+              {
+                "id": "villa",
+                "name": "Fundación de Villa Sur",
+                "date": {
+                  "year": 5,
+                  "era": "CE"
+                }
+              },
+              {
+                "id": "east",
+                "name": "Incorporación de la llanura oriental",
+                "date": {
+                  "year": 25,
+                  "era": "CE"
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "academic": {
+        "discipline": "history",
+        "mode": "illustration",
+        "objective": "Explicar visualmente cronologías, rutas y cambios territoriales.",
+        "provenance": "Ejemplo sintético creado para el motor.",
+        "topic": "De las ligas a la confederación",
+        "limits": "Mapa ficticio, no georreferenciado. No representa hechos, lugares ni fronteras históricos reales.",
+        "sources": [
+          {
+            "kind": "synthetic",
+            "title": "Atlas ficticio original"
+          }
+        ]
+      }
+    }
+  ]
+}

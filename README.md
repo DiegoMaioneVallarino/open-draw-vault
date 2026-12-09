@@ -613,3 +613,7 @@ Six idealized astronomical models: lunar phases, solar and lunar eclipses, seaso
 ## v0.55.0 — Cosmic Laboratory
 
 Six modes: schematic stellar sequences, synthetic H–R diagram with calculated luminosity, Schwarzschild radii, seeded spiral galaxy graphics, flat matter–Lambda FLRW expansion and logarithmic cosmic scales. Data Core exports, three demo scenes, and a contextual inspector panel. See [model assumptions](docs/academic/cosmic-laboratory.md). Astronomy Expansion complete; v0.50 and v0.51 remain deferred.
+
+## v0.56.0 — Historical Atlas
+
+Dated schematic regions, territorial ownership changes, cities, route reveal, BCE/CE chronology and event labels. Scene-local JSON editing and chronological Data Core export. The bundled demonstration is fictional; historical reconstructions require author-provided provenance. See `docs/academic/historical-atlas.md`.
