@@ -642,3 +642,7 @@ Generate compact or riverside synthetic towns from nine cultural contexts and 27
 ### v0.58.0 — Modern & Industrial Worlds
 
 Three seeded industrial layouts, ten new resources, rail terrain, train and wagon motion, persistent spatial snapshots and a linked mechanical transmission illustration. See `docs/academic/industrial-worlds.md`.
+
+### v0.58.1 — Trade & Migration
+
+Dated directed networks, three flow categories, optional rates, accumulated totals, route sources, layer filters, Data Core snapshots and three fictional demo scenes. See `docs/academic/trade-migration.md`.

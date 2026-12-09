@@ -1,0 +1,921 @@
+{
+  "version": 2,
+  "title": "Redes de intercambio y migración",
+  "scenes": [
+    {
+      "sceneId": "network-all",
+      "narration": "",
+      "name": "Red de intercambios",
+      "duration": 4,
+      "background": "academic-studio",
+      "animals": [],
+      "networkViews": [
+        {
+          "id": "network",
+          "title": "Red de intercambios",
+          "x": 15,
+          "y": 15,
+          "width": 930,
+          "height": 510,
+          "start": 0,
+          "length": 4,
+          "filter": "all",
+          "network": {
+            "kind": "synthetic",
+            "source": "Ejemplo ficticio original · lugares, fechas y cantidades inventados.",
+            "from": {
+              "year": 40,
+              "era": "BCE"
+            },
+            "to": {
+              "year": 120,
+              "era": "CE"
+            },
+            "land": [
+              [
+                [
+                  40,
+                  110
+                ],
+                [
+                  220,
+                  40
+                ],
+                [
+                  400,
+                  100
+                ],
+                [
+                  490,
+                  60
+                ],
+                [
+                  640,
+                  115
+                ],
+                [
+                  810,
+                  60
+                ],
+                [
+                  960,
+                  190
+                ],
+                [
+                  875,
+                  330
+                ],
+                [
+                  930,
+                  510
+                ],
+                [
+                  720,
+                  570
+                ],
+                [
+                  570,
+                  480
+                ],
+                [
+                  400,
+                  550
+                ],
+                [
+                  225,
+                  465
+                ],
+                [
+                  55,
+                  520
+                ],
+                [
+                  85,
+                  310
+                ]
+              ]
+            ],
+            "nodes": [
+              {
+                "id": "port",
+                "name": "Puerto Claro",
+                "point": [
+                  160,
+                  205
+                ]
+              },
+              {
+                "id": "hill",
+                "name": "Ciudad Alta",
+                "point": [
+                  370,
+                  145
+                ]
+              },
+              {
+                "id": "river",
+                "name": "Mercado del Río",
+                "point": [
+                  535,
+                  315
+                ]
+              },
+              {
+                "id": "east",
+                "name": "Puerto del Este",
+                "point": [
+                  840,
+                  225
+                ]
+              },
+              {
+                "id": "south",
+                "name": "Villa Sur",
+                "point": [
+                  280,
+                  430
+                ]
+              },
+              {
+                "id": "field",
+                "name": "Valle Verde",
+                "point": [
+                  730,
+                  470
+                ]
+              }
+            ],
+            "routes": [
+              {
+                "id": "grain",
+                "name": "Cereal",
+                "kind": "trade",
+                "transport": "caravan",
+                "origin": "south",
+                "destination": "river",
+                "via": [
+                  [
+                    375,
+                    400
+                  ]
+                ],
+                "from": {
+                  "year": 40,
+                  "era": "BCE"
+                },
+                "to": {
+                  "year": 75,
+                  "era": "CE"
+                },
+                "rate": 120,
+                "unit": "t/año",
+                "source": "Ejemplo ficticio original · lugares, fechas y cantidades inventados.",
+                "certainty": "synthetic"
+              },
+              {
+                "id": "cloth",
+                "name": "Textiles",
+                "kind": "trade",
+                "transport": "ship",
+                "origin": "port",
+                "destination": "east",
+                "via": [
+                  [
+                    90,
+                    70
+                  ],
+                  [
+                    530,
+                    25
+                  ],
+                  [
+                    900,
+                    95
+                  ]
+                ],
+                "from": {
+                  "year": 20,
+                  "era": "BCE"
+                },
+                "to": {
+                  "year": 100,
+                  "era": "CE"
+                },
+                "rate": 42,
+                "unit": "t/año",
+                "source": "Ejemplo ficticio original · lugares, fechas y cantidades inventados.",
+                "certainty": "synthetic"
+              },
+              {
+                "id": "move",
+                "name": "Traslado de familias",
+                "kind": "migration",
+                "transport": "foot",
+                "origin": "hill",
+                "destination": "field",
+                "via": [
+                  [
+                    460,
+                    230
+                  ],
+                  [
+                    650,
+                    390
+                  ]
+                ],
+                "from": {
+                  "year": 10,
+                  "era": "CE"
+                },
+                "to": {
+                  "year": 60,
+                  "era": "CE"
+                },
+                "rate": 90,
+                "unit": "personas/año",
+                "source": "Ejemplo ficticio original · lugares, fechas y cantidades inventados.",
+                "certainty": "synthetic"
+              },
+              {
+                "id": "craft",
+                "name": "Difusión de técnicas",
+                "kind": "exchange",
+                "transport": "other",
+                "origin": "river",
+                "destination": "east",
+                "via": [
+                  [
+                    685,
+                    290
+                  ]
+                ],
+                "from": {
+                  "year": 25,
+                  "era": "CE"
+                },
+                "to": {
+                  "year": 120,
+                  "era": "CE"
+                },
+                "rate": null,
+                "unit": null,
+                "source": "Ejemplo ficticio original · lugares, fechas y cantidades inventados.",
+                "certainty": "synthetic"
+              },
+              {
+                "id": "settle",
+                "name": "Desplazamiento no cuantificado",
+                "kind": "migration",
+                "transport": "foot",
+                "origin": "port",
+                "destination": "south",
+                "via": [
+                  [
+                    180,
+                    350
+                  ]
+                ],
+                "from": {
+                  "year": 45,
+                  "era": "CE"
+                },
+                "to": {
+                  "year": 110,
+                  "era": "CE"
+                },
+                "rate": null,
+                "unit": "personas/año",
+                "source": "Ejemplo ficticio original · lugares, fechas y cantidades inventados.",
+                "certainty": "synthetic"
+              }
+            ]
+          }
+        }
+      ],
+      "academic": {
+        "discipline": "history",
+        "mode": "illustration",
+        "objective": "Distinguir intercambio, migración y difusión mediante redes fechadas.",
+        "provenance": "Ejemplo ficticio original · lugares, fechas y cantidades inventados.",
+        "topic": "Red de intercambios",
+        "limits": "Red ficticia, no georreferenciada. Tasas constantes sintéticas o desconocidas; marcadores no representan cantidades reales.",
+        "sources": [
+          {
+            "kind": "synthetic",
+            "title": "Ejemplo ficticio original · lugares, fechas y cantidades inventados."
+          }
+        ]
+      }
+    },
+    {
+      "sceneId": "network-trade",
+      "narration": "",
+      "name": "Circulación de mercancías",
+      "duration": 4,
+      "background": "academic-studio",
+      "animals": [],
+      "networkViews": [
+        {
+          "id": "network",
+          "title": "Circulación de mercancías",
+          "x": 15,
+          "y": 15,
+          "width": 930,
+          "height": 510,
+          "start": 0,
+          "length": 4,
+          "filter": "trade",
+          "network": {
+            "kind": "synthetic",
+            "source": "Ejemplo ficticio original · lugares, fechas y cantidades inventados.",
+            "from": {
+              "year": 40,
+              "era": "BCE"
+            },
+            "to": {
+              "year": 120,
+              "era": "CE"
+            },
+            "land": [
+              [
+                [
+                  40,
+                  110
+                ],
+                [
+                  220,
+                  40
+                ],
+                [
+                  400,
+                  100
+                ],
+                [
+                  490,
+                  60
+                ],
+                [
+                  640,
+                  115
+                ],
+                [
+                  810,
+                  60
+                ],
+                [
+                  960,
+                  190
+                ],
+                [
+                  875,
+                  330
+                ],
+                [
+                  930,
+                  510
+                ],
+                [
+                  720,
+                  570
+                ],
+                [
+                  570,
+                  480
+                ],
+                [
+                  400,
+                  550
+                ],
+                [
+                  225,
+                  465
+                ],
+                [
+                  55,
+                  520
+                ],
+                [
+                  85,
+                  310
+                ]
+              ]
+            ],
+            "nodes": [
+              {
+                "id": "port",
+                "name": "Puerto Claro",
+                "point": [
+                  160,
+                  205
+                ]
+              },
+              {
+                "id": "hill",
+                "name": "Ciudad Alta",
+                "point": [
+                  370,
+                  145
+                ]
+              },
+              {
+                "id": "river",
+                "name": "Mercado del Río",
+                "point": [
+                  535,
+                  315
+                ]
+              },
+              {
+                "id": "east",
+                "name": "Puerto del Este",
+                "point": [
+                  840,
+                  225
+                ]
+              },
+              {
+                "id": "south",
+                "name": "Villa Sur",
+                "point": [
+                  280,
+                  430
+                ]
+              },
+              {
+                "id": "field",
+                "name": "Valle Verde",
+                "point": [
+                  730,
+                  470
+                ]
+              }
+            ],
+            "routes": [
+              {
+                "id": "grain",
+                "name": "Cereal",
+                "kind": "trade",
+                "transport": "caravan",
+                "origin": "south",
+                "destination": "river",
+                "via": [
+                  [
+                    375,
+                    400
+                  ]
+                ],
+                "from": {
+                  "year": 40,
+                  "era": "BCE"
+                },
+                "to": {
+                  "year": 75,
+                  "era": "CE"
+                },
+                "rate": 120,
+                "unit": "t/año",
+                "source": "Ejemplo ficticio original · lugares, fechas y cantidades inventados.",
+                "certainty": "synthetic"
+              },
+              {
+                "id": "cloth",
+                "name": "Textiles",
+                "kind": "trade",
+                "transport": "ship",
+                "origin": "port",
+                "destination": "east",
+                "via": [
+                  [
+                    90,
+                    70
+                  ],
+                  [
+                    530,
+                    25
+                  ],
+                  [
+                    900,
+                    95
+                  ]
+                ],
+                "from": {
+                  "year": 20,
+                  "era": "BCE"
+                },
+                "to": {
+                  "year": 100,
+                  "era": "CE"
+                },
+                "rate": 42,
+                "unit": "t/año",
+                "source": "Ejemplo ficticio original · lugares, fechas y cantidades inventados.",
+                "certainty": "synthetic"
+              },
+              {
+                "id": "move",
+                "name": "Traslado de familias",
+                "kind": "migration",
+                "transport": "foot",
+                "origin": "hill",
+                "destination": "field",
+                "via": [
+                  [
+                    460,
+                    230
+                  ],
+                  [
+                    650,
+                    390
+                  ]
+                ],
+                "from": {
+                  "year": 10,
+                  "era": "CE"
+                },
+                "to": {
+                  "year": 60,
+                  "era": "CE"
+                },
+                "rate": 90,
+                "unit": "personas/año",
+                "source": "Ejemplo ficticio original · lugares, fechas y cantidades inventados.",
+                "certainty": "synthetic"
+              },
+              {
+                "id": "craft",
+                "name": "Difusión de técnicas",
+                "kind": "exchange",
+                "transport": "other",
+                "origin": "river",
+                "destination": "east",
+                "via": [
+                  [
+                    685,
+                    290
+                  ]
+                ],
+                "from": {
+                  "year": 25,
+                  "era": "CE"
+                },
+                "to": {
+                  "year": 120,
+                  "era": "CE"
+                },
+                "rate": null,
+                "unit": null,
+                "source": "Ejemplo ficticio original · lugares, fechas y cantidades inventados.",
+                "certainty": "synthetic"
+              },
+              {
+                "id": "settle",
+                "name": "Desplazamiento no cuantificado",
+                "kind": "migration",
+                "transport": "foot",
+                "origin": "port",
+                "destination": "south",
+                "via": [
+                  [
+                    180,
+                    350
+                  ]
+                ],
+                "from": {
+                  "year": 45,
+                  "era": "CE"
+                },
+                "to": {
+                  "year": 110,
+                  "era": "CE"
+                },
+                "rate": null,
+                "unit": "personas/año",
+                "source": "Ejemplo ficticio original · lugares, fechas y cantidades inventados.",
+                "certainty": "synthetic"
+              }
+            ]
+          }
+        }
+      ],
+      "academic": {
+        "discipline": "history",
+        "mode": "illustration",
+        "objective": "Distinguir intercambio, migración y difusión mediante redes fechadas.",
+        "provenance": "Ejemplo ficticio original · lugares, fechas y cantidades inventados.",
+        "topic": "Circulación de mercancías",
+        "limits": "Red ficticia, no georreferenciada. Tasas constantes sintéticas o desconocidas; marcadores no representan cantidades reales.",
+        "sources": [
+          {
+            "kind": "synthetic",
+            "title": "Ejemplo ficticio original · lugares, fechas y cantidades inventados."
+          }
+        ]
+      }
+    },
+    {
+      "sceneId": "network-migration",
+      "narration": "",
+      "name": "Migraciones de población",
+      "duration": 4,
+      "background": "academic-studio",
+      "animals": [],
+      "networkViews": [
+        {
+          "id": "network",
+          "title": "Migraciones de población",
+          "x": 15,
+          "y": 15,
+          "width": 930,
+          "height": 510,
+          "start": 0,
+          "length": 4,
+          "filter": "migration",
+          "network": {
+            "kind": "synthetic",
+            "source": "Ejemplo ficticio original · lugares, fechas y cantidades inventados.",
+            "from": {
+              "year": 40,
+              "era": "BCE"
+            },
+            "to": {
+              "year": 120,
+              "era": "CE"
+            },
+            "land": [
+              [
+                [
+                  40,
+                  110
+                ],
+                [
+                  220,
+                  40
+                ],
+                [
+                  400,
+                  100
+                ],
+                [
+                  490,
+                  60
+                ],
+                [
+                  640,
+                  115
+                ],
+                [
+                  810,
+                  60
+                ],
+                [
+                  960,
+                  190
+                ],
+                [
+                  875,
+                  330
+                ],
+                [
+                  930,
+                  510
+                ],
+                [
+                  720,
+                  570
+                ],
+                [
+                  570,
+                  480
+                ],
+                [
+                  400,
+                  550
+                ],
+                [
+                  225,
+                  465
+                ],
+                [
+                  55,
+                  520
+                ],
+                [
+                  85,
+                  310
+                ]
+              ]
+            ],
+            "nodes": [
+              {
+                "id": "port",
+                "name": "Puerto Claro",
+                "point": [
+                  160,
+                  205
+                ]
+              },
+              {
+                "id": "hill",
+                "name": "Ciudad Alta",
+                "point": [
+                  370,
+                  145
+                ]
+              },
+              {
+                "id": "river",
+                "name": "Mercado del Río",
+                "point": [
+                  535,
+                  315
+                ]
+              },
+              {
+                "id": "east",
+                "name": "Puerto del Este",
+                "point": [
+                  840,
+                  225
+                ]
+              },
+              {
+                "id": "south",
+                "name": "Villa Sur",
+                "point": [
+                  280,
+                  430
+                ]
+              },
+              {
+                "id": "field",
+                "name": "Valle Verde",
+                "point": [
+                  730,
+                  470
+                ]
+              }
+            ],
+            "routes": [
+              {
+                "id": "grain",
+                "name": "Cereal",
+                "kind": "trade",
+                "transport": "caravan",
+                "origin": "south",
+                "destination": "river",
+                "via": [
+                  [
+                    375,
+                    400
+                  ]
+                ],
+                "from": {
+                  "year": 40,
+                  "era": "BCE"
+                },
+                "to": {
+                  "year": 75,
+                  "era": "CE"
+                },
+                "rate": 120,
+                "unit": "t/año",
+                "source": "Ejemplo ficticio original · lugares, fechas y cantidades inventados.",
+                "certainty": "synthetic"
+              },
+              {
+                "id": "cloth",
+                "name": "Textiles",
+                "kind": "trade",
+                "transport": "ship",
+                "origin": "port",
+                "destination": "east",
+                "via": [
+                  [
+                    90,
+                    70
+                  ],
+                  [
+                    530,
+                    25
+                  ],
+                  [
+                    900,
+                    95
+                  ]
+                ],
+                "from": {
+                  "year": 20,
+                  "era": "BCE"
+                },
+                "to": {
+                  "year": 100,
+                  "era": "CE"
+                },
+                "rate": 42,
+                "unit": "t/año",
+                "source": "Ejemplo ficticio original · lugares, fechas y cantidades inventados.",
+                "certainty": "synthetic"
+              },
+              {
+                "id": "move",
+                "name": "Traslado de familias",
+                "kind": "migration",
+                "transport": "foot",
+                "origin": "hill",
+                "destination": "field",
+                "via": [
+                  [
+                    460,
+                    230
+                  ],
+                  [
+                    650,
+                    390
+                  ]
+                ],
+                "from": {
+                  "year": 10,
+                  "era": "CE"
+                },
+                "to": {
+                  "year": 60,
+                  "era": "CE"
+                },
+                "rate": 90,
+                "unit": "personas/año",
+                "source": "Ejemplo ficticio original · lugares, fechas y cantidades inventados.",
+                "certainty": "synthetic"
+              },
+              {
+                "id": "craft",
+                "name": "Difusión de técnicas",
+                "kind": "exchange",
+                "transport": "other",
+                "origin": "river",
+                "destination": "east",
+                "via": [
+                  [
+                    685,
+                    290
+                  ]
+                ],
+                "from": {
+                  "year": 25,
+                  "era": "CE"
+                },
+                "to": {
+                  "year": 120,
+                  "era": "CE"
+                },
+                "rate": null,
+                "unit": null,
+                "source": "Ejemplo ficticio original · lugares, fechas y cantidades inventados.",
+                "certainty": "synthetic"
+              },
+              {
+                "id": "settle",
+                "name": "Desplazamiento no cuantificado",
+                "kind": "migration",
+                "transport": "foot",
+                "origin": "port",
+                "destination": "south",
+                "via": [
+                  [
+                    180,
+                    350
+                  ]
+                ],
+                "from": {
+                  "year": 45,
+                  "era": "CE"
+                },
+                "to": {
+                  "year": 110,
+                  "era": "CE"
+                },
+                "rate": null,
+                "unit": "personas/año",
+                "source": "Ejemplo ficticio original · lugares, fechas y cantidades inventados.",
+                "certainty": "synthetic"
+              }
+            ]
+          }
+        }
+      ],
+      "academic": {
+        "discipline": "history",
+        "mode": "illustration",
+        "objective": "Distinguir intercambio, migración y difusión mediante redes fechadas.",
+        "provenance": "Ejemplo ficticio original · lugares, fechas y cantidades inventados.",
+        "topic": "Migraciones de población",
+        "limits": "Red ficticia, no georreferenciada. Tasas constantes sintéticas o desconocidas; marcadores no representan cantidades reales.",
+        "sources": [
+          {
+            "kind": "synthetic",
+            "title": "Ejemplo ficticio original · lugares, fechas y cantidades inventados."
+          }
+        ]
+      }
+    }
+  ]
+}
