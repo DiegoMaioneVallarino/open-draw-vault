@@ -566,3 +566,7 @@ Calibración espacial, unidades compatibles, regla proyectada, reloj físico e h
 ## v0.43.0 — Academic Scene Builder
 
 Ten discipline templates, independent project-local scene snapshots, structured source metadata, topic and limits, and eight documentary checks. Insert a template as a new scene from the Academic context inspector. See `docs/academic/academic-scene-builder.md`. Completes the Academic Core; next: Statistical Graphics.
+
+## v0.44.0 — Statistical Graphics
+
+Five new linked data views: histogram, Tukey box plot, descriptive summary, two-column comparison, empirical CDF. Sample statistics, R7 quantiles, missing-value handling and animated sample reveal. See [documentation](docs/academic/statistical-graphics.md) and `examples/statistical-graphics-lab.json`.

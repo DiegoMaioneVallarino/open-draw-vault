@@ -1,0 +1,376 @@
+{
+  "version": 2,
+  "title": "Laboratorio de estadística descriptiva",
+  "scenes": [
+    {
+      "sceneId": "distribution",
+      "narration": "",
+      "name": "Distribución de una muestra",
+      "duration": 6,
+      "background": "academic-studio",
+      "animals": [],
+      "datasets": [
+        {
+          "id": "samples",
+          "name": "Dos muestras sintéticas",
+          "columns": [
+            {
+              "name": "Muestra A",
+              "type": "number"
+            },
+            {
+              "name": "Muestra B",
+              "type": "number"
+            }
+          ],
+          "rows": [
+            [
+              12,
+              11
+            ],
+            [
+              14,
+              13
+            ],
+            [
+              14,
+              14
+            ],
+            [
+              15,
+              15
+            ],
+            [
+              16,
+              15
+            ],
+            [
+              17,
+              16
+            ],
+            [
+              18,
+              16
+            ],
+            [
+              18,
+              17
+            ],
+            [
+              19,
+              17
+            ],
+            [
+              19,
+              18
+            ],
+            [
+              20,
+              18
+            ],
+            [
+              20,
+              19
+            ],
+            [
+              21,
+              19
+            ],
+            [
+              21,
+              20
+            ],
+            [
+              22,
+              20
+            ],
+            [
+              22,
+              21
+            ],
+            [
+              23,
+              21
+            ],
+            [
+              24,
+              21
+            ],
+            [
+              25,
+              22
+            ],
+            [
+              26,
+              22
+            ],
+            [
+              27,
+              23
+            ],
+            [
+              30,
+              23
+            ],
+            [
+              42,
+              24
+            ],
+            [
+              null,
+              25
+            ]
+          ]
+        }
+      ],
+      "dataViews": [
+        {
+          "id": "hist",
+          "datasetId": "samples",
+          "type": "histogram",
+          "title": "Histograma · muestra A",
+          "x": 15,
+          "y": 15,
+          "width": 460,
+          "height": 310,
+          "start": 0,
+          "length": 6,
+          "color": "#8fb9dc",
+          "reveal": true,
+          "yColumn": "Muestra A",
+          "bins": 8
+        },
+        {
+          "id": "summary",
+          "datasetId": "samples",
+          "type": "summary",
+          "title": "Estadísticos descriptivos",
+          "x": 485,
+          "y": 15,
+          "width": 460,
+          "height": 310,
+          "start": 0,
+          "length": 6,
+          "color": "#83cdb2",
+          "reveal": true,
+          "yColumn": "Muestra A"
+        },
+        {
+          "id": "box",
+          "datasetId": "samples",
+          "type": "box",
+          "title": "Diagrama de caja · muestra A",
+          "x": 15,
+          "y": 335,
+          "width": 930,
+          "height": 190,
+          "start": 0,
+          "length": 6,
+          "color": "#83cdb2",
+          "reveal": true,
+          "yColumn": "Muestra A"
+        }
+      ],
+      "academic": {
+        "discipline": "statistics",
+        "mode": "illustration",
+        "objective": "Explorar estadísticos calculados sobre datos sintéticos.",
+        "provenance": "Datos sintéticos originales, no mediciones reales.",
+        "topic": "Estadística descriptiva",
+        "limits": "Estadísticos descriptivos; no implican inferencia poblacional.",
+        "sources": [
+          {
+            "kind": "synthetic",
+            "title": "Muestras sintéticas",
+            "locator": "Datos incluidos en la escena"
+          }
+        ]
+      }
+    },
+    {
+      "sceneId": "comparison",
+      "narration": "",
+      "name": "Comparar dos muestras",
+      "duration": 6,
+      "background": "academic-studio",
+      "animals": [],
+      "datasets": [
+        {
+          "id": "samples",
+          "name": "Dos muestras sintéticas",
+          "columns": [
+            {
+              "name": "Muestra A",
+              "type": "number"
+            },
+            {
+              "name": "Muestra B",
+              "type": "number"
+            }
+          ],
+          "rows": [
+            [
+              12,
+              11
+            ],
+            [
+              14,
+              13
+            ],
+            [
+              14,
+              14
+            ],
+            [
+              15,
+              15
+            ],
+            [
+              16,
+              15
+            ],
+            [
+              17,
+              16
+            ],
+            [
+              18,
+              16
+            ],
+            [
+              18,
+              17
+            ],
+            [
+              19,
+              17
+            ],
+            [
+              19,
+              18
+            ],
+            [
+              20,
+              18
+            ],
+            [
+              20,
+              19
+            ],
+            [
+              21,
+              19
+            ],
+            [
+              21,
+              20
+            ],
+            [
+              22,
+              20
+            ],
+            [
+              22,
+              21
+            ],
+            [
+              23,
+              21
+            ],
+            [
+              24,
+              21
+            ],
+            [
+              25,
+              22
+            ],
+            [
+              26,
+              22
+            ],
+            [
+              27,
+              23
+            ],
+            [
+              30,
+              23
+            ],
+            [
+              42,
+              24
+            ],
+            [
+              null,
+              25
+            ]
+          ]
+        }
+      ],
+      "dataViews": [
+        {
+          "id": "compare",
+          "datasetId": "samples",
+          "type": "compare",
+          "title": "Dos muestras · escala común",
+          "x": 15,
+          "y": 15,
+          "width": 930,
+          "height": 250,
+          "start": 0,
+          "length": 6,
+          "color": "#83cdb2",
+          "reveal": true,
+          "yColumn": "Muestra A",
+          "xColumn": "Muestra B"
+        },
+        {
+          "id": "ecdf-a",
+          "datasetId": "samples",
+          "type": "ecdf",
+          "title": "Distribución acumulada A",
+          "x": 15,
+          "y": 275,
+          "width": 460,
+          "height": 250,
+          "start": 0,
+          "length": 6,
+          "color": "#83cdb2",
+          "reveal": true,
+          "yColumn": "Muestra A"
+        },
+        {
+          "id": "ecdf-b",
+          "datasetId": "samples",
+          "type": "ecdf",
+          "title": "Distribución acumulada B",
+          "x": 485,
+          "y": 275,
+          "width": 460,
+          "height": 250,
+          "start": 0,
+          "length": 6,
+          "color": "#e3c48b",
+          "reveal": true,
+          "yColumn": "Muestra B"
+        }
+      ],
+      "academic": {
+        "discipline": "statistics",
+        "mode": "illustration",
+        "objective": "Explorar estadísticos calculados sobre datos sintéticos.",
+        "provenance": "Datos sintéticos originales, no mediciones reales.",
+        "topic": "Estadística descriptiva",
+        "limits": "Estadísticos descriptivos; no implican inferencia poblacional.",
+        "sources": [
+          {
+            "kind": "synthetic",
+            "title": "Muestras sintéticas",
+            "locator": "Datos incluidos en la escena"
+          }
+        ]
+      }
+    }
+  ]
+}
